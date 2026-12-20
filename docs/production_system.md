@@ -38,6 +38,11 @@ Prefer crisp 5–6 second dynamic shots over long static shots:
 
 Pip communicates only with expressive electronic R2-D2-style chirps that have clearly different emotional states — never spoken English. Nora understands Pip naturally; the viewer receives the meaning through Nora's reaction or a subtle subtitle. Pip's electronic sounds form a restrained, personal sound profile that fits the situation. Subtle curious droid chirps land in natural pauses.
 
+## Locked Voice Identity (ALWAYS THE SAME)
+
+- **Nora's voice MUST ALWAYS remain the exact same voice** across every long episode, Short/Reel/TikTok, and test. Use the exact same TTS engine, speaker ID (`en-US-AriaNeural` once approved by owner), pitch, calm documentary rate, and EQ chain. Never substitute or drift to another voice without explicit owner approval.
+- **Pip's electronic chirp profile** must also use the exact same synthesis palette and emotional tone family across all episodes.
+
 ## Environment soundscapes
 
 - A mood-matched music bed plus diegetic detail sounds in every scene.
@@ -103,6 +108,7 @@ Before delivery, check:
 - Script
 - Facts and sources, against the Scientific Rigor Standard
 - Audio quality
+- Voice identity matches the locked profile: Nora's exact same TTS engine, speaker ID, pitch, calm documentary rate, and EQ chain; Pip's exact same chirp synthesis palette and emotional tone family
 - Subtitles
 - Animation continuity
 - Image correctness against approved references
