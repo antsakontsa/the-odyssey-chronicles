@@ -8,7 +8,15 @@
 - **ARK** — The Mothership and home. A massive rotating ark that carries a living society: habitats, biodomes, seed vaults, research spaces, and the hangar where HELIOS is serviced and launched.
 - **HELIOS** — The Exploration Vessel. Nora and Pip's small glass-domed scout craft, used for close study of planets, moons, and other destinations.
 
-The production rules, canon, and continuity live in [`docs/production_bible.md`](docs/production_bible.md). Episode 1's script is in [`episodes/ep01/script.md`](episodes/ep01/script.md).
+Canon, production craft, and publishing rules are split so a production-tool change never rewrites universe canon:
+
+- [`docs/universe_bible.md`](docs/universe_bible.md) — world, characters, ARK & HELIOS, continuity logs
+- [`docs/production_system.md`](docs/production_system.md) — how episodes are made, scientific rigor, QA, temporary renders
+- [`docs/publishing_system.md`](docs/publishing_system.md) — storage architecture, cadence, short-form, approval, analytics
+
+Episode 1's script is in [`episodes/ep01/script.md`](episodes/ep01/script.md).
+
+`antsakontsa/the-odyssey-chronicles` is the single source of truth. Local copies are not maintained.
 
 ## Repository layout
 
@@ -17,7 +25,9 @@ The production rules, canon, and continuity live in [`docs/production_bible.md`]
 ├── README.md
 ├── .gitignore
 ├── docs/
-│   └── production_bible.md
+│   ├── universe_bible.md
+│   ├── production_system.md
+│   └── publishing_system.md
 ├── episodes/
 │   └── ep01/
 │       └── script.md
@@ -30,28 +40,26 @@ The production rules, canon, and continuity live in [`docs/production_bible.md`]
 │   ├── environments/
 │   ├── audio/
 │   └── scenes/
-├── analytics/
-└── latest-video/
+└── analytics/
 ```
 
 | Path | Purpose |
 | --- | --- |
-| `docs/` | Production bible, series continuity, and related production notes |
+| `docs/universe_bible.md` | Locked universe canon and Series/Universe Bible continuity |
+| `docs/production_system.md` | Production craft, scientific rigor, QA, and temporary render handling |
+| `docs/publishing_system.md` | Publishing, cadence, short-form distribution, and storage architecture |
 | `episodes/` | Per-episode scripts and episode-specific notes |
 | `assets/characters/` | Approved character reference sheets |
 | `assets/vessels/` | Approved vessel reference sheets (ARK and HELIOS) |
 | `assets/environments/` | Reusable environment references for future episodes |
 | `assets/audio/` | Reusable audio references and sound-profile notes |
 | `assets/scenes/` | Approved reusable scene references |
-| `analytics/` | Per-publication analytics logs |
-| `latest-video/` | The single rolling latest/previous finished video |
+| `analytics/` | Per-publication analytics logs and published-video metadata |
 
-## Video storage policy
+## Storage split
 
-This repository uses a **rolling 1-video retention policy**.
+- **GitHub** stores only production source files, scripts, bibles, sources, reference images/assets, and published video metadata (YouTube video ID, published URL, production metadata, analytics logs). Large video files are never stored here.
+- **YouTube** hosts published videos. YouTube should not be assumed as the sole master backup if archival backups are needed later.
+- **Temporary render storage** holds videos only until YouTube upload and processing are verified complete. A rendered video is never deleted from temporary storage before that verification.
 
-- Keep **only the latest/previous finished video** in `latest-video/`.
-- Delete the previous week's video **only when** uploading the next new video, so at most one video lives in `latest-video/` at any time.
-- All scripts, notes, Production Bible, Series/Universe Bibles, source lists, and approved reference assets stay permanently in the repository.
-
-Git ignores video files globally (`*.mp4`, `*.mov`, `*.mkv`, `*.webm`, `*.avi`, `*.m4v`). The exception is `latest-video/`, which may hold the single rolling latest video (`.mp4`, `.mov`, or `.webm`). Intermediate and temporary videos stay ignored and must not be committed.
+Git ignores all video files (`*.mp4`, `*.mov`, `*.mkv`, `*.webm`, `*.avi`, `*.m4v`, and other video formats). Intermediate and temporary videos must not be committed.
