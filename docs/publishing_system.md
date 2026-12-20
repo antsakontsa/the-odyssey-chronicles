@@ -2,26 +2,70 @@
 
 This document covers where files live, how videos are published, cadence, short-form distribution, the YouTube production standard, owner approval, analytics, and the rollout roadmap. Universe canon lives in [`universe_bible.md`](universe_bible.md). Production craft and QA live in [`production_system.md`](production_system.md).
 
-## Video and metadata storage architecture
+## 3-pillar storage and media architecture
 
-GitHub's 100 MB file limit means large video files do not belong in this repository.
+Storage is split across three connected pillars. GitHub's 100 MB file limit means large video files do not belong in this repository.
 
-**GitHub stores ONLY:**
+### GitHub (`antsakontsa/the-odyssey-chronicles`)
 
-- Production source files
+Source of truth for:
+
 - Scripts
-- Bibles
-- Sources
-- Reference images and assets
-- Published video metadata: YouTube video ID, published URL, production metadata, and analytics logs
+- The 3 docs: `universe_bible.md`, `production_system.md`, `publishing_system.md`
+- Source lists
+- Approved reference images
+- YouTube video IDs
+- Published URLs
+- Production metadata
+- Analytics logs
 
-GitHub **never** stores large video files.
+GitHub stores **no large video files**. Local copies of repository source files are not maintained.
 
-**YouTube hosts published videos.** YouTube should not be assumed as the sole master backup if archival backups are needed later.
+### Google Drive (`The Odyssey Chronicles/`)
 
-**Temporary render storage** holds videos only until YouTube upload and processing are verified complete. A rendered video is never deleted from temporary storage until that verification is done. See the temporary render storage rule in [`production_system.md`](production_system.md).
+Media vault for rendered videos, shorts, thumbnails, audio, and pre-publication review staging.
 
-`antsakontsa/the-odyssey-chronicles` is the single source of truth for repository content. Local copies of source files are not maintained.
+Exact folder structure:
+
+```
+The Odyssey Chronicles/
+├── Videos/
+│   ├── Episodes/          EP001.mp4, EP002.mp4, ...
+│   ├── Shorts/            EP001_SHORT01.mp4, ...
+│   └── Temporary/
+└── Production/
+    ├── Thumbnails/
+    └── Audio/
+```
+
+- `The Odyssey Chronicles/Videos/Episodes/` — finished long episodes (`EP001.mp4`, `EP002.mp4`, ...)
+- `The Odyssey Chronicles/Videos/Shorts/` — finished short-form videos (`EP001_SHORT01.mp4`, ...)
+- `The Odyssey Chronicles/Videos/Temporary/` — working and review copies before publication
+- `The Odyssey Chronicles/Production/Thumbnails/` — thumbnail files
+- `The Odyssey Chronicles/Production/Audio/` — production audio files
+
+### YouTube
+
+Distribution platform for published videos. YouTube should not be assumed as the sole master backup if archival backups are needed later. The Google Drive vault holds the rendered media files.
+
+## Production-to-publish media flow
+
+1. Render the video in the temporary workspace.
+2. Upload it to Google Drive.
+3. The owner reviews and approves.
+4. Upload to YouTube.
+5. Verify YouTube processing is complete.
+6. The temporary video file may then be removed.
+
+A rendered video is never deleted from temporary storage until YouTube upload and processing are verified complete. See [`production_system.md`](production_system.md).
+
+## Future 4-agent phased architecture
+
+After Phases 1–2 of the rollout pass, a 4-agent architecture may be built with approval gates:
+
+Showrunner / Izzy role → Science & Script → Scientific review → Production & QA → Production review → Publishing & Analytics → User Approval → YouTube.
+
+This architecture is built only after Phases 1–2 pass. Until then, publishing stays semi-automated and owner-approved.
 
 ## Publishing cadence with quality gate
 

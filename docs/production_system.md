@@ -1,6 +1,6 @@
 # Production System
 
-This document covers how episodes are made: narrative modes, performance, sound, picture quality, scientific presentation, operational guardrails, QA, and temporary render handling. Universe canon lives in [`universe_bible.md`](universe_bible.md). Publishing, cadence, and storage architecture live in [`publishing_system.md`](publishing_system.md).
+This document covers how episodes are made: narrative modes, performance, sound, picture quality, scientific presentation, operational guardrails, QA, and temporary render handling. Universe canon lives in [`universe_bible.md`](universe_bible.md). Publishing, cadence, and the 3-pillar storage architecture live in [`publishing_system.md`](publishing_system.md).
 
 ## Three narrative modes
 
@@ -105,8 +105,15 @@ Standing QA rules:
 
 ## Temporary render storage rule
 
-Render videos in temporary workspace storage. Temporary render storage holds videos only until YouTube upload and processing are verified complete.
+Render videos in temporary workspace storage, then follow the production-to-publish media flow:
+
+1. Render the video in the temporary workspace.
+2. Upload it to Google Drive (`The Odyssey Chronicles/`).
+3. The owner reviews and approves.
+4. Upload to YouTube.
+5. Verify YouTube processing is complete.
+6. The temporary video file may then be removed.
 
 **Never delete a rendered video from temporary storage until YouTube upload and processing are verified complete.**
 
-Temporary renders, intermediate exports, and other video files are never committed to GitHub. GitHub stores source files and published-video metadata only. See [`publishing_system.md`](publishing_system.md) for the full storage split.
+Temporary renders, intermediate exports, and other video files are never committed to GitHub. GitHub stores scripts, the 3 docs, source lists, approved reference images, YouTube video IDs, published URLs, production metadata, and analytics logs. Google Drive is the media vault. YouTube is the distribution platform. See [`publishing_system.md`](publishing_system.md) for the full 3-pillar storage architecture, Drive folder structure, and the future 4-agent approval-gate plan.

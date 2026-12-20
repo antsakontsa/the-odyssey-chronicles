@@ -12,11 +12,11 @@ Canon, production craft, and publishing rules are split so a production-tool cha
 
 - [`docs/universe_bible.md`](docs/universe_bible.md) — world, characters, ARK & HELIOS, continuity logs
 - [`docs/production_system.md`](docs/production_system.md) — how episodes are made, scientific rigor, QA, temporary renders
-- [`docs/publishing_system.md`](docs/publishing_system.md) — storage architecture, cadence, short-form, approval, analytics
+- [`docs/publishing_system.md`](docs/publishing_system.md) — 3-pillar storage, cadence, short-form, approval, analytics
 
 Episode 1's script is in [`episodes/ep01/script.md`](episodes/ep01/script.md).
 
-`antsakontsa/the-odyssey-chronicles` is the single source of truth. Local copies are not maintained.
+`antsakontsa/the-odyssey-chronicles` is the GitHub source of truth for scripts, docs, source lists, approved reference images, and published-video metadata. Local copies of those source files are not maintained.
 
 ## Repository layout
 
@@ -56,10 +56,24 @@ Episode 1's script is in [`episodes/ep01/script.md`](episodes/ep01/script.md).
 | `assets/scenes/` | Approved reusable scene references |
 | `analytics/` | Per-publication analytics logs and published-video metadata |
 
-## Storage split
+## 3-pillar storage and media architecture
 
-- **GitHub** stores only production source files, scripts, bibles, sources, reference images/assets, and published video metadata (YouTube video ID, published URL, production metadata, analytics logs). Large video files are never stored here.
-- **YouTube** hosts published videos. YouTube should not be assumed as the sole master backup if archival backups are needed later.
-- **Temporary render storage** holds videos only until YouTube upload and processing are verified complete. A rendered video is never deleted from temporary storage before that verification.
+- **GitHub (`antsakontsa/the-odyssey-chronicles`)** is the source of truth for scripts, the 3 docs (`universe_bible.md`, `production_system.md`, `publishing_system.md`), source lists, approved reference images, YouTube video IDs, published URLs, production metadata, and analytics logs. Large video files are never stored here.
+- **Google Drive (`The Odyssey Chronicles/`)** is the media vault for rendered videos, shorts, thumbnails, audio, and pre-publication review staging:
+  - `The Odyssey Chronicles/Videos/Episodes/` (`EP001.mp4`, `EP002.mp4`, ...)
+  - `The Odyssey Chronicles/Videos/Shorts/` (`EP001_SHORT01.mp4`, ...)
+  - `The Odyssey Chronicles/Videos/Temporary/`
+  - `The Odyssey Chronicles/Production/Thumbnails/`
+  - `The Odyssey Chronicles/Production/Audio/`
+- **YouTube** is the distribution platform for published videos.
+
+Production-to-publish media flow:
+
+1. Render the video in the temporary workspace.
+2. Upload it to Google Drive.
+3. The owner reviews and approves.
+4. Upload to YouTube.
+5. Verify YouTube processing is complete.
+6. The temporary video file may then be removed.
 
 Git ignores all video files (`*.mp4`, `*.mov`, `*.mkv`, `*.webm`, `*.avi`, `*.m4v`, and other video formats). Intermediate and temporary videos must not be committed.
