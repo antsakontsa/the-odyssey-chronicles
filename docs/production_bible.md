@@ -113,7 +113,7 @@ The Odyssey Chronicles on jatkuva, elokuvallinen ja tieteeseen perustuva avaruus
 ## LUKITUT LIIKETOIMINTA- JA JULKAISUPÄÄTÖKSET (Antti, 20.12.2026)
 
 - **Pipin äänikaanon (LUKITTU):** Pip kommunikoi vain ilmeikkäillä elektronisilla R2-D2-tyylisillä piippauksilla, joilla on selvästi erilaisia tunnetiloja — ei koskaan puhuttua englantia. Nora ymmärtää Pipiä luontaisesti; katsojalle viesti välittyy Noran reaktion tai hienovaraisen tekstityksen kautta.
-- **Julkaisutahti:** Aloitus 1 pitkä YouTube-jakso/vko + 3–5 YouTube Shortsia, 3–5 TikTokia ja 3–5 Instagram Reelsiä/vko. Nosto 2 pitkään jaksoon/vko vasta kun putki ja laatu on todistettu. Shortsit toimivat itsenäisesti ja antavat oman kiinnostavan tiedon, ja niissä on mahdollisuuksien mukaan Related Video -linkki vastaavaan pitkään jaksoon.
+- **Julkaisutahti:** Aloitus 2 pitkää YouTube-jaksoa/vko + 3–5 YouTube Shortsia, 3–5 TikTokia ja 3–5 Instagram Reelsiä/vko. Shortsit toimivat itsenäisesti ja antavat oman kiinnostavan tiedon, ja niissä on mahdollisuuksien mukaan Related Video -linkki vastaavaan pitkään jaksoon.
 - **Puoliautomaattinen julkaisu:** Izzy valmistelee valmiin videon, otsikon, kuvauksen, hashtagit, pikkukuvan ja ehdotetun julkaisuajan; Antti tarkastaa ja hyväksyy ennen mitään julkista julkaisua. Ei monimutkaisia API-integraatioita alussa.
 - **Pakollinen analytiikkaloki (per julkaisu):** näyttökerrat, keskimääräinen katseluaika (AVD), katseluprosentti, klikkausprosentti (pitkät videot), tilaajamäärä ja sen kehitys, Shortsista pitkään videoon siirtyneet (kun saatavilla). Huom: YouTuben suositukset perustuvat useisiin katsojakohtaisiin signaaleihin; mikään yksittäinen mittari ei takaa näkyvyyttä.
 - **5-vaiheinen etenemissuunnitelma:**
@@ -183,4 +183,5 @@ Laajenemista varten ylläpidetään Universe Bible -kokonaisuutta, johon kirjata
 
 ### GitHub-tallennus ja videoiden säilytyspolitiikka (20.12.2026)
 - **GitHub-repo:** Kaikki muistiinpanot, tuotantoraamattu, Series/Universe Bible, käsikirjoitukset, lähdeluettelot ja hyväksytyt referenssikuvat tallennetaan pysyvästi omaan GitHub-repositorioon.
+- **Yksi totuuden lähde:** `antsakontsa/the-odyssey-chronicles` on ainoa totuuden lähde; paikallisia kopioita ei ylläpidetä.
 - **Videoiden säilytys (rolling 1-video):** Repositoriossa pidetään vain viimeisin/edellinen valmis video kansiossa `latest-video/`. Edellisen viikon video poistetaan vasta, kun seuraava uusi video ladataan, joten `latest-video/`-kansiossa on kerrallaan enintään yksi video. Kaikki käsikirjoitukset, muistiinpanot, Production Bible, Series/Universe Bible, lähdeluettelot ja hyväksytyt referenssiassetit säilyvät repossa pysyvästi. Väliaikaiset ja kesken olevat videotiedostot jätetään repon ulkopuolelle `.gitignore`-säännöllä, lukuun ottamatta `latest-video/`-kansion yhtä rolling-videota.
