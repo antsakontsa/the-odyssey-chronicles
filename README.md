@@ -30,7 +30,8 @@ The production rules, canon, and continuity live in [`docs/production_bible.md`]
 │   ├── environments/
 │   ├── audio/
 │   └── scenes/
-└── analytics/
+├── analytics/
+└── latest-video/
 ```
 
 | Path | Purpose |
@@ -43,11 +44,14 @@ The production rules, canon, and continuity live in [`docs/production_bible.md`]
 | `assets/audio/` | Reusable audio references and sound-profile notes |
 | `assets/scenes/` | Approved reusable scene references |
 | `analytics/` | Per-publication analytics logs |
+| `latest-video/` | The single rolling latest/previous finished video |
 
 ## Video storage policy
 
-Finished videos are **never** stored in this GitHub repository.
+This repository uses a **rolling 1-video retention policy**.
 
-Videos are published only on YouTube. Local and temporary video files are deleted after publication. Git ignores all video files (`*.mp4`, `*.mov`, `*.mkv`, `*.webm`, `*.avi`, `*.m4v`) so they cannot be committed here.
+- Keep **only the latest/previous finished video** in `latest-video/`.
+- Delete the previous week's video **only when** uploading the next new video, so at most one video lives in `latest-video/` at any time.
+- All scripts, notes, Production Bible, Series/Universe Bibles, source lists, and approved reference assets stay permanently in the repository.
 
-This repository holds notes, the production bible, scripts, source lists, approved reference images, reusable production assets, and analytics logs.
+Git ignores video files globally (`*.mp4`, `*.mov`, `*.mkv`, `*.webm`, `*.avi`, `*.m4v`). The exception is `latest-video/`, which may hold the single rolling latest video (`.mp4`, `.mov`, or `.webm`). Intermediate and temporary videos stay ignored and must not be committed.

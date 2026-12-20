@@ -1,6 +1,10 @@
-# Finished videos are published exclusively on YouTube and never stored in this repository.
+# Rolling 1-video retention: keep only the latest/previous finished video in latest-video/.
+# Delete the previous week's video only when uploading the next new video, so at most
+# one video lives in latest-video/ at any time. Intermediate and temporary videos stay ignored.
+# All scripts, notes, Production Bible, Series/Universe Bibles, source lists, and approved
+# reference assets stay permanently in this repository.
 
-# Video files
+# Video files (ignored globally)
 *.mp4
 *.mov
 *.mkv
@@ -13,6 +17,12 @@
 *.WEBM
 *.AVI
 *.M4V
+
+# Allow the single rolling latest video in latest-video/
+!latest-video/
+!latest-video/*.mp4
+!latest-video/*.mov
+!latest-video/*.webm
 
 # Temporary build and render caches
 *.tmp
