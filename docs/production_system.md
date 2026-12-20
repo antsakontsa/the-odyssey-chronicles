@@ -12,7 +12,11 @@ This document covers how episodes are made: directing style, narrative modes, pe
 
 - **Standardized grounded 3D CGI style:** ALL characters — Nora, Pip, and every background ARK resident — must share **one standardized, grounded, human-proportioned 3D CGI animation style**: natural human head-to-body proportions, natural human eye size, and warm cinematic 3D lighting and shading.
 - **Forbidden prompt terms:** Strictly **FORBID** `"Pixar"`, `"Disney"`, `"chibi"`, or oversized cartoon eyes/heads in all image and video generation prompts.
+- **Approved Master Style References:** `nora_pip_master_ref.png` + `master_style_anchor.png` are the approved Master Style References, replacing `character_sheet_v2.jpg`.
 - **Mandatory pre-animation gate:** Every episode keyframe must use the locked **Master Style Anchor image** + **Master Character Reference** + verbatim **Master Style Prompt Prefix**, and must pass a **Visual Style Parity Gate BEFORE video animation starts**.
+- **Verbatim Master Style Prompt Prefix (LOCKED):**
+
+> `Stylized 3D CGI animated feature film still, rendered EXACTLY like the people in the reference image: simplified smooth CGI character models with soft clay-like matte skin, slightly stylized but natural adult human proportions, small natural-sized eyes (same eye size as the residents in the reference), simple hair shapes, soft warm golden cinematic lighting, matte-painterly textures. Characters must look like the same 3D movie as the reference residents. Strictly NOT photorealistic, NOT a real photograph, NOT live-action, and NOT Pixar/Disney cartoon: no large eyes, no big head, no doll face.`
 
 ## Three narrative modes
 

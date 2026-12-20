@@ -21,6 +21,8 @@ Source of truth for:
 
 GitHub stores **no large video files**. Local copies of repository source files are not maintained.
 
+**Standing update rule:** All canon, doc, script, schedule, and asset updates are pushed automatically to GitHub without waiting locally. Rendered videos go to Google Drive.
+
 ### Google Drive (`The Odyssey Chronicles/`)
 
 Media vault for rendered videos, shorts, thumbnails, audio, and pre-publication review staging.
@@ -75,9 +77,44 @@ This architecture is built only after Phases 1–2 pass. Until then, publishing 
 
 ## Short-form clarification
 
-Publish **3–5 distinct short-form pieces per week**. Each piece is exported or adapted into platform-specific versions for YouTube Shorts, TikTok, and Instagram Reels. This is not 9–15 separate concepts.
+Publish **4 distinct short-form pieces per week**. Each piece is exported or adapted into platform-specific versions for YouTube Shorts, TikTok, and Instagram Reels. This is not 12 separate concepts.
 
-Each short-form piece works on its own and gives its own interesting fact. Where possible, it includes a YouTube Related Video link to the corresponding long episode.
+Each short-form piece works on its own and gives its own interesting fact. Where possible, it includes a YouTube Related Video link to the corresponding long episode. Short-form drops stay separate from long-form drops so they can discover new viewers and funnel them into full episodes.
+
+## Testable US-Weighted Publishing Schedule & Analytics Optimization Loop
+
+Anchor all schedules automatically to `America/New_York` (ET), with automatic DST handling, so Finnish/US seasonal shifts never break timing.
+
+This is a **testable baseline schedule**, grounded in 2025–2026 vidIQ / Buffer / TrendReport studies. Refine it from real channel data via YouTube Studio (`Analytics -> Audience -> When your viewers are on YouTube`).
+
+### Long-form episodes
+
+2 per week, quality-gated — only when the pipeline reliably delivers acceptable quality:
+
+- Saturday 12:00 ET (~19:00 Helsinki)
+- Sunday 12:00 ET (~19:00 Helsinki)
+
+### Short-form
+
+4 per week, separate from long-form drops:
+
+- Tuesday 18:00 ET (~01:00 next day Helsinki)
+- Thursday 18:00 ET (~01:00 next day Helsinki)
+- Friday 18:00 ET (~01:00 next day Helsinki)
+- Saturday 18:00 ET (~01:00 next day Helsinki)
+
+### Audience target
+
+Target US viewers primarily while welcoming global English-speaking audiences (Canada, UK, Australia, Europe).
+
+### Mandatory Publishing & Analytics tracking metrics
+
+- US watch-time share
+- Views by country
+- RPM by country
+- Average view duration (AVD)
+- 24h and 48h launch performance by day/time
+- Shorts-to-long-form viewer conversions
 
 ## 6-point YouTube production standard
 
@@ -110,12 +147,17 @@ Format: long episode | short-form piece
 Related long episode (if short-form):
 
 Views:
+Views by country:
+US watch-time share:
+RPM by country:
 Average view duration (AVD):
 Average percentage viewed:
 Click-through rate (long videos):
 Subscriber count:
 Subscriber change:
-Shorts-to-long-video transitions (when available):
+24h launch performance:
+48h launch performance:
+Shorts-to-long-form viewer conversions:
 
 Notes:
 ```
