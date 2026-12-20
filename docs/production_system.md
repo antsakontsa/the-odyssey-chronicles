@@ -1,64 +1,77 @@
 # Production System
 
-This document covers how episodes are made: narrative modes, performance, sound, picture quality, scientific presentation, operational guardrails, QA, and temporary render handling. Universe canon lives in [`universe_bible.md`](universe_bible.md). Publishing, cadence, and the 3-pillar storage architecture live in [`publishing_system.md`](publishing_system.md).
+This document covers how episodes are made: directing style, narrative modes, performance, sound and audio mix rules, picture quality, scientific presentation, operational guardrails, QA, and temporary render handling. Universe canon lives in [`universe_bible.md`](universe_bible.md). Publishing, cadence, and the 3-pillar storage architecture live in [`publishing_system.md`](publishing_system.md).
+
+## Cinematic Documentary-Adventure Directing Guideline (LOCKED)
+
+- **Explore the wider world freely:** The camera must NOT stay glued to Nora and Pip continuously. Cut freely across Earth, orbital construction, ARK's rotating biosphere, ordinary residents, scientists, maintenance robots, laboratories, cryo-seed vaults, life-support machinery, and deep space. Visual storytelling serves the world and the science first.
+- **Concrete character activities (no aimless walking-and-talking):** Whenever Nora and Pip appear on screen, show them performing **concrete, purposeful activities** — examining holographic orbital models, scanning botanical or water samples, checking HELIOS sensor pods and cockpit instruments, or observing a destination through the panoramic viewport — rather than simply walking down corridors talking.
+- **Unified grounded 3D CGI parity:** Nora, Pip, background ARK residents, and maintenance robots must all share the exact same standardized, grounded, human-proportioned 3D CGI animation style (natural human head-to-body proportions, natural human eye size, warm cinematic 3D lighting and shading) and fluid motion quality across every shot — never mixing mismatched styles, oversized cartoon eyes/heads, or frozen low-detail crowds.
+
+## Visual Style Standardization Rule (LOCKED)
+
+- **Standardized grounded 3D CGI style:** ALL characters — Nora, Pip, and every background ARK resident — must share **one standardized, grounded, human-proportioned 3D CGI animation style**: natural human head-to-body proportions, natural human eye size, and warm cinematic 3D lighting and shading.
+- **Forbidden prompt terms:** Strictly **FORBID** `"Pixar"`, `"Disney"`, `"chibi"`, or oversized cartoon eyes/heads in all image and video generation prompts.
+- **Mandatory pre-animation gate:** Every episode keyframe must use the locked **Master Style Anchor image** + **Master Character Reference** + verbatim **Master Style Prompt Prefix**, and must pass a **Visual Style Parity Gate BEFORE video animation starts**.
 
 ## Three narrative modes
 
-- Nora's visual performance with Pip, mouth naturally closed.
-- Nora's warm documentary voiceover narration.
-- Independent cinematic science visualizations.
+- Nora's visual performance with Pip (concrete activities, mouth naturally closed).
+- Nora's warm 1st-person documentary voiceover narration (`NORA (V.O.)` — "I / we").
+- Independent cinematic science and world visualizations.
 
 Nora and Pip do not need to stay on screen continuously. Cut freely to their POV and to independent phenomenon visualizations while Nora's voiceover carries the story. When a scientific phenomenon is being explained, the picture may leave the ARK or HELIOS environment entirely. Visual storytelling serves the subject; characters are not forced into every shot.
 
-## No Lip-Sync / Voiceover Narration Only (LOCKED)
+## First-Person Voiceover Only / Zero Lip-Sync (LOCKED)
 
-Never generate on-camera lip-sync or talking mouths for Nora. Nora acts, walks, observes, smiles subtly, and interacts visually with Pip with her mouth naturally closed while her warm documentary voiceover narration tells the story. This eliminates AI face/mouth morphing and creates a sleek animated documentary journal style.
+- **100% first-person voiceover (`NORA (V.O.)`):** Every episode is narrated exclusively in Nora's first-person voice ("I / we") from start to finish. Never switch to third-person narration ("Meet Nora...") and never write on-camera spoken dialogue lines.
+- **Zero lip-sync:** Never generate on-camera lip-sync or talking mouths for Nora. Nora acts, examines instruments, observes, smiles subtly, nods, and interacts visually with Pip with her mouth naturally closed while her warm documentary voiceover tells the story. This eliminates AI face/mouth morphing and creates a sleek animated documentary-adventure style.
 
 ## Restrained hand gestures
 
-Nora's hands are free (no tablet), but she does not constantly spread or wave them. Gestures are used selectively to emphasize an important point or to indicate something being shown.
+Nora's hands are free (no tablet), but she does not constantly spread or wave them. Gestures are used selectively to inspect equipment, adjust a holographic display, or react naturally to Pip.
 
 ## POV and cinematic cutaways
 
-Nora and Pip are not continuously on screen. Cut freely to their point of view and to independent visualizations (planets, black holes, and similar) when Nora's narration carries the story.
+Nora and Pip are not continuously on screen. Cut freely to their point of view and to independent visualizations (planets, moons, rotating habitats, black holes, and similar) when Nora's narration carries the story.
 
 The ARK and other environments also live without the leads: ordinary people, maintenance robots, and background work. Avoid excessive repetition of the same camera angles, animations, camera moves, and scene structures. Movement is natural and smooth: no artificial camera motion, jitter, or unnecessary movement. Use animation, 3D visualization, infographics, and scale shots whenever they help understanding.
 
 ## Background Character 3D Parity & Dynamic Shot Pacing
 
-Background ARK residents and maintenance robots must be modeled, lit, and animated in the exact same high-craft 3D animated character style and fluid motion quality as Nora & Pip — never frozen statues or distant low-detail crowds.
+Background ARK residents and maintenance robots must be modeled, lit, and animated in the exact same high-craft feature-film 3D animated character style and fluid motion quality as Nora & Pip — never frozen statues or distant low-detail crowds.
 
 Prefer crisp 5–6 second dynamic shots over long static shots:
 
-- Living resident cutaways
-- Tight Nora & Pip character beats
-- Cinematic POV/environment cutaways
+- Living resident and world cutaways
+- Concrete Nora & Pip activity beats
+- Cinematic POV and science/environment cutaways
 
-## Pip's locked chirp-only audio canon
+## Pip's locked hovering & chirp-only canon
 
-Pip communicates only with expressive electronic R2-D2-style chirps that have clearly different emotional states — never spoken English. Nora understands Pip naturally; the viewer receives the meaning through Nora's reaction or a subtle subtitle. Pip's electronic sounds form a restrained, personal sound profile that fits the situation. Subtle curious droid chirps land in natural pauses.
+- **Always hovering:** Pip is a small matte-white and brass spherical drone that **always hovers/glides smoothly in mid-air** — never wheeled, never rolling.
+- **Chirp-only audio:** Pip communicates exclusively with expressive electronic R2-D2-style chirps that convey clear emotional states — never spoken English. Nora understands Pip naturally; the viewer receives the meaning through Nora's visual reaction, narration, or a subtle italicized cue. Pip's electronic sounds form a restrained, personal sound profile that lands cleanly in natural pauses.
 
 ## Locked Voice Identity (ALWAYS THE SAME)
 
-- **Nora's voice MUST ALWAYS remain the exact same voice** across every long episode, Short/Reel/TikTok, and test. Use the exact same TTS engine, speaker ID (`en-US-AriaNeural` once approved by owner), pitch, calm documentary rate, and EQ chain. Never substitute or drift to another voice without explicit owner approval.
+- **Nora's voice MUST ALWAYS remain the exact same voice** across every long episode, Short/Reel/TikTok, and test. Use the exact same commercial-safe TTS engine, speaker ID, pitch, calm documentary rate (`0.90x`), and warm EQ chain (`highpass 70 Hz`, `+2.2 dB @ 220 Hz`, `-3.0 dB @ 5200 Hz`, gentle `2.5:1` compression, `-16 LUFS`). Never substitute or drift to another voice without explicit owner approval.
+- **Leading commercial-safe local TTS candidate (pending owner sign-off):** **Kokoro-82M (`kokoro-onnx`, Apache 2.0 license)** — 100% free, unlimited, local CPU execution, fully permitted for monetized YouTube channels, with locked warm female voices (e.g., `af_heart` at `0.90x`). Free tiers that prohibit commercial YouTube monetization (such as `edge-tts`, Azure Free F0, ElevenLabs Free, Fish Audio Free, F5-TTS, and XTTS-v2) are excluded from the permanent channel voice lock.
 - **Pip's electronic chirp profile** must also use the exact same synthesis palette and emotional tone family across all episodes.
 
-## Environment soundscapes
+## Audio Mix Rule & Environment Soundscapes (LOCKED)
 
-- A mood-matched music bed plus diegetic detail sounds in every scene.
-- The ARK, HELIOS, planetary surfaces, and space-research situations each have their own distinct soundscape.
-- Background sounds as the situation requires: faint crowd murmur, footsteps, machine hum, robot movement, ventilation, work, welding, and technological operating sounds.
-- Speech is always the top layer; music and ambience sit clearly underneath.
-- Ambience does not vanish at random in the middle of a space; the soundscape follows the picture.
-- Effects are synced to visual events (for example HELIOS's startup sound at the moment of startup).
-- Intentional silence is used; not everything is filled with music.
-- Every video is checked on headphones and speakers; speech stays clear on mobile.
+- **NO continuous synthetic background drones (LOCKED):** **NEVER** use continuous synthetic hull hum, air-circulation drones, or noisy ambient hiss in the background — they fatigue viewers and muddy narration.
+- **Clean music bed under voiceover:** Fill the background cleanly with **quiet, mood-fitting cinematic music** sitting clearly underneath Nora's voiceover (speech is always the top layer).
+- **Brief, tasteful spot SFX only:** Reserve environmental and mechanical sounds (waterfalls, footsteps, holographic chimes, scanner sweeps, ship latches, and HELIOS's distinctive harmonic startup) strictly for **brief, tasteful spot sound effects (SFX)** synced to specific visual moments.
+- **Distinct world signatures:** ARK, HELIOS, planetary surfaces, and deep-space vistas each keep their own musical mood and spot-SFX palette.
+- **Intentional silence:** Use brief, deliberate musical breaths and quiet moments at transitions rather than wall-to-wall sound.
+- **Playback check:** Every video is checked on headphones and speakers so speech stays crisp and fatigue-free on mobile and desktop alike.
 
 ## Picture and motion quality
 
-- Nora: native smooth animation movement; exactly two hands in every frame; emotional state matches the story; mouth naturally closed, with no on-camera lip-sync.
-- Natural, smooth animation. No artificial camera motion, jitter, or unnecessary movement.
-- Background residents and maintenance robots match Nora & Pip in 3D craft and fluid motion.
+- Nora: native smooth animation movement; unified feature-film 3D style matching background residents; exactly two hands in every frame; emotional state matches the story; mouth naturally closed, with zero on-camera lip-sync.
+- Pip: always hovering smoothly, never wheeled or rolling.
+- Natural, smooth animation. No artificial camera motion, jitter, frozen background figures, or static-water still-frame artifacts.
 
 ## 1080p Full HD standard
 
@@ -71,17 +84,17 @@ The series no longer promises "100% scientific accuracy." The working standard i
 
 - All factual claims are based on reliable sources.
 - Uncertainties are stated openly.
-- Theories are distinguished from confirmed observations.
+- Theories and future engineering concepts are distinguished clearly from confirmed observations and existing hardware.
 - Phenomena are never oversimplified in a way that alters meaning.
 - Unverified information is never presented as fact.
 
 Supporting rules that remain in force:
 
 - **Fictional frame, real science:** The future, Nora, Pip, and the vessels are fiction; all other scientific information is based on real research.
-- **Source priority:** NASA, ESA, other space agencies, universities, and peer-reviewed publications.
-- **Claim checking:** Every major claim, number, measurement, and date is checked against the original or official source.
+- **Source priority:** NASA, ESA, other space agencies, universities, Crop Trust / institutional archives, and peer-reviewed publications.
+- **Claim checking:** Every major claim, number, measurement, and date is checked live against the original or official source.
 - **Uncertainty:** Confirmed observations, theories, hypotheses, and open questions are kept distinct; speculation is not presented as fact.
-- **Source list:** Every episode includes direct links to the sources that specifically support the video's claims.
+- **Source list:** Every episode includes direct links to the verified sources that specifically support the video's claims.
 - **Visual accuracy:** Proportions, colors, surfaces, and properties are as correct as possible; artistic visualization must not mislead.
 - **No invented results:** Research results, observations, statistics, or sources are never invented.
 
@@ -96,8 +109,8 @@ Supporting rules that remain in force:
 - A strong opening: interest is created in the first 30 seconds; no long logo animations or unnecessary introductions.
 - A story hook: an interesting question, observation, or mystery at the start, which the episode answers.
 - Natural progress: no artificial suspense or padding; every scene brings new information, atmosphere, or story.
-- Visual rhythm: alternate voiceover character beats, living resident cutaways, wide space views, details, animations, and infographics.
-- Accessibility: clear English subtitles; understandable even to viewers who do not know space science.
+- Visual rhythm: alternate concrete Nora & Pip activity beats, living resident cutaways, wide space views, details, animations, and infographics.
+- Accessibility: clear English subtitles (exact canon spelling, e.g., `ARK`, never `A.R.K.`); understandable even to viewers who do not know space science.
 - International audience: avoid unnecessarily difficult vocabulary; complex concepts are explained without losing accuracy.
 - Respect for the viewer: no misleading titles, exaggerated promises, or distorting thumbnails.
 
@@ -105,16 +118,14 @@ Supporting rules that remain in force:
 
 Before delivery, check:
 
-- Script
-- Facts and sources, against the Scientific Rigor Standard
-- Audio quality
-- Voice identity matches the locked profile: Nora's exact same TTS engine, speaker ID, pitch, calm documentary rate, and EQ chain; Pip's exact same chirp synthesis palette and emotional tone family
-- Subtitles
-- Animation continuity
-- Image correctness against approved references
-- No Nora lip-sync or talking mouths; voiceover narration only
-- Background residents and maintenance robots match Nora & Pip in 3D craft and motion
-- Shot pacing prefers crisp 5–6 second dynamic shots over long static shots
+- Script (100% 1st-person `NORA (V.O.)`, zero lip-sync, standalone + serialized continuity)
+- Facts and sources, verified live against the Scientific Rigor Standard
+- Audio quality and **Audio Mix Rule**: clean quiet cinematic music bed + brief tasteful spot SFX only; **zero** continuous synthetic hull hum, air-circulation drones, or ambient hiss
+- Voice identity matches the locked commercial-safe profile (Kokoro-82M candidate once signed off by owner, `0.90x` pace, warm EQ chain; Pip's exact chirp synthesis palette)
+- Subtitles (spelling, spacing, canon names such as `ARK` and `HELIOS`)
+- Visual Style Standardization & Parity Gate passed BEFORE video animation starts (Master Style Anchor + Master Character Reference + verbatim Master Style Prompt Prefix; grounded human-proportioned 3D CGI across Nora, Pip, background residents, and maintenance robots; zero forbidden Pixar/Disney/chibi/oversized-eyes drift; no frozen figures or static water)
+- Image correctness against approved references (Nora has no tablet, two hands, mouth closed; Pip always hovering)
+- Concrete Nora & Pip activity beats (not just walking and talking) and crisp 5–6 second dynamic shot pacing
 - Connection to earlier episodes and universe canon
 - 1080p Full HD delivery (`1920x1080` or `1080x1920`)
 

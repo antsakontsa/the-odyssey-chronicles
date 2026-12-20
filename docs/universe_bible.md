@@ -6,23 +6,23 @@ This document is the locked universe canon for *The Odyssey Chronicles*. Product
 
 ## World and history
 
-- **Series:** The Odyssey Chronicles — a chronological animated space adventure (English speech, international audience).
-- **World:** Earth's resources ran out. Millions of people were evacuated onto several enormous rotating ark-motherships (tens of thousands to ~100,000 residents per ship) with seed banks. Departure is shown as humanity's greatest opportunity, not only as tragedy.
-- **Background residents:** Ordinary residents live in the background aboard the ARK, but there are no named side characters. Nora and Pip are the only speakers.
-- **Episodes 1–2 placement:** Episode 1 takes place entirely aboard the ARK and ends when Nora and Pip step into HELIOS on Pad 4. Episode 2 introduces HELIOS and the first launch toward the Moon.
+- **Series:** The Odyssey Chronicles — a chronological animated space-adventure documentary (English speech, international audience).
+- **World:** Humanity came to recognize a calm, grounded reality: Earth's resources were finite, and a single fragile planet could not hold humanity's curiosity forever. Rather than waiting for crisis or fleeing in desperation, humanity made a **deliberate, hopeful choice** to carry Earth's best science, culture, and biodiversity forward — building enormous rotating ark-motherships (housing tens of thousands of residents, living ecosystems, and cryo-seed vaults) to explore the universe together. Departure is framed unmistakably as an optimistic human choice to advance and explore, never as a dystopian escape.
+- **Background residents:** Ordinary residents live, work, garden, and study in the background aboard the ARK, rendered in the same feature-film 3D animation style as the leads, but there are no named side characters. Nora (via first-person documentary voiceover) and Pip (via expressive electronic chirps) remain the only storytelling duo.
+- **Episodes 1–2 placement:** Episode 1 (*A New Beginning*) introduces Earth, the engineering behind ARK's rotating biosphere and closed-loop life support, Nora and Pip, and **HELIOS** — ending with **HELIOS departing ARK into open space**. Episode 2 (*Europa – The Hidden Ocean Beneath the Ice*) launches HELIOS's first real scientific exploration mission to Jupiter's icy moon **Europa**.
 
 ## Nora and Pip
 
-- **Nora:** Stylized 3D woman, dark-blue brass-button trench coat, amber-yellow scarf, chestnut bob. NO tablet. Emotional state always matches the story (no default smile). Calm, warm documentary pace of about 125–135 words/minute. Native smooth animation movement. Exactly two hands in every frame.
-- **Pip:** Small hovering matte-white/brass spherical camera drone with a glowing cyan eye. Nora's personal robot companion.
-- **Speaking rule:** Nora and Pip are the only speaking duo. Ordinary residents may appear for scale and life, but they do not become named speaking characters.
+- **Nora:** Stylized feature-film 3D woman, dark-blue brass-button trench coat, amber-yellow scarf, chestnut bob. **NO tablet** (hands free). **100% first-person voiceover narration (`NORA (V.O.)` — "I / we") with zero on-camera lip-sync:** Nora communicates on screen purely through expressions, gazes, nods, and restrained gestures with her mouth naturally closed. Emotional state always matches the story (no default smile). Calm, warm documentary pace of about 125–135 words/minute (`0.90x`). Native smooth animation movement. Exactly two hands in every frame.
+- **Pip:** Small **always-hovering** matte-white and brass spherical camera drone with a glowing cyan eye lens and expressive micro-antennae (**NEVER wheeled or rolling**). Nora's personal robot companion and analytical partner.
+- **Communication canon:** Pip communicates strictly via expressive electronic R2-D2-style chirps and beeps — never spoken English. Nora understands Pip natively and conveys his meaning through her reaction, narration, and subtle italicized cues. Ordinary residents appear for scale and life, but do not become named speaking characters.
 
 Approved character reference: [`assets/characters/character_sheet_v2.jpg`](../assets/characters/character_sheet_v2.jpg).
 
 ## ARK and HELIOS (locked canon)
 
-- **ARK – The Mothership:** Humanity's vast mothership and moving home. It carries thousands of people: living quarters, greenhouses, farming areas, seed banks, laboratories, research centers, hospitals and other services, a command center, and HELIOS's maintenance and launch hangar. Interiors must feel like a complete, working, living society. Nora and Pip live aboard the ARK between journeys.
-- **HELIOS – The Exploration Vessel:** Nora and Pip's personal small exploration craft. Approved dome-shaped UFO style; matte-white and dark-blue surfaces, brass details, cyan-blue antigravity ring, panoramic glass dome, sensors and scanners. It studies planets, moons, and other targets at close range and can land on a surface when conditions allow. It has its own recognizable startup and movement sound world.
+- **ARK – The Mothership:** Humanity's vast rotating mothership and moving home. It carries tens of thousands of residents across living quarters, terraced parks, greenhouses, hydroponic farms, a Svalbard-inspired cryo-seed vault, laboratories, research centers, medical facilities, a life-support core, a command center, and HELIOS's maintenance and launch hangar (Pad 4). Interiors feel like a complete, working, living society. Nora and Pip live aboard the ARK between journeys.
+- **HELIOS – The Exploration Vessel:** Nora and Pip's personal small exploration craft. Approved dome-shaped UFO style; matte-white and dark-blue surfaces, brass details, cyan-blue anti-gravity ring, panoramic glass dome, multi-spectrum optical sensors, magnetometers, and adaptive landing struts. It studies planets, moons, and cosmic phenomena at close range and can land on a surface when conditions allow. It has its own recognizable harmonic startup and movement sound signature.
 - **Base rule:** ARK is home. HELIOS is the vehicle for exploration journeys. Names are not changed without separate approval.
 
 Approved vessel references:
@@ -34,14 +34,14 @@ Approved vessel references:
 - **Ongoing series history:** A Series Bible continuity document records each finished episode's events, findings, character experiences, vessel locations, and upcoming events.
 - **Event continuity:** A new episode must not contradict earlier ones. Characters do not forget their experiences, findings, or conversations.
 - **Chronological progress:** Journeys advance in a consistent time order as one continuous voyage, not as a random topic collection.
-- **Standalone viewing:** Every episode gives a new viewer enough context.
-- **Character personality:** Nora and Pip keep a recognizable personality, speech style, and mutual dynamic.
+- **Standalone viewing:** Every episode gives a new viewer enough context to enjoy it standalone while advancing Nora and Pip's serialized arc.
+- **Character personality:** Nora and Pip keep a recognizable personality, narration style, and mutual dynamic.
 - **Internal logic:** Vessel technology, procedures, environments, and society are shown consistently. New technologies are not invented at random.
 
 ## Strict 3D art-style consistency
 
-- All human characters are realized in the same high-quality 3D animation style.
-- All robot companions belong to the same technological and visual design family (materials, aesthetics, animation style), even though each has an individual design, personality, and sound profile.
+- All human characters — Nora and every background ARK resident — are realized in the exact same high-craft feature-film 3D animation style.
+- All robot companions and maintenance units belong to the same technological and visual design family (materials, aesthetics, animation style), even though each has an individual design, personality, and sound profile.
 - Modeling, textures, lighting, rendering, expressions, body language, and ARK architecture follow the same quality standard in every series.
 - Environments and color worlds may vary by topic (for example prehistory vs. deep space), but characters and technology must always look as if they belong to the same animation studio and the same universe. Never create a new series' characters in a different animation style.
 - Approved reference images and 3D resources are used actively in every production stage. A text instruction alone is not enough.
@@ -64,18 +64,18 @@ Chronology holds the whole together: every episode continues from the previous o
 
 ## Series Bible — continuity log
 
-### Episode 1
+### Episode 001
 
-- **1. Episode and title:** Episode 1 — Leaving Home: Why Humanity Built the Arks — And Where We Go Next (draft, not yet produced)
-- **2. Scientific topic:** Planetary boundaries (7/9 crossed), Svalbard seed vault, rotating space habitats (NASA 1975), ISS ECLSS 98% water recovery, ESA MELiSSA, NASA Veggie; route-map preview (Moon, Venus, Mars, Europa, Titan, black holes, quasars).
-- **3. Main events:** Earth's resources ran out; millions of people left in an ark fleet with seed banks. Nora and Pip travel from the observation deck to the biodome, residential quarter, navigation gallery, and hangar.
-- **4. Nora and Pip's experiences:** Nora mourns the loss of Earth but sees departure as humanity's greatest opportunity; they decide to explore the universe in chronological order.
-- **5. Character locations at the end:** Inside HELIOS on Pad 4, in the ARK hangar; glass dome closed.
-- **6. ARK and HELIOS:** ARK: traveling away from Earth, ~100,000 residents. HELIOS: first startup in the hangar, doors opening — not yet launched or introduced.
-- **7. Findings:** No new scientific findings (introductory episode).
-- **8. New permanent canon:** Humanity split across several arks; ARK is Nora and Pip's home; the ARK has a biodome, cryo-seed vault, navigation gallery, and hangar (Pad 4); HELIOS is their craft.
-- **9. Sources:** 14 verified sources (see the source section in [`episodes/ep01/script.md`](../episodes/ep01/script.md)).
-- **10. Next episode:** Episode 2: HELIOS introduction (cockpit, signature sound, role) and the first launch from the ARK toward the Moon (south-pole water ice).
+- **1. Episode and title:** Episode 001 – A New Beginning (10–12 min rewritten script, ready for production)
+- **2. Scientific topic:** Rotating-habitat artificial gravity ($a = \omega^2 r$, >895 m radius for 1g under 1 rpm, NASA 1975 Ames/Stanford study); closed-loop ecosystems & ISS ECLSS 98% water recovery + ESA MELiSSA biological recycling; Svalbard Global Seed Vault biodiversity preservation (>1.4 million samples at -18 °C); deep-space life support (oxygen generation via solid-polymer water electrolysis + Sabatier reactor, Earth's magnetosphere, and hydrogen-rich/water radiation shielding); Episode 2 teaser on Europa's subsurface ocean.
+- **3. Main events:** Humanity deliberately chooses to build ARK to carry Earth's knowledge and biodiversity into the universe. We see ARK's orbital assembly, rotating biosphere, cryo-seed vault, and life-support core; meet Nora and hovering drone Pip conducting lab analysis; reveal HELIOS on Hangar Pad 4; and watch HELIOS start up and depart ARK into deep space.
+- **4. Nora and Pip's experiences:** Nora reflects with quiet gratitude on Earth while embracing the excitement of exploring the unknown alongside Pip, who eagerly scans specimens and clears HELIOS for departure.
+- **5. Character locations at the end:** Inside HELIOS's panoramic cockpit in open space, accelerating away from ARK toward the outer Solar System.
+- **6. ARK and HELIOS:** ARK: cruising smoothly beyond Earth-Moon space with its rotating biosphere fully active. HELIOS: fully operational, launched from Hangar Pad 4, en route to its first scientific target.
+- **7. Findings:** Introductory episode — establishes verified life-support, artificial-gravity, and seed-preservation engineering foundations.
+- **8. New permanent canon:** Departure is humanity's deliberate, hopeful choice (calmly acknowledging Earth's finite resources); Pip is always a hovering spherical drone; Nora narrates strictly in 1st-person voiceover without on-camera lip-sync; ARK houses a Svalbard-inspired Cryo-Seed Vault and water-shielded outer hull; HELIOS departs ARK at the close of Episode 001.
+- **9. Sources:** 8 verified primary source groups (NASA SP-413, NASA ISS ECLSS, ESA MELiSSA, Crop Trust & Svalbard Global Seed Vault, NASA Magnetosphere/SRAG/NTRS, NASA OGA/Sabatier, NASA Europa Clipper — see [`episodes/ep01/script.md`](../episodes/ep01/script.md)).
+- **10. Next episode:** Episode 002 – *Europa: The Hidden Ocean Beneath the Ice* — HELIOS's first scientific expedition to Jupiter's fractured icy moon and the global saltwater ocean hidden beneath its crust.
 
 ## Section 9 — Shared ARK Universe and future expansion
 
