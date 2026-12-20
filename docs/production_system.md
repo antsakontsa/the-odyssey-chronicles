@@ -4,11 +4,15 @@ This document covers how episodes are made: narrative modes, performance, sound,
 
 ## Three narrative modes
 
-- Character dialogue.
-- Nora's documentary narrator voice.
+- Nora's visual performance with Pip, mouth naturally closed.
+- Nora's warm documentary voiceover narration.
 - Independent cinematic science visualizations.
 
-Nora and Pip do not need to stay on screen continuously. Cut freely to their POV and to independent phenomenon visualizations while Nora's narration carries the story. When a scientific phenomenon is being explained, the picture may leave the ARK or HELIOS environment entirely. Visual storytelling serves the subject; characters are not forced into every shot.
+Nora and Pip do not need to stay on screen continuously. Cut freely to their POV and to independent phenomenon visualizations while Nora's voiceover carries the story. When a scientific phenomenon is being explained, the picture may leave the ARK or HELIOS environment entirely. Visual storytelling serves the subject; characters are not forced into every shot.
+
+## No Lip-Sync / Voiceover Narration Only (LOCKED)
+
+Never generate on-camera lip-sync or talking mouths for Nora. Nora acts, walks, observes, smiles subtly, and interacts visually with Pip with her mouth naturally closed while her warm documentary voiceover narration tells the story. This eliminates AI face/mouth morphing and creates a sleek animated documentary journal style.
 
 ## Restrained hand gestures
 
@@ -19,6 +23,16 @@ Nora's hands are free (no tablet), but she does not constantly spread or wave th
 Nora and Pip are not continuously on screen. Cut freely to their point of view and to independent visualizations (planets, black holes, and similar) when Nora's narration carries the story.
 
 The ARK and other environments also live without the leads: ordinary people, maintenance robots, and background work. Avoid excessive repetition of the same camera angles, animations, camera moves, and scene structures. Movement is natural and smooth: no artificial camera motion, jitter, or unnecessary movement. Use animation, 3D visualization, infographics, and scale shots whenever they help understanding.
+
+## Background Character 3D Parity & Dynamic Shot Pacing
+
+Background ARK residents and maintenance robots must be modeled, lit, and animated in the exact same high-craft 3D animated character style and fluid motion quality as Nora & Pip — never frozen statues or distant low-detail crowds.
+
+Prefer crisp 5–6 second dynamic shots over long static shots:
+
+- Living resident cutaways
+- Tight Nora & Pip character beats
+- Cinematic POV/environment cutaways
 
 ## Pip's locked chirp-only audio canon
 
@@ -37,8 +51,9 @@ Pip communicates only with expressive electronic R2-D2-style chirps that have cl
 
 ## Picture and motion quality
 
-- Nora: native smooth animation movement; exactly two hands in every frame; emotional state matches the story.
+- Nora: native smooth animation movement; exactly two hands in every frame; emotional state matches the story; mouth naturally closed, with no on-camera lip-sync.
 - Natural, smooth animation. No artificial camera motion, jitter, or unnecessary movement.
+- Background residents and maintenance robots match Nora & Pip in 3D craft and fluid motion.
 
 ## 1080p Full HD standard
 
@@ -76,7 +91,7 @@ Supporting rules that remain in force:
 - A strong opening: interest is created in the first 30 seconds; no long logo animations or unnecessary introductions.
 - A story hook: an interesting question, observation, or mystery at the start, which the episode answers.
 - Natural progress: no artificial suspense or padding; every scene brings new information, atmosphere, or story.
-- Visual rhythm: alternate dialogue, wide space views, details, animations, and infographics.
+- Visual rhythm: alternate voiceover character beats, living resident cutaways, wide space views, details, animations, and infographics.
 - Accessibility: clear English subtitles; understandable even to viewers who do not know space science.
 - International audience: avoid unnecessarily difficult vocabulary; complex concepts are explained without losing accuracy.
 - Respect for the viewer: no misleading titles, exaggerated promises, or distorting thumbnails.
@@ -91,6 +106,9 @@ Before delivery, check:
 - Subtitles
 - Animation continuity
 - Image correctness against approved references
+- No Nora lip-sync or talking mouths; voiceover narration only
+- Background residents and maintenance robots match Nora & Pip in 3D craft and motion
+- Shot pacing prefers crisp 5–6 second dynamic shots over long static shots
 - Connection to earlier episodes and universe canon
 - 1080p Full HD delivery (`1920x1080` or `1080x1920`)
 
