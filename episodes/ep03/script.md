@@ -10,8 +10,7 @@
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 002 investigated evidence for Europa's hidden ocean and the tidal forces acting on it.  
 **Next episode:** Episode 004 — Io: The Moon That Will Not Stay Still.  
-**Locations:** Jupiter system, remote sensing above Jupiter's cloud tops, orbital views of its Galilean moons.
-
+**Locations:** Jupiter's remote observation environment, HELIOS long-range observation path, ARK long-range science gallery, and independent atmospheric and magnetic-field visualizations.
 ---
 
 ## SCENE 1 — THE GIANT IN THE SKY
