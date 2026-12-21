@@ -10,8 +10,7 @@
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** The Jovian moon survey has ended. Nora and Pip widen their investigation to the star that powers the Solar System.  
 **Next episode:** Episode 008 — Space Weather: When the Sun Gets Active.  
-**Locations:** Heliospheric observation distance, solar remote-sensing display, scientific cutaway visualizations.
-
+**Locations:** ARK observation gallery, HELIOS safe-distance solar observation path, and independent solar-layer, fusion, and coronal visualizations.
 ---
 
 ## SCENE 1 — THE STAR THAT CONNECTS OUR WORLD
