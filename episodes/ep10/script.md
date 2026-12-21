@@ -134,10 +134,10 @@ I place the known measurements beside the open questions. The difference between
 
 ### VISUAL
 - Pull back from Venus' radar-mapped surface into a full planetary view.
-- Earth and the Moon appear in the same frame. Show the Moon orbiting Earth, then transition to an orbital map of the Earth-Moon system.
-- Pip highlights the Moon as the next close destination. End card: “NEXT EPISODE: THE MOON — OUR CLOSEST NEIGHBOUR”.
-
-- After the remote Venus survey, cut to ARK's planetary-analysis gallery. The completed radar map appears beside Mercury's earlier observations on a large holographic table. The mission display shows HELIOS preparing for its next transfer; this is a cutaway to the mothership, not a simultaneous close pass by both vessels.
+- Cut to ARK's planetary-analysis gallery at long range. The completed radar map appears beside Mercury's earlier observations on a large holographic table. This is a separate mothership cutaway receiving HELIOS's completed survey packet, not a simultaneous close pass by both vessels.
+- Return to HELIOS after the remote Venus survey. Nora and Pip review the route display as the craft leaves the Venus observation area and begins a safe rendezvous trajectory toward ARK.
+- Earth and the Moon appear in the same frame. Show the Moon orbiting Earth, then transition to an orbital map of the Earth-Moon system. The next route marker highlights the Moon.
+- End card: “NEXT EPISODE: THE MOON — OUR CLOSEST NEIGHBOUR”.
 ### AUDIO
 A warmer, more familiar theme returns as Earth and the Moon appear. End with a gentle HELIOS navigation tone.
 
