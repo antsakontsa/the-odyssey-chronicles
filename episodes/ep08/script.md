@@ -5,6 +5,9 @@
 **Target runtime:** 10–12 minutes; confirm with recorded narration and edit.  
 **Narration:** Nora (V.O.) only, first person. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; electronic chirps only.  
+**Opening hook:** 6–10 second scientific curiosity hook before the recap.  
+**Previous-episode recap:** 15–25 seconds immediately after the hook.  
+**Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 007 introduced the Sun, its internal structure, magnetic activity, and the heliosphere.  
 **Next episode:** Episode 009 — Mercury: A World of Extreme Contrasts.  
 **Locations:** Solar observation environment, heliosphere visualizations, Earth and Mars magnetic environments, Mercury approach corridor.
@@ -12,29 +15,28 @@
 ---
 
 ## SCENE 1 — WEATHER WITHOUT AIR
-**Timestamp: 0:00–1:25**
+**Timestamp:** `0:00–1:33` *(8-second curiosity hook, then 15–25 second recap and mission setup)*
 
 ### VISUAL
-- Recap the Sun's layers and active magnetic regions.
+- **[0:00–0:08] — COLD-OPEN HOOK:** Show an observed coronal mass ejection visualization expanding away from the Sun, clearly labelled as a NASA-derived observation or an explanatory reconstruction. A planetary magnetosphere appears ahead in the path. Ask what happens if the cloud reaches it.
+- **[0:08–0:28] — PREVIOUS-EPISODE RECAP:** Revisit the Sun's visible surface, active magnetic regions, and hot corona before pulling back to the wider Solar System.
 - Show the Sun and a wide view of the Solar System. Thin streams of charged particles move outward in a labelled model.
 - HELIOS compares solar images with particle and magnetic-field readouts.
 
 ### AUDIO
 A measured continuation of the Sun episode. Use soft instrument tones, not wind sounds in space.
 
-### NORA (V.O.)
-“Last time, we looked inside the Sun and followed its influence out into space. Now I want to understand what happens when the star becomes active.
+### NORA (V.O.) — COLD-OPEN HOOK
+> “A solar eruption can send a vast cloud of magnetised material through space. What happens when a planet meets it?”
 
-On Earth, weather means clouds, rain, wind, and changing conditions in the atmosphere. Space weather is different. It describes changing conditions in space driven largely by the Sun — including the solar wind, solar flares, coronal mass ejections, and energetic particles.
+### NORA (V.O.) — PREVIOUS-EPISODE RECAP
+> “Last time, we examined the Sun's structure, its nuclear energy source, and the extraordinarily hot corona. The Sun is not a quiet lamp: its magnetic field changes, active regions evolve, and energy can be released into space. Now I follow what that activity can do beyond the star.”
 
-These events do not need air to travel. They move through the space between planets, carrying energy, particles, and magnetic fields.
-
-The effects depend on where an event is heading, how strong it is, and how it interacts with the magnetic field and atmosphere of the world it reaches.
-
-Pip has arranged the latest solar observations into a timeline. I begin with the steady flow that is always present: the solar wind.”
+### NORA (V.O.) — MISSION SETUP
+> “Space weather describes changing conditions driven largely by the Sun. It includes the steady solar wind, flares, coronal mass ejections, and energetic particles. I begin by separating these processes, because they travel and interact in different ways.”
 
 ## SCENE 2 — THE CONSTANT WIND FROM THE SUN
-**Timestamp: 1:25–3:10**
+**Timestamp: 1:33–3:18**
 
 ### VISUAL
 - Show the corona and solar-wind streamers. Animate charged particles flowing outward in all directions.
@@ -56,7 +58,7 @@ This means that space is not completely empty or inactive. It contains particles
 I compare the particle data with the model of the heliosphere. The Sun's influence reaches far beyond the bright disk we see from Earth.”
 
 ## SCENE 3 — FLARES: A SUDDEN FLASH OF ENERGY
-**Timestamp: 3:10–4:55**
+**Timestamp: 3:18–5:03**
 
 ### VISUAL
 - Show an active region and a solar flare in ultraviolet imagery. Label wavelength and explain colour assignment where necessary.
@@ -78,7 +80,7 @@ This distinction matters when scientists monitor the Sun. A sudden brightening i
 I ask Pip to separate the light signal from the particle measurements. Two events may be connected, but they are not interchangeable.”
 
 ## SCENE 4 — CORONAL MASS EJECTIONS
-**Timestamp: 4:55–6:50**
+**Timestamp: 5:03–6:58**
 
 ### VISUAL
 - Show a labelled coronal mass ejection leaving the Sun. Use a NASA visualization or a clearly labelled explanatory reconstruction.
@@ -105,13 +107,14 @@ Each process travels and interacts in a different way.”
 
 
 ## SCENE 5 — HOW PLANETS RESPOND
-**Timestamp: 6:50–8:45**
+**Timestamp: 6:58–8:53**
 
 ### VISUAL
 - Compare Earth’s magnetosphere and auroras with Mars' lack of a global intrinsic magnetic field today and its local crustal magnetic regions.
 - Show auroras as particle interactions in an upper atmosphere, with a separate model of particles being diverted or guided by magnetic fields.
 - Display a clear distinction between a planet with a strong global field and one whose atmosphere interacts more directly with solar particles.
 
+- Cut to ARK's solar-analysis gallery. A large display separates solar-wind measurements, flare radiation, and coronal-mass-ejection models into distinct data streams. Background residents review the information while the mothership remains on its long-range route.
 ### AUDIO
 The music becomes reflective. Use a restrained shimmer for auroral scenes.
 
@@ -127,7 +130,7 @@ There is no single response shared by every world. Atmospheric composition, grav
 For future explorers, this is more than a beautiful display of northern lights. Space weather is part of mission planning. It affects how we observe, communicate, and protect instruments and crews.”
 
 ## SCENE 6 — THE NEXT WORLD CLOSE TO THE SUN
-**Timestamp: 8:45–10:20**
+**Timestamp: 8:53–10:28**
 
 ### VISUAL
 - HELIOS archives the solar-wind and CME models. A route map highlights Mercury, the innermost planet.
