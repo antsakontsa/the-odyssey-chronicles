@@ -9,6 +9,7 @@
 **Previous-episode recap:** 15–25 seconds immediately after the hook.  
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** HELIOS has just departed ARK at the end of Episode 001. This is the first close scientific investigation of the journey.  
+**Locations:** HELIOS in Europa orbit, Europa close-observation passes, independent ocean-interior and tidal-heating visualizations, and ARK in the opening continuity recap.  
 **Next episode:** Episode 003 — Jupiter: The Giant That Shapes Its Moons.
 
 ---
