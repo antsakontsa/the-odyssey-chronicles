@@ -2,7 +2,7 @@
 ## Episode 001 – A New Beginning
 
 - **Series:** *The Odyssey Chronicles* (Chronological Animated Space-Adventure Documentary)
-- **Estimated Runtime:** 10–12 minutes (`0:08–11:46` at `0.90x` calm documentary pace, ~125–135 wpm, plus intentional cinematic pauses, Pip chirps, and spot SFX)
+- **Estimated Runtime:** 10–12 minutes (`0:00–11:38` at `0.90x` calm documentary pace, ~125–135 wpm, plus intentional cinematic pauses, Pip chirps, and spot SFX)
 - **Locations:** Earth, Low-Earth Orbital Construction Yards, ARK Mothership (Biosphere, Seed Vault, Life-Support Core, Observation Deck, Hangar Pad 4), and Open Space
 - **Main Characters:** Nora (1st-person voiceover narrator; mouth closed on camera, no tablet) and Pip (hovering matte-white & brass spherical drone with cyan eye lens; expressive electronic chirps only)
 - **Directing Style:** Cinematic documentary-adventure. The camera explores Earth, orbital engineering, ARK's living society, laboratories, and deep space freely. When Nora and Pip appear on screen, they perform concrete activities rather than simply walking and talking.
@@ -88,14 +88,14 @@
 ### VISUAL
 - **[5:28–6:03]** Exterior wide shot of ARK gliding past the Moon's distant silver crescent, leaving Earth's protective magnetic cocoon behind. A translucent scientific visualization briefly reveals Earth's shimmering blue magnetosphere deflecting streaming golden solar-wind particles — then shows ARK voyaging beyond that shield into open interplanetary space.
 - **[6:03–6:33]** Cut inside ARK's gleaming Life-Support Engineering Core. Scientists monitor a glowing electrolysis column where purified water splits into rising streams of micro-bubbles (oxygen and hydrogen), alongside a compact Sabatier catalytic module recycling exhaled carbon dioxide back into water.
-- Pip is already at work here, hovering beside a transparent status display and quietly scanning a life-support readout. During the mid-episode Easter egg, he performs the brief viewer-facing glance described below, then returns to the diagnostic scan without interrupting the activity.
+- **[6:08–6:12]** Pip hovers beside a transparent status display and scans a life-support readout. He briefly turns toward the viewer for the mid-episode Easter egg, then smoothly returns to the scan while Nora's narration continues without pause.
 - **[6:33–6:58]** Cross-section cutaway of ARK's outer hull showing layered shielding — structural alloy backed by vast encircling water-storage tanks and hydrogen-rich composite panels — plus gleaming radiator fins venting excess heat into the vacuum. Soft diegetic lower-third graphic (**YouTube Navigation Cue #1**): *"Life Support & Deep-Space Shielding — Chapter 4"*.
 
 - **PIP'S MID-EPISODE CTA EASTER EGG — VISUAL ONLY (3–4 seconds):** While Nora continues her normal voiceover and the scientific visual remains in motion, Pip briefly glides into the edge of frame, turns his optical face toward the viewer, and gives a small, playful two-note electronic chirp. In sync with the chirp, one compact, semi-transparent viewer-facing graphic appears beside him: a thumbs-up with “LIKE”, a share icon with “SHARE”, “SUBSCRIBE”, and a small bell with “NOTIFICATIONS”. Use the established restrained cyan/brass palette and a soft, quick fade; keep the science imagery unobstructed. Pip holds the glance for one beat, then smoothly returns to his research task. This is a recurring fourth-wall Easter egg, not a physical ARK/HELIOS control panel. Nora continues the same narration without acknowledging, looking at, or reacting to Pip or the graphic. No spoken CTA; Pip's single chirp is the only audio cue tied to the Easter egg.
 ### AUDIO
 - Deep, contemplative documentary score with warm cello harmonies. Brief spot SFX: soft rhythmic bubble chime inside the electrolysis column; subtle electronic telemetry pulse on the hull cutaway. Zero continuous mechanical drone.
 
-Pip's Easter-egg chirp: one quiet, playful two-note electronic cue, precisely timed to the visual Easter egg and mixed beneath Nora's uninterrupted voiceover.
+[6:08–6:12] Pip's Easter-egg chirp: one quiet, playful two-note electronic cue, precisely timed to the visual graphic and mixed beneath Nora's uninterrupted voiceover.
 
 ### NORA (V.O.)
 > "Growing food and recycling water are only half the battle. The moment a ship leaves low Earth orbit, it leaves behind one of our planet's greatest invisible gifts: Earth's magnetosphere.
