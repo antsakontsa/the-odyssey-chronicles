@@ -14,7 +14,7 @@ Canon, production craft, and publishing rules are split so a production-tool cha
 - [`docs/production_system.md`](docs/production_system.md) — how episodes are made, scientific rigor, QA, temporary renders
 - [`docs/publishing_system.md`](docs/publishing_system.md) — 3-pillar storage, cadence, short-form, approval, analytics
 
-Episode 1's script is in [`episodes/ep01/script.md`](episodes/ep01/script.md).
+Episode 1's script is in [`episodes/ep01/script.md`](episodes/ep01/script.md). Full script drafts for Episodes 002–012 are stored under their respective `episodes/epXX/script.md` paths; planning outlines are retained alongside them.
 
 The long-range, non-canonical episode roadmap and expandable research topic families are in [`docs/episode_roadmap.md`](docs/episode_roadmap.md). Episode-specific planning outlines are stored under each `episodes/epXX/` folder.
 
