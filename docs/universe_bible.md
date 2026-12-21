@@ -1,6 +1,6 @@
 # The Odyssey Chronicles Universe
 
-This document is the locked universe canon for *The Odyssey Chronicles*. Production tools, render settings, and publishing workflows live in [`production_system.md`](production_system.md) and [`publishing_system.md`](publishing_system.md) so a tool change never rewrites world canon.
+This document is the locked universe canon for *The Odyssey Chronicles*. Long-range brand, content-vertical, channel-network, and media expansion strategy live in [`long_term_vision.md`](long_term_vision.md). Production tools, render settings, and publishing workflows live in [`production_system.md`](production_system.md) and [`publishing_system.md`](publishing_system.md) so a tool change never rewrites world canon. The long-term strategy does not change locked story canon unless a specific canon decision is separately approved and recorded here.
 
 `antsakontsa/the-odyssey-chronicles` is the single source of truth. Local copies are not maintained.
 
