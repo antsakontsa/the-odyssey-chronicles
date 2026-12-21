@@ -85,9 +85,11 @@ I compare the atmospheric profile with the ancient river map. The evidence sugge
 - Show the growth of a large regional dust storm, then an example of a planet-encircling event as a scientific reconstruction rather than a current event.
 - Include polar caps and seasonal changes in a global view.
 
-- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
+- **PIP'S MID-EPISODE CTA EASTER EGG — VISUAL ONLY (3–4 seconds):** While Nora continues her normal voiceover and the scientific visual remains in motion, Pip briefly glides into the edge of frame, turns his optical face toward the viewer, and gives a small, playful two-note electronic chirp. In sync with the chirp, one compact, semi-transparent viewer-facing graphic appears beside him: a thumbs-up with “LIKE”, a share icon with “SHARE”, “SUBSCRIBE”, and a small bell with “NOTIFICATIONS”. Use the established restrained cyan/brass palette and a soft, quick fade; keep the science imagery unobstructed. Pip holds the glance for one beat, then smoothly returns to his research task. This is a recurring fourth-wall Easter egg, not a physical ARK/HELIOS control panel. Nora continues the same narration without acknowledging, looking at, or reacting to Pip or the graphic. No spoken CTA or extra sound cue.
 ### AUDIO
 Use a gentle rhythm and soft filtered texture to suggest moving dust. No literal wind audio is presented as sound travelling through space.
+
+Pip's Easter-egg chirp: one quiet, playful two-note electronic cue, precisely timed to the visual Easter egg and mixed beneath Nora's uninterrupted voiceover.
 
 ### NORA (V.O.)
 “Although Mars is a desert, it is not a still world. It has weather, seasons, polar caps, clouds, and dust activity.
@@ -100,9 +102,6 @@ Mars' seasons are influenced by its axial tilt, much like Earth's. The polar cap
 
 I compare two views taken in different seasons. The landscape is the same planet, but the atmosphere and the polar regions have changed. Mars is dynamic, even when viewed from orbit.”
 
-
-
-> “If you enjoy discovering how a planet's past can be read in its landscape, leave a like; it helps more curious viewers find this expedition. I want to look more closely at the clues left by ancient water.”
 ## SCENE 5 — VOLCANOES AND CANYONS ON A DIFFERENT SCALE
 **Timestamp: 6:50–8:40**
 
@@ -133,7 +132,6 @@ I compare the volcano and canyon on the same global map. Their scale is difficul
 - Show the solar wind interacting with the modern upper atmosphere and particles escaping into space. Label the process as based on MAVEN measurements and models.
 - End with a timeline: ancient wetter Mars, atmospheric evolution, modern cold desert. Highlight unanswered questions for the next episode.
 
-- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 A reflective orchestral ending with a subtle sense of an unanswered question.
 
@@ -150,10 +148,6 @@ I look again at the ancient river valleys. The evidence tells us that Mars was o
 
 Our next investigation will follow the evidence of rivers and lakes more closely, and ask where the planet's water went.”
 
-
-### NORA (V.O.) — CLOSING INVITATION
-> “If you want to follow what we discover next, subscribe and turn on notifications so you do not miss the next mission. We are going deeper into the evidence of ancient Martian rivers, lakes, and a changing atmosphere.”
-
 ## SCIENTIFIC SOURCES
 1. [NASA — Mars Facts](https://science.nasa.gov/mars/facts/) — ancient water evidence, thin atmosphere, dust storms, temperatures, polar ice, lack of a current global magnetic field, Olympus Mons.
 2. [NASA — MAVEN Mission](https://science.nasa.gov/mission/maven/) — Mars upper atmosphere and atmospheric escape. Note: this mission page records that MAVEN's mission ended following loss of signal in December 2025; do not describe it as currently operating.
@@ -168,7 +162,8 @@ Our next investigation will follow the evidence of rivers and lakes more closely
 - Verify Olympus Mons and Valles Marineris dimensions and measurement conventions against NASA before final voice recording.
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
-- The closing invitation to subscribe and turn on notifications is connected to the next mission.
-- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
-- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
+- Exactly one combined LIKE / SHARE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode as Pip's recurring Easter egg.
+- Pip briefly glides into the edge of frame, turns toward the viewer, and gives a quiet, playful two-note electronic chirp. The graphic appears beside him for approximately 3–4 seconds; Pip then returns to his task.
+- Nora's narration continues naturally without mentioning, acknowledging, looking at, pausing for, or reacting to Pip or the graphic. Pip never speaks words. The chirp does not mask the voiceover.
+- No separate spoken CTA, no opening or closing CTA, and no YouTube end-screen CTA staging. The ending stays focused on the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, shares per 1,000 views, and subscribers gained per 1,000 views.
