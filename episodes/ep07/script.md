@@ -85,9 +85,11 @@ The Sun has layers, but they are all connected by motion, magnetic fields, and e
 - Illustrate the corona's high temperature and the scientific question of coronal heating without suggesting the mechanism is fully solved.
 - Show sunspots as darker, cooler photospheric regions associated with strong magnetic fields.
 
-- **UNIFIED VIEWER CTA — VISUAL ONLY (3–4 seconds):** During the ongoing shot, one compact, semi-transparent overlay briefly appears in an unobtrusive lower corner of the frame. Group a small thumbs-up icon with “LIKE”, a restrained “SUBSCRIBE” label, and a bell icon with “NOTIFICATIONS” into the same single visual. Use the series' muted cyan/brass palette, subtle contrast, and a soft fade in/out; keep the scientific imagery and scene action fully visible behind it. This is a viewer-facing graphic overlay, not a physical ARK/HELIOS screen or object in the story world. Nora does not mention or acknowledge it; Pip does not react. No voiceover, dialogue, sound cue, pointing, gestures, or additional CTA elsewhere.
+- **PIP'S MID-EPISODE CTA EASTER EGG — VISUAL ONLY (3–4 seconds):** While Nora continues her normal voiceover and the scientific visual remains in motion, Pip briefly glides into the edge of frame, turns his optical face toward the viewer, and gives a small, playful two-note electronic chirp. In sync with the chirp, one compact, semi-transparent viewer-facing graphic appears beside him: a thumbs-up with “LIKE”, a share icon with “SHARE”, “SUBSCRIBE”, and a small bell with “NOTIFICATIONS”. Use the established restrained cyan/brass palette and a soft, quick fade; keep the science imagery unobstructed. Pip holds the glance for one beat, then smoothly returns to his research task. This is a recurring fourth-wall Easter egg, not a physical ARK/HELIOS control panel. Nora continues the same narration without acknowledging, looking at, or reacting to Pip or the graphic. No spoken CTA or extra sound cue.
 ### AUDIO
 A restrained investigative pulse. The score grows slightly more mysterious as the corona appears.
+
+Pip's Easter-egg chirp: one quiet, playful two-note electronic cue, precisely timed to the visual Easter egg and mixed beneath Nora's uninterrupted voiceover.
 
 ### NORA (V.O.)
 “One of the Sun's most surprising features is the corona. It is much hotter than the visible photosphere below it. That creates a major question in solar physics: how does energy move into the outer atmosphere and heat it to such high temperatures?
@@ -163,8 +165,8 @@ Our next investigation begins with the weather that happens beyond the atmospher
 - Any magnetic field lines or interior cutaway are explanatory models.
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- Exactly one combined LIKE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode.
-- The graphic is visual-only, lasts approximately 3–4 seconds, and sits unobtrusively over the existing footage; the story continues unchanged behind it.
-- Nora and Pip never mention, present, point to, notice, or react to the CTA. No spoken CTA or CTA sound cue is used.
-- No separate opening or closing CTA is added. The ending remains devoted to the story conclusion and next-episode teaser.
-- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, and subscribers gained per 1,000 views. Treat performance as a hypothesis to measure, not an assumed result.
+- Exactly one combined LIKE / SHARE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode as Pip's recurring Easter egg.
+- Pip briefly glides into the edge of frame, turns toward the viewer, and gives a quiet, playful two-note electronic chirp. The graphic appears beside him for approximately 3–4 seconds; Pip then returns to his task.
+- Nora's narration continues naturally without mentioning, acknowledging, looking at, pausing for, or reacting to Pip or the graphic. Pip never speaks words. The chirp does not mask the voiceover.
+- No separate spoken CTA, no opening or closing CTA, and no YouTube end-screen CTA staging. The ending stays focused on the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, shares per 1,000 views, and subscribers gained per 1,000 views.
