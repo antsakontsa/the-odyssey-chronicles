@@ -85,7 +85,7 @@ I ask Pip to separate the light signal from the particle measurements. Two event
 - Show a large cloud of magnetised plasma expanding through interplanetary space. Mark that most events do not necessarily strike Earth.
 - Animate a planetary magnetic field interacting with an incoming disturbance, without implying every encounter produces the same result.
 
-- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
+- **UNIFIED VIEWER CTA — VISUAL ONLY (3–4 seconds):** During the ongoing shot, one compact, semi-transparent overlay briefly appears in an unobtrusive lower corner of the frame. Group a small thumbs-up icon with “LIKE”, a restrained “SUBSCRIBE” label, and a bell icon with “NOTIFICATIONS” into the same single visual. Use the series' muted cyan/brass palette, subtle contrast, and a soft fade in/out; keep the scientific imagery and scene action fully visible behind it. This is a viewer-facing graphic overlay, not a physical ARK/HELIOS screen or object in the story world. Nora does not mention or acknowledge it; Pip does not react. No voiceover, dialogue, sound cue, pointing, gestures, or additional CTA elsewhere.
 ### AUDIO
 A low, restrained score builds as the cloud expands. Instrument alerts remain quiet and clear.
 
@@ -102,7 +102,6 @@ Each process travels and interacts in a different way.”
 
 
 
-> “If you enjoy following the science behind space weather, leave a like; it helps more curious explorers find our journey. Now let us follow the larger clouds of solar material that can travel through the Solar System.”
 ## SCENE 5 — HOW PLANETS RESPOND
 **Timestamp: 6:50–8:45**
 
@@ -133,7 +132,6 @@ For future explorers, this is more than a beautiful display of northern lights. 
 - Show Mercury passing close to the Sun in an orbital visualization. The planet's surface alternates between intense sunlight and deep shadow.
 - End with a wide, controlled approach from a safe remote observing position. Next title: “MERCURY — A WORLD OF EXTREME CONTRASTS”.
 
-- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 The score transitions from solar activity into a clean, curious theme. A navigation tone marks the next target.
 
@@ -146,9 +144,6 @@ It is easy to assume that the closest planet must be the hottest. But the Solar 
 
 Pip has marked the next destination. We are turning toward Mercury — a small rocky world with some very unexpected extremes.”
 
-
-### NORA (V.O.) — CLOSING INVITATION
-> “If you want to continue exploring with us, subscribe and turn on notifications so you do not miss our next destination. We are approaching Mercury, a small world of extraordinary contrasts.”
 
 ## SCIENTIFIC SOURCES
 1. [NASA — The Heliopedia](https://science.nasa.gov/reference/the-heliopedia/) — solar layers, solar wind, flares, and coronal mass ejections.
@@ -164,7 +159,8 @@ Pip has marked the next destination. We are turning toward Mercury — a small r
 - Use planet-specific interactions; avoid claiming Earth's magnetic field protects against all space radiation.
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
-- The closing invitation to subscribe and turn on notifications is connected to the next mission.
-- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
-- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
+- Exactly one combined LIKE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode.
+- The graphic is visual-only, lasts approximately 3–4 seconds, and sits unobtrusively over the existing footage; the story continues unchanged behind it.
+- Nora and Pip never mention, present, point to, notice, or react to the CTA. No spoken CTA or CTA sound cue is used.
+- No separate opening or closing CTA is added. The ending remains devoted to the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, and subscribers gained per 1,000 views. Treat performance as a hypothesis to measure, not an assumed result.
