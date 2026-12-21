@@ -128,9 +128,9 @@ The absence of obvious volcanoes does not mean the interior is fully understood.
 ### VISUAL
 - Pull back from Callisto to reveal Jupiter and its moons. A route map shows HELIOS beginning a new leg away from the Jovian system.
 - Transition to a bright point of light: the Sun. Expand to a wide view showing the star as the central source of light and energy for every world studied so far.
-- Nora archives the Jovian-system map; Pip highlights the Sun as the next major subject.
-
-- Cut to ARK's mission archive, where the full Jovian survey is assembled into one wall-sized map. The four large moons appear with their distinct surface and interior evidence, while HELIOS begins the next leg of its journey.
+- After the close survey is complete, HELIOS rendezvouses with ARK at its long-range staging position and enters the mothership's main hangar. Nora steps onto the hangar deck while Pip hovers beside her, carrying the completed observation archive.
+- In ARK's mission archive, Nora reviews the Jovian survey at a wall-sized display. The four large moons appear with their distinct surface and interior evidence; Pip hovers beside the map and highlights the Sun as the next major subject.
+- A final exterior view shows HELIOS secured inside ARK as the mothership continues its long-range journey.
 ### AUDIO
 The score changes from reflective to luminous and expansive. A soft HELIOS navigation tone closes the episode.
 
