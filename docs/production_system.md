@@ -26,6 +26,18 @@ This document covers how episodes are made: directing style, narrative modes, pe
 
 Nora and Pip do not need to stay on screen continuously. Cut freely to their POV and to independent phenomenon visualizations while Nora's voiceover carries the story. When a scientific phenomenon is being explained, the picture may leave the ARK or HELIOS environment entirely. Visual storytelling serves the subject; characters are not forced into every shot.
 
+## Expedition Environment Rhythm (LOCKED)
+
+The voyage must feel like a lived-in expedition, not a sequence of identical cockpit shots. Across the series, deliberately vary three complementary visual environments:
+
+- **ARK — home and mothership:** Show its inhabited biosphere, residential areas, greenhouses, laboratories, observation galleries, mission archive, command spaces, and hangar. Use ARK naturally for preparation, return, analysis, repair, rest, and the feeling of home.
+- **HELIOS — field exploration:** Show Nora and Pip conducting purposeful close research from the small craft: controlled orbital surveys, flybys, instrument scans, remote observations, and landings only where the environment and mission design make them plausible.
+- **Independent cinematic science visualizations:** Let the camera leave both vessels to explain planetary weather, interiors, magnetic environments, star physics, cosmic structures, and other phenomena. These images do not need Nora or Pip in frame.
+
+Vary the balance from episode to episode. Not every episode needs an ARK interior scene, and not every scientific explanation needs to return to the cockpit. However, the audience must regularly experience ARK as a real home and operating mothership, HELIOS as the active exploration craft, and the wider universe beyond both. Revisit ARK at natural story moments; do not force implausible returns or break travel continuity just to insert a location.
+
+Every script must state where Nora, Pip, ARK, and HELIOS are at the start and end of the episode, and any travel or rendezvous must be consistent with the Series Bible. When ARK appears as a remote cutaway receiving a data packet, make clear that the view is a separate location/time beat rather than an impossible simultaneous physical presence of Nora and Pip.
+
 ## First-Person Voiceover Only / Zero Lip-Sync (LOCKED)
 
 - **100% first-person voiceover (`NORA (V.O.)`):** Every episode is narrated exclusively in Nora's first-person voice ("I / we") from start to finish. Never switch to third-person narration ("Meet Nora...") and never write on-camera spoken dialogue lines.
