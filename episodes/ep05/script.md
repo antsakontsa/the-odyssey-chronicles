@@ -10,8 +10,7 @@
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 004 investigated Io's tidal heating, volcanism, thin atmosphere, and connection to Jupiter's magnetic environment.  
 **Next episode:** Episode 006 — Callisto: The Ancient Face of the Jovian System.  
-**Locations:** Jupiter system, Ganymede orbit, auroral and magnetic-field visualizations.
-
+**Locations:** Ganymede orbit, HELIOS panoramic cockpit and sensor displays, ARK analysis gallery, and independent magnetic-field and interior visualizations.
 ---
 
 ## SCENE 1 — BIGGER THAN A PLANET'S EXPECTATIONS
