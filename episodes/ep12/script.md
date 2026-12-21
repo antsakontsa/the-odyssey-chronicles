@@ -85,6 +85,7 @@ I compare the atmospheric profile with the ancient river map. The evidence sugge
 - Show the growth of a large regional dust storm, then an example of a planet-encircling event as a scientific reconstruction rather than a current event.
 - Include polar caps and seasonal changes in a global view.
 
+- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
 ### AUDIO
 Use a gentle rhythm and soft filtered texture to suggest moving dust. No literal wind audio is presented as sound travelling through space.
 
@@ -99,6 +100,9 @@ Mars' seasons are influenced by its axial tilt, much like Earth's. The polar cap
 
 I compare two views taken in different seasons. The landscape is the same planet, but the atmosphere and the polar regions have changed. Mars is dynamic, even when viewed from orbit.”
 
+
+
+> “If you enjoy discovering how a planet's past can be read in its landscape, leave a like; it helps more curious viewers find this expedition. I want to look more closely at the clues left by ancient water.”
 ## SCENE 5 — VOLCANOES AND CANYONS ON A DIFFERENT SCALE
 **Timestamp: 6:50–8:40**
 
@@ -129,6 +133,7 @@ I compare the volcano and canyon on the same global map. Their scale is difficul
 - Show the solar wind interacting with the modern upper atmosphere and particles escaping into space. Label the process as based on MAVEN measurements and models.
 - End with a timeline: ancient wetter Mars, atmospheric evolution, modern cold desert. Highlight unanswered questions for the next episode.
 
+- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 A reflective orchestral ending with a subtle sense of an unanswered question.
 
@@ -157,3 +162,13 @@ Our next investigation will follow the evidence of rivers and lakes more closely
 - Mars has no global magnetic field today, but its crust preserves remnant magnetisation.
 - MAVEN ended its mission after loss of signal in December 2025; do not describe it as an active spacecraft in present tense.
 - Verify Olympus Mons and Valles Marineris dimensions and measurement conventions against NASA before final voice recording.
+
+
+> “If you want to follow what we discover next, subscribe and turn on notifications so you do not miss the next mission. We are going deeper into the evidence of ancient Martian rivers, lakes, and a changing atmosphere.”
+
+
+## CTA QA — REQUIRED FOR EVERY FINAL CUT
+- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
+- The closing invitation to subscribe and turn on notifications is connected to the next mission.
+- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
+- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
