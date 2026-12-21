@@ -5,6 +5,8 @@
 **Target runtime:** 10–12 minutes; confirm after narration recording and edit.  
 **Narration:** Nora (V.O.) only, first person. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; electronic chirps only.  
+**Start state:** Nora and Pip are aboard HELIOS on a remote observation path at Mercury; ARK follows at long range.  
+**End state:** HELIOS completes the Mercury survey and sets the next target to Venus. ARK's navigation gallery receives the Mercury data packet.  
 **Opening hook:** 6–10 second scientific curiosity hook before the recap.  
 **Previous-episode recap:** 15–25 seconds immediately after the hook.  
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
