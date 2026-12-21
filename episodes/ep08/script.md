@@ -85,6 +85,7 @@ I ask Pip to separate the light signal from the particle measurements. Two event
 - Show a large cloud of magnetised plasma expanding through interplanetary space. Mark that most events do not necessarily strike Earth.
 - Animate a planetary magnetic field interacting with an incoming disturbance, without implying every encounter produces the same result.
 
+- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
 ### AUDIO
 A low, restrained score builds as the cloud expands. Instrument alerts remain quiet and clear.
 
@@ -99,6 +100,9 @@ The important point is that space weather is not a single switch. It is a chain 
 
 Each process travels and interacts in a different way.”
 
+
+
+> “If you enjoy following the science behind space weather, leave a like; it helps more curious explorers find our journey. Now let us follow the larger clouds of solar material that can travel through the Solar System.”
 ## SCENE 5 — HOW PLANETS RESPOND
 **Timestamp: 6:50–8:45**
 
@@ -129,6 +133,7 @@ For future explorers, this is more than a beautiful display of northern lights. 
 - Show Mercury passing close to the Sun in an orbital visualization. The planet's surface alternates between intense sunlight and deep shadow.
 - End with a wide, controlled approach from a safe remote observing position. Next title: “MERCURY — A WORLD OF EXTREME CONTRASTS”.
 
+- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 The score transitions from solar activity into a clean, curious theme. A navigation tone marks the next target.
 
@@ -153,3 +158,13 @@ Pip has marked the next destination. We are turning toward Mercury — a small r
 - Do not state that every CME hits Earth or causes auroras.
 - Distinguish radiation arriving at light speed from slower plasma and particle events.
 - Use planet-specific interactions; avoid claiming Earth's magnetic field protects against all space radiation.
+
+
+> “If you want to continue exploring with us, subscribe and turn on notifications so you do not miss our next destination. We are approaching Mercury, a small world of extraordinary contrasts.”
+
+
+## CTA QA — REQUIRED FOR EVERY FINAL CUT
+- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
+- The closing invitation to subscribe and turn on notifications is connected to the next mission.
+- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
+- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
