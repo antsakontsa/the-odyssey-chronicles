@@ -5,6 +5,9 @@
 **Estimated runtime:** 10–12 minutes with calm narration, cinematic holds, instrument visualizations, and purposeful silent observation.  
 **Narration:** Nora (V.O.), first-person only. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; expressive electronic chirps only.  
+**Opening hook:** 6–10 second scientific curiosity hook before the recap.  
+**Previous-episode recap:** 15–25 seconds immediately after the hook.  
+**Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 004 investigated Io's tidal heating, volcanism, thin atmosphere, and connection to Jupiter's magnetic environment.  
 **Next episode:** Episode 006 — Callisto: The Ancient Face of the Jovian System.  
 **Locations:** Jupiter system, Ganymede orbit, auroral and magnetic-field visualizations.
@@ -12,33 +15,35 @@
 ---
 
 ## SCENE 1 — BIGGER THAN A PLANET'S EXPECTATIONS
-**Timestamp: 0:00–1:25**
+**Timestamp:** `0:00–1:33` *(8-second curiosity hook, then 15–25 second recap and mission setup)*
 
 ### VISUAL
-- Recap Io's active volcanic surface. Transition to Ganymede rising as a large icy world with Jupiter behind it.
+- **[0:00–0:08] — COLD-OPEN HOOK:** Show Ganymede against Jupiter, then reveal a subtle, labelled model of its own magnetic field nested inside Jupiter's much larger magnetic environment. Hold on the question: how can a moon generate a magnetic field?
+- **[0:08–0:28] — PREVIOUS-EPISODE RECAP:** Flash back to Io's volcanic landscape, the tidal-flexing model, and the plasma torus around Jupiter before transitioning to Ganymede.
 - Use a scale comparison showing Ganymede is larger in diameter than Mercury, while clearly identifying it as a moon orbiting Jupiter.
 - Show real Galileo and Juno imagery, followed by a detailed reconstruction of the grooved and dark terrain.
 
 ### AUDIO
 A fresh, spacious theme with glassy synth notes and restrained strings. Pip's soft rising chirp introduces the new world.
 
-### NORA (V.O.)
-“After Io's restless volcanoes, our next destination looks almost calm. Ganymede is an icy moon, but it is no ordinary satellite. It is the largest moon in the Solar System — larger in diameter than the planet Mercury.
+### NORA (V.O.) — COLD-OPEN HOOK
+> “Ganymede is larger than Mercury — and it has a magnetic field of its own. What is happening inside this icy moon?”
 
-That fact can feel strange at first. We often imagine moons as small companions, but Ganymede is a world with its own complex geology, a differentiated interior, and a magnetic field of its own.
+### NORA (V.O.) — PREVIOUS-EPISODE RECAP
+> “Last time, we explored Io's extraordinary volcanism and traced its internal heating to the changing gravitational pull of Jupiter. Its surface is continually renewed. Now I turn toward another of Jupiter's large moons, where the most surprising feature may be invisible: a magnetic field of its own.”
 
-Its surface contains both darker, older terrain and brighter regions marked by long grooves. The landscape preserves a record of impacts and internal processes that have changed the ice over time.
-
-I ask Pip to place Ganymede beside Io and Europa in the same scale display. The contrast is immediate. These moons belong to one planetary system, but each has followed a different path.”
+### NORA (V.O.) — MISSION SETUP
+> “Ganymede is the largest moon in the Solar System. Its dark, cratered regions and brighter grooved terrain preserve a complex geological history. HELIOS maps the surface while I compare magnetic measurements that reveal how unusual this moon really is.”
 
 ## SCENE 2 — TWO FACES OF AN ICY WORLD
-**Timestamp: 1:25–3:10**
+**Timestamp: 1:33–3:18**
 
 ### VISUAL
 - Show Ganymede's dark, heavily cratered regions and brighter grooved terrain using calibrated image references.
 - Run a camera glide over a basin and then across grooved bands, with labels distinguishing observed terrain from interpretive geology.
 - Overlay a simplified geological timeline showing impacts and possible tectonic or resurfacing processes.
 
+- Cut to the panoramic cockpit of HELIOS. Nora compares Ganymede's calibrated surface map with the magnetometer display while Pip hovers beside the sensor console and highlights the magnetic readings.
 ### AUDIO
 Soft strings and subtle crystalline textures. Avoid overdramatic ice-cracking sounds.
 
@@ -52,7 +57,7 @@ The surface is a map of competing processes. Impacts arrive from space. Internal
 I compare the older-looking terrain with the grooved regions. The contrast gives us a reason to look deeper. If a moon this large has a complicated interior, perhaps its surface and its magnetic field are connected to structures hidden below the ice.”
 
 ## SCENE 3 — A MAGNETIC FIELD OF ITS OWN
-**Timestamp: 3:10–5:05**
+**Timestamp: 3:18–5:13**
 
 ### VISUAL
 - Show Ganymede with a scientific model of its intrinsic magnetic field, nested within Jupiter's larger magnetosphere.
@@ -72,7 +77,7 @@ The auroras are more than beautiful lights. Their movement can reveal how Ganyme
 This is a clever kind of remote investigation. We cannot see through the ice to the ocean, but we can study how the moon's magnetic environment behaves. The auroras become indirect clues to the interior.”
 
 ## SCENE 4 — A HIDDEN OCEAN, LAYER BY LAYER
-**Timestamp: 5:05–6:55**
+**Timestamp: 5:13–7:03**
 
 ### VISUAL
 - Show an explicitly labelled interior model: icy outer shell, possible layers of ice and liquid water, deeper rocky interior, and metallic core.
@@ -99,7 +104,7 @@ Ganymede may be a world with an ocean, a magnetic field, and a history written i
 
 
 ## SCENE 5 — CHEMISTRY ON THE SURFACE
-**Timestamp: 6:55–8:35**
+**Timestamp: 7:03–8:43**
 
 ### VISUAL
 - Show a Juno flyby instrument view and spectral map of Ganymede's surface, clearly attributing real data to the spacecraft and instrument.
@@ -121,13 +126,14 @@ I compare the spectral measurements with the surface map. Each coloured band rep
 The real discovery is that Ganymede is chemically and magnetically complex — and still has unanswered questions.”
 
 ## SCENE 6 — A DIFFERENT KIND OF MOON AWAITS
-**Timestamp: 8:35–10:15**
+**Timestamp: 8:43–10:23**
 
 ### VISUAL
 - Pull back to show Ganymede and Jupiter, then shift the camera toward Callisto, whose heavily cratered surface appears in the distance.
 - Display a comparison of the four Galilean moons with their surface textures and orbital positions; label the diagram not to scale.
 - Pip selects Callisto on the navigation display. Nora saves the auroral data and magnetic-field comparison.
 
+- Cut briefly to ARK's quiet analysis gallery. A long-term comparative display places Ganymede beside the earlier observations of Io and Europa, showing how different moons in one system can have very different interiors.
 ### AUDIO
 Music resolves into a calm transition. Pip gives a curious double-beep as Callisto appears.
 
