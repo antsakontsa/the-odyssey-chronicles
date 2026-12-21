@@ -90,7 +90,7 @@ For now, we have strong evidence for a hidden ocean — not a window into it.”
 - Animate gentle flexing of the moon and a transparent interior heat map.
 - Compare ocean tides on Earth with solid-body tidal flexing inside an icy moon. Make clear they are related gravitational effects, not identical processes.
 
-- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
+- **UNIFIED VIEWER CTA — VISUAL ONLY (3–4 seconds):** During the ongoing shot, one compact, semi-transparent overlay briefly appears in an unobtrusive lower corner of the frame. Group a small thumbs-up icon with “LIKE”, a restrained “SUBSCRIBE” label, and a bell icon with “NOTIFICATIONS” into the same single visual. Use the series' muted cyan/brass palette, subtle contrast, and a soft fade in/out; keep the scientific imagery and scene action fully visible behind it. This is a viewer-facing graphic overlay, not a physical ARK/HELIOS screen or object in the story world. Nora does not mention or acknowledge it; Pip does not react. No voiceover, dialogue, sound cue, pointing, gestures, or additional CTA elsewhere.
 ### AUDIO
 A gentle rhythmic motif follows the orbital resonance. Soft low-frequency music accompanies the interior model.
 
@@ -109,7 +109,6 @@ That last point is a possibility, not a discovery of life. We have found no conf
 
 
 
-> “If you are enjoying following the evidence with us, leave a like; it helps this expedition reach more curious minds. Now let us ask what a hidden ocean might mean for the possibility of habitability.”
 ## SCENE 5 — COULD A HIDDEN OCEAN BE HABITABLE?
 **Timestamp: 6:45–8:40**
 
@@ -144,7 +143,6 @@ The honest answer is that Europa is a compelling place to investigate habitabili
 - Wide exterior view of HELIOS moving away from Europa. Jupiter fills the background; the next route marker points toward the gas giant's cloud tops.
 - End card: “NEXT EPISODE: JUPITER — THE GIANT THAT SHAPES ITS MOONS”.
 
-- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. The native elements are added in YouTube Studio after upload.
 ### AUDIO
 The score moves from discovery to forward momentum. End with a subtle HELIOS navigation tone.
 
@@ -162,9 +160,6 @@ Pip has already plotted our next observation.
 Our first destination was a hidden ocean. Our next is the giant that shapes the moons around it.”
 
 
-### NORA (V.O.) — CLOSING INVITATION
-> “If you would like to keep exploring with us, subscribe and turn on notifications so you do not miss the next mission. We are leaving Europa's hidden ocean behind and turning toward the giant planet that shapes its moons: Jupiter.”
-
 ## SCIENTIFIC SOURCES
 1. [NASA — Europa Facts](https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/) — surface geology, magnetic-induction evidence, orbital resonance, tidal heating, estimated ocean and ice-shell structure. The ocean remains unconfirmed by direct sampling.
 2. [NASA — Europa Clipper](https://science.nasa.gov/mission/europa-clipper/) — mission context and science goals. Verify current mission status at final production.
@@ -178,7 +173,8 @@ Our first destination was a hidden ocean. Our next is the giant that shapes the 
 - Nora is voiceover only; Pip always hovers and chirps only.
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- The mid-episode like request is integrated into the subject's investigation after meaningful value has been delivered; it is brief, contextual, and never appears in the opening hook.
-- The closing subscription and notification invitation is connected to the next mission and does not interrupt the ending.
-- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
-- Record the actual CTA timestamps and compare audience retention around the mid-episode request, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
+- Exactly one combined LIKE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode.
+- The graphic is visual-only, lasts approximately 3–4 seconds, and sits unobtrusively over the existing footage; the story continues unchanged behind it.
+- Nora and Pip never mention, present, point to, notice, or react to the CTA. No spoken CTA or CTA sound cue is used.
+- No separate opening or closing CTA is added. The ending remains devoted to the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, and subscribers gained per 1,000 views. Treat performance as a hypothesis to measure, not an assumed result.
