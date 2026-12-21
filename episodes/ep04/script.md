@@ -81,6 +81,7 @@ Pip overlays the thermal map with the visible terrain. The brightest signals do 
 - Animate material leaving Io, becoming ionised, and entering Jupiter's magnetic environment. Show the resulting doughnut-shaped plasma torus along Io's orbit.
 - Visualize the electrical connection between Io and Jupiter with clear labels; avoid literal visible cables or comic-book lightning.
 
+- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
 ### AUDIO
 A restrained electronic texture supports instrument readouts. Pip chirps once as the plasma-torus model resolves.
 
@@ -93,6 +94,9 @@ The process connects a small moon with a giant planet. Matter escaping from Io b
 
 I zoom out. The volcanic moon and the giant planet are not separate stories. Io supplies material; Jupiter's magnetic field shapes what happens to it. This is one of the clearest examples of a moon influencing the space around its planet.”
 
+
+
+> “If you enjoy exploring the physics behind extreme worlds, leave a like; it helps more curious viewers discover the series. Io's story does not end at its volcanoes.”
 ## SCENE 5 — A PLACE TO OBSERVE, NOT TO LAND
 **Timestamp: 6:55–8:35**
 
@@ -121,6 +125,7 @@ I save the results as a time series rather than one dramatic picture. The moon's
 - Show a side-by-side visual contrast: Io's active volcanic terrain, Europa's fractured ice, Ganymede's grooved icy surface.
 - Pip selects Ganymede in the mission display. Nora saves the thermal map and looks toward the next moon.
 
+- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. The native elements are added in YouTube Studio after upload.
 ### AUDIO
 The theme shifts from heat and motion to a spacious, curious motif. End on a clean navigation chime.
 
@@ -145,3 +150,13 @@ Our next destination is Ganymede.”
 - Temperature, plume-height, and eruption details require claim-by-claim verification.
 - Never add sound effects as though sound travels through vacuum.
 - HELIOS observes Io remotely; no surface landing.
+
+
+> “If you want to continue this journey with us, subscribe and turn on notifications so the next discovery does not pass you by. Ahead is Ganymede, a moon with a magnetic field of its own.”
+
+
+## CTA QA — REQUIRED FOR EVERY FINAL CUT
+- The mid-episode like request is integrated into the subject's investigation after meaningful value has been delivered; it is brief, contextual, and never appears in the opening hook.
+- The closing subscription and notification invitation is connected to the next mission and does not interrupt the ending.
+- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
+- Record the actual CTA timestamps and compare audience retention around the mid-episode request, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
