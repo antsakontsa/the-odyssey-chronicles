@@ -5,6 +5,9 @@
 **Target runtime:** 10–12 minutes; narration and final edit timing must be measured after voice recording.  
 **Narration:** Nora (V.O.) only, first person. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; expressive electronic chirps only.  
+**Opening hook:** 6–10 second scientific curiosity hook before the recap.  
+**Previous-episode recap:** 15–25 seconds immediately after the hook.  
+**Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** The Jovian moon survey has ended. Nora and Pip widen their investigation to the star that powers the Solar System.  
 **Next episode:** Episode 008 — Space Weather: When the Sun Gets Active.  
 **Locations:** Heliospheric observation distance, solar remote-sensing display, scientific cutaway visualizations.
@@ -12,29 +15,29 @@
 ---
 
 ## SCENE 1 — THE STAR THAT CONNECTS OUR WORLD
-**Timestamp: 0:00–1:25**
+**Timestamp:** `0:00–1:33` *(8-second curiosity hook, then 15–25 second recap and mission setup)*
 
 ### VISUAL
-- Recap Callisto's cratered surface, then pull away from Jupiter's system. The Sun appears as a bright star in the distance.
+- **[0:00–0:08] — COLD-OPEN HOOK:** Show the Sun's bright disk and transition to an ultraviolet view of the corona extending far above it. A clear temperature contrast appears, labelled as measured solar layers. Leave one question on screen: why is the outer atmosphere so hot?
+- **[0:08–0:28] — PREVIOUS-EPISODE RECAP:** Pull back from Callisto's cratered landscape, show the four Galilean moons together, then follow the route away from Jupiter toward the Sun.
 - Show a carefully exposed full-disk solar image. The camera must not simulate an unsafe close approach by HELIOS.
 - Transition to a scale model: Sun, Earth, and Jupiter. Keep labels and distances clear.
 
+- Cut inside ARK's observation gallery. Through a protected viewport, the Sun is a bright distant disk while a wall display compares visible-light and ultraviolet solar imagery. The location is clearly aboard the mothership, not a close approach by HELIOS.
 ### AUDIO
 A luminous, spacious continuation of the series theme. Only onboard instrument tones are audible as diegetic sounds.
 
-### NORA (V.O.)
-“We have travelled through the Jupiter system and studied worlds shaped by gravity, ice, heat, and ancient impacts. But all of those worlds share one central influence.
+### NORA (V.O.) — COLD-OPEN HOOK
+> “The corona is far hotter than the Sun's visible surface. Why does the temperature rise so dramatically?”
 
-The Sun.
+### NORA (V.O.) — PREVIOUS-EPISODE RECAP
+> “Last time, we completed our first broad survey of Jupiter's four large moons: volcanic Io, icy Europa, magnetic Ganymede, and cratered Callisto. Their different histories all unfolded under the influence of one star. Now I turn toward the Sun itself.”
 
-From Earth, it can look like a familiar bright disk crossing the sky. From space, it becomes something much larger: a star whose energy reaches every planet, moon, and comet in this system.
-
-The Sun is not a planet, and it is not burning in the way a campfire burns. It is a vast sphere of hot plasma, held together by gravity and powered by nuclear fusion deep in its core.
-
-I have spent our first missions studying the worlds that orbit this star. Now I want to understand the object that makes our planetary system what it is.”
+### NORA (V.O.) — MISSION SETUP
+> “From Earth, the Sun can look like a familiar bright disk. From space, it is a vast sphere of hot plasma powered by nuclear fusion. I begin with its structure, then move toward one of solar physics' most intriguing questions: how the outer corona becomes so hot.”
 
 ## SCENE 2 — A STAR POWERED BY FUSION
-**Timestamp: 1:25–3:20**
+**Timestamp: 1:33–3:28**
 
 ### VISUAL
 - Show an educational cutaway of the Sun's core. Label nuclear fusion as the process converting hydrogen into helium and releasing energy.
@@ -56,7 +59,7 @@ The motion is slow and complex. The Sun is not a solid object with a surface lik
 I rotate the model and follow the layers outward. Each one tells us something different about how a star works.”
 
 ## SCENE 3 — THE SURFACE THAT IS NOT SOLID
-**Timestamp: 3:20–5:00**
+**Timestamp: 3:28–5:08**
 
 ### VISUAL
 - Show the photosphere in visible light, with granulation cells appearing and changing.
@@ -78,7 +81,7 @@ Some of the most beautiful solar images are not ordinary photographs in visible 
 The Sun has layers, but they are all connected by motion, magnetic fields, and energy moving outward.”
 
 ## SCENE 4 — A HOT CORONA AND A MAGNETIC STAR
-**Timestamp: 5:00–6:50**
+**Timestamp: 5:08–6:58**
 
 ### VISUAL
 - Show magnetic loops arching above active regions, based on solar observatory images and clearly labelled magnetic-field visualization.
@@ -105,7 +108,7 @@ That activity does not stop at the edge of the visible disk. It can spread into 
 
 
 ## SCENE 5 — THE SUN TOUCHES EVERY WORLD
-**Timestamp: 6:50–8:40**
+**Timestamp: 6:58–8:48**
 
 ### VISUAL
 - Animate sunlight travelling through the Solar System and warming planetary surfaces and atmospheres.
@@ -129,7 +132,7 @@ The boundary is far beyond the orbit of the outer planets. Even there, the Sun r
 I look back across the route we have travelled. Jupiter, Europa, Io, Ganymede, and Callisto all exist within this extended environment. To understand the space between worlds, we need to study how the Sun changes.”
 
 ## SCENE 6 — THE FIRST WARNING IN THE DATA
-**Timestamp: 8:40–10:20**
+**Timestamp: 8:48–10:28**
 
 ### VISUAL
 - A solar observatory display shows an active region growing brighter. Avoid presenting a fabricated real-time flare as archival fact; label the event as an illustrative model.
