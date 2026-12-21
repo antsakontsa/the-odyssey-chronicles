@@ -5,6 +5,8 @@
 **Estimated runtime:** 10–12 minutes with calm narration, cinematic holds, instrument visualizations, and purposeful silent observation.  
 **Narration:** Nora (V.O.), first-person only. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; expressive electronic chirps only.  
+**Start state:** Nora and Pip are aboard HELIOS in Ganymede's observation environment; ARK remains on the wider Jovian expedition route.  
+**End state:** HELIOS prepares to leave Ganymede for Callisto. ARK's analysis gallery retains the comparative Jovian survey data.  
 **Opening hook:** 6–10 second scientific curiosity hook before the recap.  
 **Previous-episode recap:** 15–25 seconds immediately after the hook.  
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
