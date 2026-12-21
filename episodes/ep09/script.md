@@ -42,6 +42,7 @@ A clean, curious continuation of the Sun episode. Avoid excessive heat or fire s
 - Show Mercury's orbit around the Sun and its slow rotation in a labelled orbital animation.
 - Demonstrate the 3:2 spin-orbit resonance: three rotations for every two revolutions around the Sun.
 - Use a surface timeline to show how long sunlight and darkness persist at a location. Keep exact timing values out unless verified and necessary.
+- Cut inside HELIOS's panoramic cockpit. Nora compares the changing sunlight map with the navigation display while Pip hovers beside the sensor console and highlights the 3:2 spin-orbit pattern. The craft remains in a stable remote survey orbit.
 
 ### AUDIO
 A steady, clock-like motif accompanies the orbit diagram.
@@ -135,6 +136,7 @@ Mercury is small, but the physics around it is not simple.”
 - Pull back to show Mercury's sunlit surface and dark polar craters.
 - Pan across the orbit to Venus, a larger bright world with a thick cloud deck.
 - End on a two-planet comparison: Mercury has extreme surface temperature contrasts; Venus is the hottest planet overall due to its dense atmosphere.
+- Brief cutaway to ARK's long-range navigation gallery: the mothership receives HELIOS's Mercury survey packet and updates its route map toward Venus. Background residents review the incoming data; no new named or voiced characters are introduced.
 
 ### AUDIO
 The score opens into the next destination's theme. End with a quiet HELIOS navigation tone.
