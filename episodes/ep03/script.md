@@ -5,6 +5,9 @@
 **Estimated runtime:** 10–12 minutes with calm narration, cinematic holds, instrument visualizations, and purposeful silent observation.  
 **Narration:** Nora (V.O.), first-person only. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; expressive electronic chirps only.  
+**Opening hook:** 6–10 second scientific curiosity hook before the recap.  
+**Previous-episode recap:** 15–25 seconds immediately after the hook.  
+**Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 002 investigated evidence for Europa's hidden ocean and the tidal forces acting on it.  
 **Next episode:** Episode 004 — Io: The Moon That Will Not Stay Still.  
 **Locations:** Jupiter system, remote sensing above Jupiter's cloud tops, orbital views of its Galilean moons.
@@ -12,29 +15,28 @@
 ---
 
 ## SCENE 1 — THE GIANT IN THE SKY
-**Timestamp: 0:00–1:25**
+**Timestamp:** `0:00–1:33` *(8-second curiosity hook, then 15–25 second recap and mission setup)*
 
 ### VISUAL
-- Recap Europa's fractured ice and the inferred ocean. Pull back until Jupiter dominates the composition.
+- **[0:00–0:08] — COLD-OPEN HOOK:** Sweep across Jupiter's cloud bands toward the Great Red Spot. The camera reveals smaller storms moving around it; the image pauses on the question of what drives such a vast atmosphere.
+- **[0:08–0:28] — PREVIOUS-EPISODE RECAP:** Briefly revisit Europa's cracked surface, the inferred ocean cutaway, and the tidal-heating model before pulling back to reveal Jupiter.
 - Reveal Jupiter's cloud bands, Great Red Spot, and a procession of moons crossing the foreground.
 - HELIOS remains on a distant, controlled observation path. Do not imply a landing on a solid Jovian surface.
 
 ### AUDIO
 The previous episode's final motif grows into a broader orchestral theme. Instrument tones indicate remote sensing.
 
-### NORA (V.O.)
-“Last time, we followed the cracks across Europa's frozen surface and found strong evidence for an ocean hidden beneath the ice. But Europa is only one part of a much larger system.
+### NORA (V.O.) — COLD-OPEN HOOK
+> “Jupiter looks like a giant painted in bands. But its atmosphere is a restless system, not a motionless surface.”
 
-Now I turn toward the planet that holds these worlds in its gravitational embrace: Jupiter.
+### NORA (V.O.) — PREVIOUS-EPISODE RECAP
+> “Last time, we followed Europa's fractured ice and examined the magnetic measurements that support a hidden salty ocean. We also explored how Jupiter's gravity may flex that moon. Now I turn toward the giant planet that shapes the entire Jovian family.”
 
-It is the largest planet in our Solar System, a giant made mostly of hydrogen and helium. From far away, its cloud bands look like stripes painted across a sphere. Up close, they are moving layers of weather, shaped by heat rising from within and by the planet's rapid rotation.
-
-Jupiter is so large that its influence extends far beyond the cloud tops we can see. Its gravity guides moons, shapes their orbits, and helps create the tidal forces that make some of them geologically active.
-
-Our mission now is to understand the giant itself — and to see how one planet can create such a varied family of worlds.”
+### NORA (V.O.) — MISSION SETUP
+> “Jupiter is the largest planet in our Solar System, made mostly of hydrogen and helium. Its cloud bands are not fixed stripes; they are moving layers of weather, shaped by rapid rotation, heat from within, and powerful atmospheric flows. HELIOS remains on a controlled remote path as I begin to study the giant itself.”
 
 ## SCENE 2 — A PLANET WITHOUT A GROUND TO LAND ON
-**Timestamp: 1:25–3:05**
+**Timestamp: 1:33–3:13**
 
 ### VISUAL
 - Show Jupiter's cloud layers from orbit, then transition to a labelled cutaway of atmosphere deepening into dense fluid layers.
@@ -56,7 +58,7 @@ The planet rotates quickly — roughly once every ten hours. That rapid spin hel
 The bands are not permanent painted markings. They are part of a dynamic weather system.”
 
 ## SCENE 3 — THE GREAT RED SPOT
-**Timestamp: 3:05–4:55**
+**Timestamp: 3:13–5:03**
 
 ### VISUAL
 - Move from a full-disk image to a high-resolution view of the Great Red Spot. Use NASA/Juno-derived imagery only with attribution.
@@ -80,7 +82,7 @@ Jupiter has no solid continents to interrupt atmospheric circulation in the same
 Scientists continue to study how the Great Red Spot is powered, how deep it extends, and why its appearance changes. I can show its structure in a model, but I do not pretend that every part of its interior is already understood.”
 
 ## SCENE 4 — WEATHER ON A PLANET THAT SPINS
-**Timestamp: 4:55–6:40**
+**Timestamp: 5:03–6:48**
 
 ### VISUAL
 - Animate Jupiter rotating in a labelled time-lapse. Overlay alternating belts and zones with wind arrows derived from measured cloud motions.
@@ -105,7 +107,7 @@ I compare cloud-tracking measurements from several passes. The result is a plane
 
 
 ## SCENE 5 — A MAGNETIC ENVIRONMENT BIGGER THAN THE PLANET
-**Timestamp: 6:40–8:35**
+**Timestamp: 6:48–8:43**
 
 ### VISUAL
 - Render Jupiter's magnetic field as an explanatory model, with the magnetosphere extending far beyond the planet. Distinguish model field lines from visible structures.
@@ -127,13 +129,14 @@ The planet and its moons are therefore connected in more than one way. Gravity s
 The Jovian system is a network, not just a planet with a collection of satellites.”
 
 ## SCENE 6 — THE NEXT SIGNAL
-**Timestamp: 8:35–10:20**
+**Timestamp: 8:43–10:28**
 
 ### VISUAL
 - Pull back to show Io, Europa, Ganymede, and Callisto in a stylised but correctly ordered orbital diagram, not to scale.
 - Pip highlights an Io observation: a changing thermal feature in a data display. Show a scan comparison, not a newly invented eruption claimed as a real observation.
 - Nora studies the changing signal while HELIOS changes its planned observation target toward Io.
 
+- Cut away to ARK's long-range science gallery at its distant staging position. Its wall display receives the latest HELIOS observation packet and adds the Jovian system to a growing mission map. Background residents study the data; no new named or voiced characters are introduced.
 ### AUDIO
 The score turns curious and energetic. Pip's brief rising chirp punctuates the highlighted Io signal.
 
