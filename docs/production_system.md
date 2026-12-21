@@ -158,23 +158,20 @@ Render videos in temporary workspace storage, then follow the production-to-publ
 Temporary renders, intermediate exports, and other video files are never committed to GitHub. GitHub stores scripts, the 3 docs, source lists, approved reference images, YouTube video IDs, published URLs, production metadata, and analytics logs. Google Drive is the media vault. YouTube is the distribution platform. See [`publishing_system.md`](publishing_system.md) for the full 3-pillar storage architecture, Drive folder structure, and the future 4-agent approval-gate plan.
 
 
-## Audience Engagement — Story-Integrated CTA Standard (LOCKED)
+## Audience Engagement — Pip's Mid-Episode Easter Egg CTA (LOCKED)
 
-Every long-form episode includes two carefully placed audience invitations. They must feel like a natural extension of Nora's expedition, never a generic interruption or a repeated “like, subscribe, comment” speech.
+Every long-form episode includes exactly one combined viewer CTA, placed in the middle portion of the episode. It is a visual Easter egg led by Pip, not a spoken request and not a separate advertising break.
 
-### 1. Mid-episode like invitation
-- Include exactly one brief spoken like invitation in the middle portion of the episode, normally after the viewer has received a meaningful scientific discovery or explanation and before the next investigation develops.
-- Use the actual narrative context: connect the invitation to the discovery, question, or value just delivered. Avoid placing it in the opening hook or interrupting a dramatic scientific reveal.
-- Use a subtle 3–4 second in-world mission-log / HUD cue with the series' cyan/brass visual language and a small thumbs-up glyph. It must look like part of the ARK/HELIOS interface, not a large pop-up or fake YouTube UI control.
-- The exact timestamp is a starting hypothesis, not a permanent fixed minute. Begin around the middle section (roughly 45–65% of the episode) and refine it using the channel's own retention data.
+### The single combined CTA
+- Timing: normally around 45–65% of the episode, after a meaningful science payoff and while Nora is continuing her ordinary first-person voiceover. Use the best natural beat in the middle section; do not interrupt a dramatic reveal or force an exact universal timestamp.
+- The one compact graphic groups all audience actions together: LIKE, SHARE, SUBSCRIBE, and NOTIFICATIONS (represented by a small bell icon). Use the established restrained cyan/brass visual identity, low visual weight, and a short 3–4 second appearance.
+- Pip creates the recurring Easter egg: he briefly glides into the edge of the composition, turns his optical face toward the viewer, and gives his familiar short, playful two-note electronic chirp. The combined CTA graphic appears beside him in sync with this little “notice the viewer” moment. Pip can vary the tiny movement or timing from episode to episode, while the recognisable gag and visual identity remain consistent.
+- Pip never speaks words. His chirp stays quiet beneath Nora's narration and must not mask or interrupt it. He then smoothly returns to his research task.
+- Nora continues the same sentence and narration without acknowledging, looking at, pausing for, or reacting to Pip or the graphic. No one else reacts. No pointing, dialogue, extra voiceover, sound sting, or extra CTA.
+- Treat the graphic as a discreet viewer-facing editorial overlay associated with Pip's Easter egg, not as a physical control panel that changes ARK or HELIOS functionality.
+- Do not add a spoken CTA at the start or end, a second CTA elsewhere, or a separate closing Subscribe/Notifications invitation. The ending remains devoted to the story conclusion and the next-episode teaser.
 
-### 2. Closing subscribe and notification invitation
-- Include one concise, value-led invitation near the end, connected to the next mission or the promise of the continuing series.
-- Nora may invite viewers to subscribe and turn on notifications so they can follow the next investigation. Do not repeat this request several times.
-- Reserve the final 15–20 seconds for YouTube's native end-screen elements: channel Subscribe plus one relevant next episode or playlist. Keep the final image cinematic and leave clear safe areas; do not bake fake clickable YouTube controls into the video.
-- YouTube's end-screen elements are added in YouTube Studio after upload. YouTube permits end screens in the final 5–20 seconds and provides end-screen element click-rate analytics.
-
-### 3. Evidence and optimization
-- A 2026 peer-reviewed study analyzing 8,500 English-language YouTube videos from the USA, UK, Canada, and Australia found that verbal like prompts were most effective when placed mid-video. The same study did not find a statistically significant effect from direct verbal subscribe prompts alone. This is directional evidence, not a guarantee or an exact timestamp rule; it also did not assess non-verbal CTAs.
-- Therefore, the like prompt belongs mid-video after value delivery. The subscribe prompt should explain the future value of following an ongoing expedition and be reinforced by the native end-screen Subscribe element.
-- After enough uploads, optimize using our own audience-retention graph around the exact CTA timestamp, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not move the CTA solely on generic “best time” claims; let the channel's own data decide.
+### Evidence and optimization
+- The initial placement hypothesis is the middle portion (roughly 45–65% of runtime), but choose the actual story beat first and refine only after channel data exists.
+- Record the actual combined-CTA timestamp. Compare retention 30 seconds before, during, and 30 seconds after it, likes per 1,000 views, shares per 1,000 views, and subscribers gained per 1,000 views.
+- Preserve the Easter egg's unobtrusive feel. Do not make it larger or more intrusive merely to chase clicks; use multiple uploads' trends before making changes.
