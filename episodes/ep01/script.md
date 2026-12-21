@@ -2,28 +2,33 @@
 ## Episode 001 – A New Beginning
 
 - **Series:** *The Odyssey Chronicles* (Chronological Animated Space-Adventure Documentary)
-- **Estimated Runtime:** 10–12 minutes (`0:00–11:30` at `0.90x` calm documentary pace, ~125–135 wpm, plus intentional cinematic pauses, Pip chirps, and spot SFX)
+- **Estimated Runtime:** 10–12 minutes (`0:08–11:46` at `0.90x` calm documentary pace, ~125–135 wpm, plus intentional cinematic pauses, Pip chirps, and spot SFX)
 - **Locations:** Earth, Low-Earth Orbital Construction Yards, ARK Mothership (Biosphere, Seed Vault, Life-Support Core, Observation Deck, Hangar Pad 4), and Open Space
 - **Main Characters:** Nora (1st-person voiceover narrator; mouth closed on camera, no tablet) and Pip (hovering matte-white & brass spherical drone with cyan eye lens; expressive electronic chirps only)
 - **Directing Style:** Cinematic documentary-adventure. The camera explores Earth, orbital engineering, ARK's living society, laboratories, and deep space freely. When Nora and Pip appear on screen, they perform concrete activities rather than simply walking and talking.
 - **Audio Mix Rule:** Clean, quiet, mood-fitting cinematic music under Nora's voiceover. Brief, tasteful spot SFX synced to visual moments (footsteps, waterfall, scanner chimes, HELIOS startup). **Zero** continuous synthetic hull hum, air-circulation drones, or noisy ambient hiss.
+- **Opening Hook:** An 8-second question about how ARK can sustain life in deep space; Episode 001 has no previous-episode recap.
+- **Environment Rhythm:** Earth and orbital construction views → ARK's inhabited biosphere, engineering core, labs and hangar → HELIOS departure → independent cinematic space visualizations.
 - **Standalone & Serialized Balance:** Fully self-contained for a first-time viewer while launching Nora and Pip's continuous voyage aboard HELIOS.
 
 ---
 
 ## SCENE 1 – THE WORLD WE KNOW
-**Timestamp:** `0:00–1:25` *(Cold Open — strong 30-second hook, zero long logo intro)*
+**Timestamp:** `0:00–1:33` *(8-second story hook, then Earth opening; no recap in Episode 001)*
 
 ### VISUAL
-- **[0:00–0:20]** Silence opens into a soft, swelling orchestral chord. Earth hangs in velvety darkness — sunlight skimming across sapphire oceans, swirling white cloud bands, and a paper-thin blue atmosphere glowing along the curved horizon. The camera drifts slowly closer.
-- **[0:20–0:45]** Crisp 5–6 second cinematic cutaways across Earth: mist rising over ancient evergreen forests, sunlit alpine peaks, waves rolling onto a rocky coastline, and a modern coastal city waking to golden morning light. Ordinary people cross pedestrian bridges; children point upward at a fading crescent moon.
-- **[0:45–1:05]** A young child peers through a backyard brass telescope under a crisp twilight sky. Cut to an international research lab where scientists examine spectral data on glass displays, then to clean-room engineers guiding a colossal orbital truss segment into a test rig.
-- **[1:05–1:25]** Wide orbital pull-back showing Earth's thin glowing biosphere contrasted against the vast, star-studded depth of space.
+- **[0:00–0:08] — COLD-OPEN CURIOSITY HOOK:** In the dark between worlds, reveal the immense rotating silhouette of ARK. Move briefly through a window into its illuminated biosphere: green canopy, water, and warm inhabited light suspended in space. The image poses one clear question: how can a home support life so far from Earth? Do not explain the answer yet; the following scenes will.
+- **[0:08–0:28]** The music opens into a soft, swelling orchestral chord. Earth hangs in velvety darkness — sunlight skimming across sapphire oceans, swirling white cloud bands, and a paper-thin blue atmosphere glowing along the curved horizon. The camera drifts slowly closer.
+- **[0:28–0:53]** Crisp 5–6 second cinematic cutaways across Earth: mist rising over ancient evergreen forests, sunlit alpine peaks, waves rolling onto a rocky coastline, and a modern coastal city waking to golden morning light. Ordinary people cross pedestrian bridges; children point upward at a fading crescent moon.
+- **[0:53–1:13]** A young child peers through a backyard brass telescope under a crisp twilight sky. Cut to an international research lab where scientists examine spectral data on glass displays, then to clean-room engineers guiding a colossal orbital truss segment into a test rig.
+- **[1:13–1:33]** Wide orbital pull-back showing Earth's thin glowing biosphere contrasted against the vast, star-studded depth of space.
 
 ### AUDIO
 - Quiet, awe-filled cinematic strings and warm piano pulse. Brief, tasteful spot SFX: distant ocean surf, soft telescope focus click, gentle laboratory chime. No background hiss or drone.
 
 ### NORA (V.O.)
+> "Out here, a home cannot rely on the world beneath it. So what would it take to build one that can carry life into deep space?"
+>
 > "Everything begins somewhere. For humanity, that place was Earth — a single blue world suspended in an ocean of darkness, carrying every forest, every ocean, and every story we had ever known.
 >
 > For thousands of years, we stood beneath that thin blue sky and asked the same question: what lies beyond it? We walked on the Moon. We sent robotic eyes past Mars, through the rings of Saturn, and out into interstellar space. Every answer we brought home only made the universe feel larger.
@@ -33,12 +38,12 @@
 ---
 
 ## SCENE 2 – THE IDEA: DESIGNING A WORLD THAT SPINS
-**Timestamp:** `1:25–3:05`
+**Timestamp:** `1:33–3:13`
 
 ### VISUAL
-- **[1:25–1:55]** Inside a sunlit glass conference hall overlooking Earth from high altitude. Engineers and astrophysicists from around the world gather around a floating holographic projection of the Solar System — planets gliding along delicate golden orbital tracks.
-- **[1:55–2:25]** The hologram expands. A sleek, colossal rotating ring-and-cylinder concept materializes in translucent cyan and brass light: **ARK**. Cut to an animated engineering cutaway showing the inner ring rotating steadily while tiny force vectors point outward from the central axis toward the floor.
-- **[2:25–3:05]** Clean scientific infographic overlay (diegetic holographic style): comparing a small, fast-spinning ring (showing disorienting Coriolis curved trajectories in amber) against a massive, slow-turning habitat more than 895 meters in radius (smooth green 1-g vectors at less than one revolution per minute). Cut back to engineers studying the structural blueprint.
+- **[1:33–2:03]** Inside a sunlit glass conference hall overlooking Earth from high altitude. Engineers and astrophysicists from around the world gather around a floating holographic projection of the Solar System — planets gliding along delicate golden orbital tracks.
+- **[2:03–2:33]** The hologram expands. A sleek, colossal rotating ring-and-cylinder concept materializes in translucent cyan and brass light: **ARK**. Cut to an animated engineering cutaway showing the inner ring rotating steadily while tiny force vectors point outward from the central axis toward the floor.
+- **[2:33–3:13]** Clean scientific infographic overlay (diegetic holographic style): comparing a small, fast-spinning ring (showing disorienting Coriolis curved trajectories in amber) against a massive, slow-turning habitat more than 895 meters in radius (smooth green 1-g vectors at less than one revolution per minute). Cut back to engineers studying the structural blueprint.
 
 ### AUDIO
 - Curious, rhythmic documentary score with subtle plucked strings. Brief spot SFX: crisp holographic projection shimmer as ARK's schematic unfolds.
@@ -55,13 +60,13 @@
 ---
 
 ## SCENE 3 – BUILDING A HOME AMONG THE STARS
-**Timestamp:** `3:05–5:20` *(Includes Natural Ad-Break Transition #1 at `5:15–5:20`)*
+**Timestamp:** `3:13–5:28` *(Includes Natural Ad-Break Transition #1 at `5:23–5:28`)*
 
 ### VISUAL
-- **[3:05–3:35]** Sweeping orbital sequence: ARK under construction above Earth's curved limb. Articulated robotic arms weld titanic curved hull ribs into place; supply tugs glide smoothly between modular rings. Slowly, the immense central biosphere takes shape.
-- **[3:35–4:10]** Seamless transition **inside** ARK's completed rotating biosphere. Warm natural-spectrum sunlight pours through overhead collector mirrors onto lush terraced parks, winding stone footpaths, flowering fruit trees, and a cascading stepped waterfall. Ordinary residents in unified feature-film 3D animation stroll, tend raised garden beds, and share coffee on a balcony while sleek brass-and-white maintenance drones prune branches and inspect irrigation lines.
-- **[4:10–4:45]** Cut to ARK's glistening hydroponic greenhouse and water-recovery gallery. A transparent vertical conduit shows purified water shimmering down through mineral stages; an atmospheric condenser collects delicate beads of moisture. Brief diegetic diagram highlights the 98% closed-loop water cycle pioneered on the International Space Station.
-- **[4:45–5:20]** Cut to ARK's frosty, cathedral-quiet **Cryo-Seed Vault**. Rows of illuminated archival drawers stretch into cool blue mist; a robotic arm gently files a sealed botanical cassette labeled *Triticum / Heritage Wheat*. Cutaway visual homage to the real Svalbard Global Seed Vault nestled deep inside an Arctic mountain. Slow fade to a calm 2-second visual breath (**Natural Ad-Break Transition #1**).
+- **[3:13–3:43]** Sweeping orbital sequence: ARK under construction above Earth's curved limb. Articulated robotic arms weld titanic curved hull ribs into place; supply tugs glide smoothly between modular rings. Slowly, the immense central biosphere takes shape.
+- **[3:43–4:18]** Seamless transition **inside** ARK's completed rotating biosphere. Warm natural-spectrum sunlight pours through overhead collector mirrors onto lush terraced parks, winding stone footpaths, flowering fruit trees, and a cascading stepped waterfall. Ordinary residents in unified feature-film 3D animation stroll, tend raised garden beds, and share coffee on a balcony while sleek brass-and-white maintenance drones prune branches and inspect irrigation lines.
+- **[4:18–4:53]** Cut to ARK's glistening hydroponic greenhouse and water-recovery gallery. A transparent vertical conduit shows purified water shimmering down through mineral stages; an atmospheric condenser collects delicate beads of moisture. Brief diegetic diagram highlights the 98% closed-loop water cycle pioneered on the International Space Station.
+- **[4:53–5:28]** Cut to ARK's frosty, cathedral-quiet **Cryo-Seed Vault**. Rows of illuminated archival drawers stretch into cool blue mist; a robotic arm gently files a sealed botanical cassette labeled *Triticum / Heritage Wheat*. Cutaway visual homage to the real Svalbard Global Seed Vault nestled deep inside an Arctic mountain. Slow fade to a calm 2-second visual breath (**Natural Ad-Break Transition #1**).
 
 ### AUDIO
 - Uplifting, warm cinematic score opening into acoustic guitar and strings inside the biodome. Brief, tasteful spot SFX: crisp welding spark in orbital cutaway, gentle 2-second splash of the stepped waterfall, soft pneumatic chime in the Cryo-Seed Vault.
@@ -78,12 +83,13 @@
 ---
 
 ## SCENE 4 – KEEPING A WORLD ALIVE IN DEEP SPACE
-**Timestamp:** `5:20–6:50` *(Includes YouTube Navigation Cue #1)*
+**Timestamp:** `5:28–6:58` *(Includes YouTube Navigation Cue #1)*
 
 ### VISUAL
-- **[5:20–5:55]** Exterior wide shot of ARK gliding past the Moon's distant silver crescent, leaving Earth's protective magnetic cocoon behind. A translucent scientific visualization briefly reveals Earth's shimmering blue magnetosphere deflecting streaming golden solar-wind particles — then shows ARK voyaging beyond that shield into open interplanetary space.
-- **[5:55–6:25]** Cut inside ARK's gleaming Life-Support Engineering Core. Scientists monitor a glowing electrolysis column where purified water splits into rising streams of micro-bubbles (oxygen and hydrogen), alongside a compact Sabatier catalytic module recycling exhaled carbon dioxide back into water.
-- **[6:25–6:50]** Cross-section cutaway of ARK's outer hull showing layered shielding — structural alloy backed by vast encircling water-storage tanks and hydrogen-rich composite panels — plus gleaming radiator fins venting excess heat into the vacuum. Soft diegetic lower-third graphic (**YouTube Navigation Cue #1**): *"Life Support & Deep-Space Shielding — Chapter 4"*.
+- **[5:28–6:03]** Exterior wide shot of ARK gliding past the Moon's distant silver crescent, leaving Earth's protective magnetic cocoon behind. A translucent scientific visualization briefly reveals Earth's shimmering blue magnetosphere deflecting streaming golden solar-wind particles — then shows ARK voyaging beyond that shield into open interplanetary space.
+- **[6:03–6:33]** Cut inside ARK's gleaming Life-Support Engineering Core. Scientists monitor a glowing electrolysis column where purified water splits into rising streams of micro-bubbles (oxygen and hydrogen), alongside a compact Sabatier catalytic module recycling exhaled carbon dioxide back into water.
+- Pip is already at work here, hovering beside a transparent status display and quietly scanning a life-support readout. During the mid-episode Easter egg, he performs the brief viewer-facing glance described below, then returns to the diagnostic scan without interrupting the activity.
+- **[6:33–6:58]** Cross-section cutaway of ARK's outer hull showing layered shielding — structural alloy backed by vast encircling water-storage tanks and hydrogen-rich composite panels — plus gleaming radiator fins venting excess heat into the vacuum. Soft diegetic lower-third graphic (**YouTube Navigation Cue #1**): *"Life Support & Deep-Space Shielding — Chapter 4"*.
 
 - **PIP'S MID-EPISODE CTA EASTER EGG — VISUAL ONLY (3–4 seconds):** While Nora continues her normal voiceover and the scientific visual remains in motion, Pip briefly glides into the edge of frame, turns his optical face toward the viewer, and gives a small, playful two-note electronic chirp. In sync with the chirp, one compact, semi-transparent viewer-facing graphic appears beside him: a thumbs-up with “LIKE”, a share icon with “SHARE”, “SUBSCRIBE”, and a small bell with “NOTIFICATIONS”. Use the established restrained cyan/brass palette and a soft, quick fade; keep the science imagery unobstructed. Pip holds the glance for one beat, then smoothly returns to his research task. This is a recurring fourth-wall Easter egg, not a physical ARK/HELIOS control panel. Nora continues the same narration without acknowledging, looking at, or reacting to Pip or the graphic. No spoken CTA; Pip's single chirp is the only audio cue tied to the Easter egg.
 ### AUDIO
@@ -104,13 +110,13 @@ Pip's Easter-egg chirp: one quiet, playful two-note electronic cue, precisely ti
 ---
 
 ## SCENE 5 – NORA AND PIP: READY FOR THE UNKNOWN
-**Timestamp:** `6:50–8:15` *(Includes Natural Ad-Break Transition #2 at `8:10–8:15`)*
+**Timestamp:** `6:58–8:23` *(Includes Natural Ad-Break Transition #2 at `8:18–8:23`)*
 
 ### VISUAL
-- **[6:50–7:15]** Inside ARK's sunlit Botanical & Planetary Analysis Lab. For the first time, we meet **Nora** — stylized feature-film 3D woman in her signature dark-blue brass-button trench coat, warm amber-yellow scarf, and chestnut bob, hands completely free (no tablet). She is **not** simply walking; she leans gently over a glowing holographic planetary topography table, adjusting an orbital elevation slider with one calm, restrained gesture. Her mouth stays naturally closed, her expression focused and quietly fascinated.
-- **[7:15–7:40]** Hovering smoothly beside her shoulder is **Pip** — a small matte-white and brass spherical drone with a glowing cyan eye lens and expressive micro-antennae (ALWAYS hovering, never wheeled or rolling). Pip glides down over a glass tray of living hydroponic fern samples and projects a delicate cyan scanning fan across the leaves.
-- **[7:40–8:00]** Pip tilts upward toward Nora with a lively three-note ascending chirp (*[Pip chirps: curious, enthusiastic]*). Nora looks at Pip with a warm, understated smile and gives a gentle nod — mouth naturally closed, no lip-sync.
-- **[8:00–8:15]** Nora turns toward the wide corridor window overlooking the vast inner bay of the Hangar Wing; Pip hovers eagerly ahead of her, pausing mid-air to glance back with a playful double-beep (*[Pip chirps: eager, ready to move]*). Clean visual transition into the hangar (**Natural Ad-Break Transition #2**).
+- **[6:58–7:23]** Inside ARK's sunlit Botanical & Planetary Analysis Lab. For the first time, we meet **Nora** — stylized feature-film 3D woman in her signature dark-blue brass-button trench coat, warm amber-yellow scarf, and chestnut bob, hands completely free (no tablet). She is **not** simply walking; she leans gently over a glowing holographic planetary topography table, adjusting an orbital elevation slider with one calm, restrained gesture. Her mouth stays naturally closed, her expression focused and quietly fascinated.
+- **[7:23–7:48]** Hovering smoothly beside her shoulder is **Pip** — a small matte-white and brass spherical drone with a glowing cyan eye lens and expressive micro-antennae (ALWAYS hovering, never wheeled or rolling). Pip glides down over a glass tray of living hydroponic fern samples and projects a delicate cyan scanning fan across the leaves.
+- **[7:48–8:08]** Pip tilts upward toward Nora with a lively three-note ascending chirp (*[Pip chirps: curious, enthusiastic]*). Nora looks at Pip with a warm, understated smile and gives a gentle nod — mouth naturally closed, no lip-sync.
+- **[8:08–8:23]** Nora turns toward the wide corridor window overlooking the vast inner bay of the Hangar Wing; Pip hovers eagerly ahead of her, pausing mid-air to glance back with a playful double-beep (*[Pip chirps: eager, ready to move]*). Clean visual transition into the hangar (**Natural Ad-Break Transition #2**).
 
 ### AUDIO
 - Intimate, warm marimba and piano theme introducing Nora and Pip's signature motif. Brief spot SFX: delicate cyan scanner sweep, Pip's expressive R2-D2-style electronic chirps.
@@ -129,13 +135,13 @@ Pip's Easter-egg chirp: one quiet, playful two-note electronic cue, precisely ti
 ---
 
 ## SCENE 6 – INTRODUCING HELIOS
-**Timestamp:** `8:15–9:50` *(Includes YouTube Navigation Cue #2)*
+**Timestamp:** `8:23–9:58` *(Includes YouTube Navigation Cue #2)*
 
 ### VISUAL
-- **[8:15–8:40]** Inside ARK's cavernous Main Hangar, **Pad 4**. Enormous blast shields part slowly, spilling crisp architectural rim-light across the deck. Revealed in center frame rests **HELIOS**: a sleek dome-shaped exploration vessel with matte-white and deep-blue paneling, warm brass accents, a sweeping panoramic glass dome, and a dormant cyan anti-gravity ring encircling its lower hull.
-- **[8:40–9:10]** Camera circles HELIOS in crisp 5–6 second detail shots: optical spectrometers nestled in brass housings, multi-axis landing struts, and the gleaming panoramic cockpit. Concrete character activity: Nora crouches briefly beside a forward sensor pod to inspect a calibrated lens latch while Pip hovers up to the panoramic glass dome, running a cyan diagnostic sweep across the canopy.
-- **[9:10–9:35]** A crisp technical hologram of HELIOS blooms above Pad 4's console, illuminating its subsystems one by one: deep-space optical and radar sensors, autonomous navigation ring, and adaptive surface-landing struts. Diegetic lower-third (**YouTube Navigation Cue #2**): *"Meet HELIOS — ARK's Exploration Vessel"*.
-- **[9:35–9:50]** Nora stands before the lowered boarding ramp, looking up at HELIOS's panoramic dome with quiet determination. Pip hovers right beside her shoulder and lets out an eager, shimmering chirp (*[Pip chirps: excited, mission-ready]*). Nora smiles subtly and nods once toward the open hatch.
+- **[8:23–8:48]** Inside ARK's cavernous Main Hangar, **Pad 4**. Enormous blast shields part slowly, spilling crisp architectural rim-light across the deck. Revealed in center frame rests **HELIOS**: a sleek dome-shaped exploration vessel with matte-white and deep-blue paneling, warm brass accents, a sweeping panoramic glass dome, and a dormant cyan anti-gravity ring encircling its lower hull.
+- **[8:48–9:18]** Camera circles HELIOS in crisp 5–6 second detail shots: optical spectrometers nestled in brass housings, multi-axis landing struts, and the gleaming panoramic cockpit. Concrete character activity: Nora crouches briefly beside a forward sensor pod to inspect a calibrated lens latch while Pip hovers up to the panoramic glass dome, running a cyan diagnostic sweep across the canopy.
+- **[9:18–9:43]** A crisp technical hologram of HELIOS blooms above Pad 4's console, illuminating its subsystems one by one: deep-space optical and radar sensors, autonomous navigation ring, and adaptive surface-landing struts. Diegetic lower-third (**YouTube Navigation Cue #2**): *"Meet HELIOS — ARK's Exploration Vessel"*.
+- **[9:43–9:58]** Nora stands before the lowered boarding ramp, looking up at HELIOS's panoramic dome with quiet determination. Pip hovers right beside her shoulder and lets out an eager, shimmering chirp (*[Pip chirps: excited, mission-ready]*). Nora smiles subtly and nods once toward the open hatch.
 
 ### AUDIO
 - Heroic, clean orchestral swell with subtle brass and crystalline synth accents. Brief spot SFX: heavy hangar door lock release, crisp diagnostic chime from Pip's scan, soft metallic latch click.
@@ -154,21 +160,21 @@ Pip's Easter-egg chirp: one quiet, playful two-note electronic cue, precisely ti
 ---
 
 ## SCENE 7 – THE BEGINNING OF THE JOURNEY & NEXT DESTINATION
-**Timestamp:** `9:50–11:30` *(Departure from ARK, YouTube Navigation Cue #3, Diegetic Title & Final 15–20s Next Episode Teaser + End Screen)*
+**Timestamp:** `9:58–11:38` *(Departure from ARK, diegetic title, and final next-episode story teaser)*
 
 ### VISUAL
-- **[9:50–10:15]** Nora steps into HELIOS's panoramic cockpit and settles into the pilot's seat; Pip hovers effortlessly into his recessed telemetry alcove beside the console. Nora places her hand steadily on the smooth brass-trimmed startup control. Soft azure cockpit instruments bloom to life; HELIOS's **distinctive harmonic startup sound** resonates cleanly as the exterior cyan anti-gravity ring ignites with a steady, luminous glow.
-- **[10:15–10:40]** Rapid, breathtaking cinematic glimpses of the universe waiting ahead (independent 1080p space visualizations): Jupiter's swirling crimson-and-ivory storms, Saturn's sunlit icy rings, a fractured frozen moon glistening above a gas giant, a towering star-forming nebula, and a supermassive black hole bending starlight around its glowing accretion disk.
-- **[10:40–11:05]** Back on Pad 4: HELIOS rises smoothly off the deck with zero jitter. Through the panoramic dome, Nora gazes calmly out toward the distant pale blue dot of Earth shrinking behind ARK's flank; Pip emits a soft, reflective two-note chime (*[Pip chirps: gentle, hopeful]*). Ahead, the colossal outer hangar doors slide wide open, revealing the starfield of deep space. HELIOS glides cleanly out of the bay. Cut to a sweeping wide exterior shot: tiny, luminous HELIOS pulling away from the majestic rotating silhouette of ARK.
-- **[11:05–11:15]** Diegetic in-universe title card overlaid cleanly against deep space as HELIOS accelerates smoothly into the stars:
+- **[9:58–10:23]** Nora steps into HELIOS's panoramic cockpit and settles into the pilot's seat; Pip hovers effortlessly into his recessed telemetry alcove beside the console. Nora places her hand steadily on the smooth brass-trimmed startup control. Soft azure cockpit instruments bloom to life; HELIOS's **distinctive harmonic startup sound** resonates cleanly as the exterior cyan anti-gravity ring ignites with a steady, luminous glow.
+- **[10:23–10:48]** Rapid, breathtaking cinematic glimpses of the universe waiting ahead (independent 1080p space visualizations): Jupiter's swirling crimson-and-ivory storms, Saturn's sunlit icy rings, a fractured frozen moon glistening above a gas giant, a towering star-forming nebula, and a supermassive black hole bending starlight around its glowing accretion disk.
+- **[10:48–11:13]** Back on Pad 4: HELIOS rises smoothly off the deck with zero jitter. Through the panoramic dome, Nora gazes calmly out toward the distant pale blue dot of Earth shrinking behind ARK's flank; Pip emits a soft, reflective two-note chime (*[Pip chirps: gentle, hopeful]*). Ahead, the colossal outer hangar doors slide wide open, revealing the starfield of deep space. HELIOS glides cleanly out of the bay. Cut to a sweeping wide exterior shot: tiny, luminous HELIOS pulling away from the majestic rotating silhouette of ARK.
+- **[11:13–11:23]** Diegetic in-universe title card overlaid cleanly against deep space as HELIOS accelerates smoothly into the stars:
   **THE ODYSSEY CHRONICLES**
   *The Journey Begins.*
   *(YouTube Navigation Cue #3: subtle end-of-chapter telemetry marker — "Episode 001 Complete • Mission Log Active")*
-- **[11:15–11:30]** **Final 15–20s Next Episode Teaser & YouTube End Screen:** A dramatic close flyby visualization of **Europa** — Jupiter's fractured, rust-streaked icy moon gleaming against the massive banded curve of Jupiter in the background, with a subtle cutaway glint hinting at a dark, colossal liquid ocean hidden miles beneath the ice.
-  On-screen diegetic teaser card: **NEXT EPISODE: EUROPA – THE HIDDEN OCEAN BENEATH THE ICE** (keep the composition uncluttered; no engagement graphic appears here).
+- **[11:23–11:38]** **Final next-episode story teaser:** A dramatic close flyby visualization of **Europa** — Jupiter's fractured, rust-streaked icy moon gleaming against the massive banded curve of Jupiter in the background, with a subtle cutaway glint hinting at a dark, colossal liquid ocean hidden miles beneath the ice.
+  On-screen diegetic story teaser: **NEXT EPISODE: EUROPA – THE HIDDEN OCEAN BENEATH THE ICE**. Keep the final image cinematic and focused on the destination; no audience CTA appears here.
 
 ### AUDIO
-- Iconic, unforgettable **HELIOS startup harmonic** (clean, crystalline ascending resonance), seamlessly lifting into the triumphant main *Odyssey Chronicles* theme. At `11:15`, a mysterious, shimmering icy synth chord accompanies Europa's reveal before resolving cleanly at `11:30`.
+- Iconic, unforgettable **HELIOS startup harmonic** (clean, crystalline ascending resonance), seamlessly lifting into the triumphant main *Odyssey Chronicles* theme. At `11:23`, a mysterious, shimmering icy synth chord accompanies Europa's reveal before resolving cleanly at `11:38`.
 
 ### NORA (V.O.)
 > "Inside the cockpit, HELIOS wakes up with a sound I never get tired of hearing. Every system locks in. The cyan ring settles into a steady glow.
