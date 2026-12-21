@@ -16,6 +16,8 @@ Canon, production craft, and publishing rules are split so a production-tool cha
 
 Episode 1's script is in [`episodes/ep01/script.md`](episodes/ep01/script.md).
 
+The long-range, non-canonical episode roadmap and expandable research topic families are in [`docs/episode_roadmap.md`](docs/episode_roadmap.md). Episode-specific planning outlines are stored under each `episodes/epXX/` folder.
+
 `antsakontsa/the-odyssey-chronicles` is the GitHub source of truth for scripts, docs, source lists, approved reference images, and published-video metadata. Local copies of those source files are not maintained.
 
 ## Repository layout
