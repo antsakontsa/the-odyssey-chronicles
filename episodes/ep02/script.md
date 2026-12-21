@@ -5,16 +5,20 @@
 **Estimated runtime:** 10–12 minutes with calm narration, cinematic holds, instrument visualizations, and purposeful silent observation.  
 **Narration:** Nora (V.O.), first-person only. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; expressive electronic chirps only.  
+**Opening hook:** 6–10 second scientific curiosity hook before the recap.  
+**Previous-episode recap:** 15–25 seconds immediately after the hook.  
+**Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** HELIOS has just departed ARK at the end of Episode 001. This is the first close scientific investigation of the journey.  
 **Next episode:** Episode 003 — Jupiter: The Giant That Shapes Its Moons.
 
 ---
 
 ## SCENE 1 — A MOON IN THE SHADOW OF A GIANT
-**Timestamp: 0:00–1:25**
+**Timestamp:** `0:00–1:33` *(8-second curiosity hook, then 15–25 second recap and mission setup)*
 
 ### VISUAL
-- Open with a 15–25 second narrative recap: HELIOS leaving ARK, the blue point of Earth, and the first mission marker appearing in the navigation display.
+- **[0:00–0:08] — COLD-OPEN HOOK:** From HELIOS, follow a narrow fracture across Europa's bright ice. A restrained scientific overlay briefly suggests a hidden ocean beneath the surface, then fades before revealing its structure. Hold on the question: what evidence could tell us something is there?
+- **[0:08–0:28] — PREVIOUS-EPISODE RECAP:** A concise montage recalls Earth's blue horizon, ARK's vast rotating silhouette, HELIOS departing the hangar, and the navigation marker moving toward Jupiter.
 - Jupiter grows from a bright point into an enormous banded world. Europa crosses in front of it.
 - Reveal Europa's pale, fractured surface. Hold long enough for the viewer to understand its scale and isolation.
 - Show a restrained title: “EUROPA — THE HIDDEN OCEAN BENEATH THE ICE”.
@@ -22,19 +26,17 @@
 ### AUDIO
 A quiet continuation of Episode 001's theme. Soft onboard instrument tones only when systems activate. No sound is attributed to the vacuum of space.
 
-### NORA (V.O.)
-“Last time, we left the familiar blue world behind. ARK is our home, but HELIOS is our way of getting closer to the questions that have followed humanity for generations.
+### NORA (V.O.) — COLD-OPEN HOOK
+> “Europa looks frozen and silent. Yet its magnetic signature may reveal something hidden far beneath the ice.”
 
-Our first destination is not a planet. It is a moon — one of the many worlds travelling around Jupiter.
+### NORA (V.O.) — PREVIOUS-EPISODE RECAP
+> “Last time, we left Earth behind and began our journey aboard HELIOS. ARK is humanity's travelling home; our smaller craft brings us close to individual worlds. Now we have reached Jupiter's system, and our first close investigation is Europa.”
 
-From a distance, Europa looks almost simple: a small, bright sphere wrapped in ice. But the closer I look, the less ordinary it becomes.
-
-Jupiter dominates the sky here. Its enormous gravity shapes the paths of its moons, and its magnetic environment creates a space environment very different from the one around Earth.
-
-Our first question is simple to ask and difficult to answer: could a world with an icy surface contain a vast ocean hidden below it?”
+### NORA (V.O.) — MISSION SETUP
+> “From a distance, Europa appears to be a bright sphere wrapped in ice. Up close, its surface is crossed by long fractures and broken regions. Jupiter dominates the sky, shaping the paths of its moons and the magnetic environment around them. I begin by asking what the surface can tell us — and what it cannot show directly.”
 
 ## SCENE 2 — READING THE ICE
-**Timestamp: 1:25–3:10**
+**Timestamp: 1:33–3:18**
 
 ### VISUAL
 - HELIOS scans Europa from a safe orbital distance. Show surface mapping, stereo relief, and long fractures crossing bright ice fields.
@@ -57,7 +59,7 @@ Pip highlights a network of intersecting fractures. I follow the lines toward a 
 The exact processes behind every feature are still being studied. We must not mistake a plausible explanation for a confirmed view of what lies underneath.”
 
 ## SCENE 3 — THE OCEAN WE CANNOT SEE
-**Timestamp: 3:10–5:00**
+**Timestamp: 3:18–5:08**
 
 ### VISUAL
 - Pull away from the surface into an instructional cutaway. Show an icy shell above a deep global ocean and a rocky interior.
@@ -82,7 +84,7 @@ I ask Pip to compare the magnetic data with the surface map. The two displays be
 For now, we have strong evidence for a hidden ocean — not a window into it.”
 
 ## SCENE 4 — A MOON THAT IS NEVER QUITE RELAXED
-**Timestamp: 5:00–6:45**
+**Timestamp: 5:08–6:53**
 
 ### VISUAL
 - Show Io, Europa, and Ganymede in a labelled 4:2:1 orbital-resonance diagram. This is a simplified model, not to scale.
@@ -112,7 +114,7 @@ That last point is a possibility, not a discovery of life. We have found no conf
 
 
 ## SCENE 5 — COULD A HIDDEN OCEAN BE HABITABLE?
-**Timestamp: 6:45–8:40**
+**Timestamp: 6:53–8:48**
 
 ### VISUAL
 - Show a scientific cutaway from ice to ocean to rocky seafloor. Add labels for water, salts, chemical energy, and possible hydrothermal activity.
@@ -137,7 +139,7 @@ I examine a model of a possible ocean floor. It is beautiful, but I remind mysel
 The honest answer is that Europa is a compelling place to investigate habitability, and a place where major questions remain unanswered.”
 
 ## SCENE 6 — THE FIRST MISSION LOG
-**Timestamp: 8:40–10:30**
+**Timestamp: 8:48–10:38**
 
 ### VISUAL
 - Nora saves the observation set: fracture map, magnetic-field comparison, and the inferred ocean-interior model. Each item carries a data-status label.
