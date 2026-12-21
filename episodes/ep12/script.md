@@ -150,6 +150,10 @@ I look again at the ancient river valleys. The evidence tells us that Mars was o
 
 Our next investigation will follow the evidence of rivers and lakes more closely, and ask where the planet's water went.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you want to follow what we discover next, subscribe and turn on notifications so you do not miss the next mission. We are going deeper into the evidence of ancient Martian rivers, lakes, and a changing atmosphere.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — Mars Facts](https://science.nasa.gov/mars/facts/) — ancient water evidence, thin atmosphere, dust storms, temperatures, polar ice, lack of a current global magnetic field, Olympus Mons.
 2. [NASA — MAVEN Mission](https://science.nasa.gov/mission/maven/) — Mars upper atmosphere and atmospheric escape. Note: this mission page records that MAVEN's mission ended following loss of signal in December 2025; do not describe it as currently operating.
@@ -162,10 +166,6 @@ Our next investigation will follow the evidence of rivers and lakes more closely
 - Mars has no global magnetic field today, but its crust preserves remnant magnetisation.
 - MAVEN ended its mission after loss of signal in December 2025; do not describe it as an active spacecraft in present tense.
 - Verify Olympus Mons and Valles Marineris dimensions and measurement conventions against NASA before final voice recording.
-
-
-> “If you want to follow what we discover next, subscribe and turn on notifications so you do not miss the next mission. We are going deeper into the evidence of ancient Martian rivers, lakes, and a changing atmosphere.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
