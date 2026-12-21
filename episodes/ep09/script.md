@@ -10,8 +10,7 @@
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 008 examined solar wind, flares, CMEs, and how planets respond to space weather.  
 **Next episode:** Episode 010 — Venus: Earth's Unforgiving Twin.  
-**Locations:** Mercury orbit, illuminated equatorial terrain, permanently shadowed polar craters, magnetic-field visualizations.
-
+**Locations:** Mercury orbit, HELIOS panoramic cockpit and remote survey path, ARK long-range navigation gallery, polar craters, and independent magnetic-field visualizations.
 ---
 
 ## SCENE 1 — THE CLOSEST PLANET IS NOT THE HOTTEST
