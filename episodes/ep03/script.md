@@ -87,6 +87,7 @@ Scientists continue to study how the Great Red Spot is powered, how deep it exte
 - Show simplified convection: warm material rising, cooler material descending. Label this as a conceptual diagram.
 - Use polar views to reveal that the poles contain many storms, not only the familiar bands seen from Earth.
 
+- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
 ### AUDIO
 Rhythmic percussion follows the rotation, softened beneath narration. Short clean data pings accompany wind measurements.
 
@@ -99,6 +100,9 @@ When we look at Jupiter from the side, the belts and zones dominate the view. Wh
 
 I compare cloud-tracking measurements from several passes. The result is a planet with many layers of motion. Some patterns persist; others shift or disappear. The atmosphere is a living system, and every new observation adds another piece to its story.”
 
+
+
+> “If you enjoy discovering how an entire planetary system works together, leave a like; it helps more curious explorers find our journey. There is another part of Jupiter's influence we have not examined yet.”
 ## SCENE 5 — A MAGNETIC ENVIRONMENT BIGGER THAN THE PLANET
 **Timestamp: 6:40–8:35**
 
@@ -129,6 +133,7 @@ The Jovian system is a network, not just a planet with a collection of satellite
 - Pip highlights an Io observation: a changing thermal feature in a data display. Show a scan comparison, not a newly invented eruption claimed as a real observation.
 - Nora studies the changing signal while HELIOS changes its planned observation target toward Io.
 
+- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. The native elements are added in YouTube Studio after upload.
 ### AUDIO
 The score turns curious and energetic. Pip's brief rising chirp punctuates the highlighted Io signal.
 
@@ -155,3 +160,13 @@ Our next destination is Io.”
 - Do not imply that the Great Red Spot is fixed or unchanging.
 - HELIOS studies Jupiter remotely and never descends into its deep atmosphere.
 - Magnetic field lines are explanatory graphics, not visible structures.
+
+
+> “If you want to follow where this investigation leads, subscribe and turn on notifications for the next mission. We are turning toward Io, a moon whose surface is being reshaped by volcanoes.”
+
+
+## CTA QA — REQUIRED FOR EVERY FINAL CUT
+- The mid-episode like request is integrated into the subject's investigation after meaningful value has been delivered; it is brief, contextual, and never appears in the opening hook.
+- The closing subscription and notification invitation is connected to the next mission and does not interrupt the ending.
+- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
+- Record the actual CTA timestamps and compare audience retention around the mid-episode request, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
