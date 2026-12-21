@@ -1,6 +1,6 @@
 # The Odyssey Chronicles
 
-*The Odyssey Chronicles* is a chronological, science-grounded animated space adventure series. Nora and Pip travel from their home aboard the ARK, exploring real worlds and cosmic phenomena in story order.
+*The Odyssey Chronicles* is a shared, science-grounded animated universe and international media network. Its first active content vertical is Space, led by Nora and Pip; the long-term plan includes dedicated connected verticals for Earth, Prehistory, Oceans, Human History, and future discovery areas.
 
 ## Series
 
@@ -10,6 +10,7 @@
 
 Canon, production craft, and publishing rules are split so a production-tool change never rewrites universe canon:
 
+- [`docs/long_term_vision.md`](docs/long_term_vision.md) — long-range shared-universe, multi-vertical brand, channel network, production, and social strategy
 - [`docs/universe_bible.md`](docs/universe_bible.md) — world, characters, ARK & HELIOS, continuity logs
 - [`docs/production_system.md`](docs/production_system.md) — how episodes are made, scientific rigor, QA, temporary renders
 - [`docs/publishing_system.md`](docs/publishing_system.md) — 3-pillar storage, cadence, short-form, approval, analytics
@@ -27,6 +28,7 @@ The long-range, non-canonical episode roadmap and expandable research topic fami
 ├── README.md
 ├── .gitignore
 ├── docs/
+│   ├── long_term_vision.md
 │   ├── universe_bible.md
 │   ├── production_system.md
 │   └── publishing_system.md
@@ -47,6 +49,7 @@ The long-range, non-canonical episode roadmap and expandable research topic fami
 
 | Path | Purpose |
 | --- | --- |
+| `docs/long_term_vision.md` | Long-term brand, multi-vertical channel network, social strategy, and expansion plan |
 | `docs/universe_bible.md` | Locked universe canon and Series/Universe Bible continuity |
 | `docs/production_system.md` | Production craft, scientific rigor, QA, and temporary render handling |
 | `docs/publishing_system.md` | Publishing, cadence, short-form distribution, and storage architecture |
