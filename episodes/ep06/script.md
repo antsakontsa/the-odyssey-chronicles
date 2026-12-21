@@ -79,7 +79,7 @@ These contrasts are useful. The moons formed in the same planetary system, but t
 - Keep the possible ocean labelled as uncertain. Add a split-screen: “evidence consistent with an ocean” versus “not directly observed”.
 - Show possible water-rock interaction as a hypothetical model with an explicit question-mark label.
 
-- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
+- **UNIFIED VIEWER CTA — VISUAL ONLY (3–4 seconds):** During the ongoing shot, one compact, semi-transparent overlay briefly appears in an unobtrusive lower corner of the frame. Group a small thumbs-up icon with “LIKE”, a restrained “SUBSCRIBE” label, and a bell icon with “NOTIFICATIONS” into the same single visual. Use the series' muted cyan/brass palette, subtle contrast, and a soft fade in/out; keep the scientific imagery and scene action fully visible behind it. This is a viewer-facing graphic overlay, not a physical ARK/HELIOS screen or object in the story world. Nora does not mention or acknowledge it; Pip does not react. No voiceover, dialogue, sound cue, pointing, gestures, or additional CTA elsewhere.
 ### AUDIO
 Music becomes investigative, not suspenseful. Brief sensor chirps mark the magnetic-data sequence.
 
@@ -96,7 +96,6 @@ I save the evidence and its uncertainty together. A scientific question is not w
 
 
 
-> “If you like seeing how spacecraft data helps us read ancient worlds, leave a like; it helps more curious minds find this journey. But Callisto may still hide something beneath its old crust.”
 ## SCENE 5 — A QUIET WORLD IN A LOUD SYSTEM
 **Timestamp: 6:50–8:35**
 
@@ -125,7 +124,6 @@ The absence of obvious volcanoes does not mean the interior is fully understood.
 - Transition to a bright point of light: the Sun. Expand to a wide view showing the star as the central source of light and energy for every world studied so far.
 - Nora archives the Jovian-system map; Pip highlights the Sun as the next major subject.
 
-- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 The score changes from reflective to luminous and expansive. A soft HELIOS navigation tone closes the episode.
 
@@ -141,9 +139,6 @@ We have been studying the worlds that orbit it. Now it is time to study the star
 Our next destination in this journey is the Sun.”
 
 
-### NORA (V.O.) — CLOSING INVITATION
-> “If you want to follow our journey beyond the Jovian system, subscribe and turn on notifications so you do not miss the next investigation. Our next subject is the star at the centre of it all: the Sun.”
-
 ## SCIENTIFIC SOURCES
 1. [NASA — Callisto Facts](https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/) — size, old heavily cratered surface, Galileo magnetic evidence, possible ocean and uncertainty.
 2. [NASA — Galileo Mission](https://science.nasa.gov/mission/galileo/) — mission context for observations of Jupiter and its moons.
@@ -155,7 +150,8 @@ Our next destination in this journey is the Sun.”
 - Label the internal structure and possible water-rock interaction as models.
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
-- The closing invitation to subscribe and turn on notifications is connected to the next mission.
-- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
-- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
+- Exactly one combined LIKE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode.
+- The graphic is visual-only, lasts approximately 3–4 seconds, and sits unobtrusively over the existing footage; the story continues unchanged behind it.
+- Nora and Pip never mention, present, point to, notice, or react to the CTA. No spoken CTA or CTA sound cue is used.
+- No separate opening or closing CTA is added. The ending remains devoted to the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, and subscribers gained per 1,000 views. Treat performance as a hypothesis to measure, not an assumed result.
