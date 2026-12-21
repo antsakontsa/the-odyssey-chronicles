@@ -58,6 +58,8 @@ Every episode begins with a short, authentic curiosity hook: a striking observat
 
 Chronology holds the whole together: every episode continues from the previous one, the recap preserves continuity, each episode's curiosity hook creates a reason to discover what happens, and the ending points naturally toward what comes next.
 
+The visual expedition moves between three complementary environments: ARK as the inhabited mothership and home; HELIOS as Nora and Pip's close-range research vessel; and independent cinematic views of scientific phenomena. The balance changes naturally from episode to episode. ARK must remain a meaningful, recurring home and operational base, but characters must not make implausible return trips just to show it. HELIOS's position, ARK's position, and Nora and Pip's location are recorded in the continuity log so scene changes never break travel chronology.
+
 ## Series Bible — required continuity document
 
 - Updated after every finished episode and checked before every new script is started. It is the series' official memory system.
