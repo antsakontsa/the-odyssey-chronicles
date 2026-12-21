@@ -8,6 +8,8 @@
 - **Directing Style:** Cinematic documentary-adventure. The camera explores Earth, orbital engineering, ARK's living society, laboratories, and deep space freely. When Nora and Pip appear on screen, they perform concrete activities rather than simply walking and talking.
 - **Audio Mix Rule:** Clean, quiet, mood-fitting cinematic music under Nora's voiceover. Brief, tasteful spot SFX synced to visual moments (footsteps, waterfall, scanner chimes, HELIOS startup). **Zero** continuous synthetic hull hum, air-circulation drones, or noisy ambient hiss.
 - **Opening Hook:** An 8-second question about how ARK can sustain life in deep space; Episode 001 has no previous-episode recap.
+- **Start State:** Earth and orbital construction yards; ARK is being assembled above Earth. Nora and Pip are introduced aboard ARK.
+- **End State:** Nora and Pip are aboard HELIOS as it departs ARK's hangar and begins the first journey toward Europa; ARK remains humanity's mothership and home.
 - **Environment Rhythm:** Earth and orbital construction views → ARK's inhabited biosphere, engineering core, labs and hangar → HELIOS departure → independent cinematic space visualizations.
 - **Standalone & Serialized Balance:** Fully self-contained for a first-time viewer while launching Nora and Pip's continuous voyage aboard HELIOS.
 
