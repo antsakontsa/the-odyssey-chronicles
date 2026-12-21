@@ -54,7 +54,9 @@ The long-range route and main waypoints are planned, but future episodes are not
 
 **The pre-planned exploration route must never restrict the natural evolution of the story. Nora and Pip can deviate from the planned route for an intriguing observation, discover unexpected phenomena, encounter unplanned cosmic events, and investigate leads that reshape their next goals — provided every event remains plausible relative to environment, physics, and prior episodes.**
 
-Chronology holds the whole together: every episode continues from the previous one, opens with a natural 15–25 second recap, explores one main topic while leaving room for surprises, and ends with a hint of the next destination or turn.
+Every episode begins with a short, authentic curiosity hook: a striking observation, a surprising contrast, a signal, or a scientific question that the episode itself will answer. From episode 2 onward, this cold-open hook comes first (about 6–10 seconds), followed by the natural 15–25 second recap of the previous episode. The hook must feel like the next moment in the voyage, not clickbait or a detached teaser. The episode then investigates the question, reaches a meaningful payoff, and ends with a natural hint of the next destination or story turn.
+
+Chronology holds the whole together: every episode continues from the previous one, the recap preserves continuity, each episode's curiosity hook creates a reason to discover what happens, and the ending points naturally toward what comes next.
 
 ## Series Bible — required continuity document
 
