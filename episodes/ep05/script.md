@@ -79,7 +79,7 @@ This is a clever kind of remote investigation. We cannot see through the ice to 
 - Animate the ocean as a broad inferred layer, not an open cavern. Label the model as based on measurements and theoretical structure.
 - If comparing its water volume with Earth's, verify the numerical comparison against the current NASA page before adding it.
 
-- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
+- **UNIFIED VIEWER CTA — VISUAL ONLY (3–4 seconds):** During the ongoing shot, one compact, semi-transparent overlay briefly appears in an unobtrusive lower corner of the frame. Group a small thumbs-up icon with “LIKE”, a restrained “SUBSCRIBE” label, and a bell icon with “NOTIFICATIONS” into the same single visual. Use the series' muted cyan/brass palette, subtle contrast, and a soft fade in/out; keep the scientific imagery and scene action fully visible behind it. This is a viewer-facing graphic overlay, not a physical ARK/HELIOS screen or object in the story world. Nora does not mention or acknowledge it; Pip does not react. No voiceover, dialogue, sound cue, pointing, gestures, or additional CTA elsewhere.
 ### AUDIO
 Warm sustained strings under clear narration; avoid portraying the cutaway as a direct scan.
 
@@ -96,7 +96,6 @@ Ganymede may be a world with an ocean, a magnetic field, and a history written i
 
 
 
-> “If you enjoy these investigations beneath the surfaces of distant worlds, leave a like; it helps more curious explorers find the expedition. There is also chemistry on Ganymede's surface that deserves a closer look.”
 ## SCENE 5 — CHEMISTRY ON THE SURFACE
 **Timestamp: 6:55–8:35**
 
@@ -127,7 +126,6 @@ The real discovery is that Ganymede is chemically and magnetically complex — a
 - Display a comparison of the four Galilean moons with their surface textures and orbital positions; label the diagram not to scale.
 - Pip selects Callisto on the navigation display. Nora saves the auroral data and magnetic-field comparison.
 
-- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 Music resolves into a calm transition. Pip gives a curious double-beep as Callisto appears.
 
@@ -143,9 +141,6 @@ I save the magnetic observations and turn to the next target. Our next investiga
 Our destination is Callisto.”
 
 
-### NORA (V.O.) — CLOSING INVITATION
-> “If you would like to keep exploring the Solar System with us, subscribe and turn on notifications for the next mission. We are heading toward Callisto, where ancient impacts have left a remarkable record.”
-
 ## SCIENTIFIC SOURCES
 1. [NASA — Ganymede Facts](https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/) — largest moon, intrinsic magnetic field, auroras, inferred ocean, Juno observations of surface salts and organics.
 2. [NASA — Ganymede Overview](https://science.nasa.gov/jupiter/jupiter-moons/ganymede/) — overview of Ganymede's magnetic field and possible subsurface ocean.
@@ -158,7 +153,8 @@ Our destination is Callisto.”
 - Verify exact flyby date and instrument attribution before using a specific Juno visual.
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
-- The closing invitation to subscribe and turn on notifications is connected to the next mission.
-- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
-- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
+- Exactly one combined LIKE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode.
+- The graphic is visual-only, lasts approximately 3–4 seconds, and sits unobtrusively over the existing footage; the story continues unchanged behind it.
+- Nora and Pip never mention, present, point to, notice, or react to the CTA. No spoken CTA or CTA sound cue is used.
+- No separate opening or closing CTA is added. The ending remains devoted to the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, and subscribers gained per 1,000 views. Treat performance as a hypothesis to measure, not an assumed result.
