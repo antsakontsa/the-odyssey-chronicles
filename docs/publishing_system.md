@@ -127,7 +127,7 @@ Golden principle: every episode works on its own, rewards chronological viewers,
 5. **Narrative ending:** Resolve the episode's central question and naturally tease the next destination or discovery. Do not add a separate spoken subscription request or a forced cliffhanger. No separate CTA end-screen staging.
 6. **Natural length:** Aim for about 9–12 minutes when the story supports it; at least 8 minutes without filler. Use scene pacing, meaningful pauses and visual explanations rather than padding.
 
-Indicative structure: 0:00–0:10 cold-open hook · 0:10–0:30 recap (episode 2 onward) · 0:30–1:15 mission/context setup · main investigation and cinematic science visualizations · meaningful discovery/payoff · natural next-episode teaser.
+Indicative structure: 0:00–0:08 cold-open hook · 0:08–0:28 recap (episode 2 onward; omit the recap in Episode 001) · 0:28–1:15 mission/context setup · main investigation across ARK, HELIOS and independent cinematic science visualizations as appropriate · meaningful discovery/payoff · natural next-episode teaser.
 
 ## Semi-automated owner-approved publishing
 
