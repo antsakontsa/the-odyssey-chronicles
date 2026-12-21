@@ -171,3 +171,28 @@ Notes:
 5. Automated short-form / social pipeline around Episode 1.
 
 The first and only priority before expansion is getting the ARK's first production test technically and visually approved.
+
+
+## Story-Integrated Engagement CTA & Measurement
+
+Every long-form episode uses the CTA structure defined in `docs/production_system.md`:
+
+- **Mid-episode:** one contextual like invitation after a meaningful science payoff, normally around 45–65% of runtime as an initial test. The timestamp is chosen from the story beat, then refined using audience retention data.
+- **Closing:** one natural invitation to subscribe and turn on notifications, tied to the next mission. The final 15–20 seconds are reserved for YouTube's native Subscribe and relevant next-video/playlist end-screen elements.
+- **No clutter:** no opening CTA, no repeated requests, no loud pop-up, and no fake clickable YouTube controls rendered into the animation.
+
+### CTA analytics per long-form video
+
+Add these fields to the publication log:
+- Mid-episode like CTA timestamp:
+- Closing subscribe / notifications CTA timestamp:
+- Retention at 30 seconds before CTA:
+- Retention at CTA timestamp:
+- Retention at 30 seconds after CTA:
+- Likes per 1,000 views:
+- Subscribers gained per 1,000 views:
+- End-screen Subscribe element click rate:
+- End-screen next-video / playlist element click rate:
+- Notes on CTA wording and story context:
+
+Do not treat correlation as causation. Compare similar episodes and review trends across multiple uploads before changing the standard.
