@@ -10,8 +10,7 @@
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 005 explored Ganymede's magnetic field, auroras, possible subsurface ocean, and surface chemistry.  
 **Next episode:** Episode 007 — The Sun: Our Star.  
-**Locations:** Jupiter system, Callisto orbit, cratered terrain and interior-model visualizations.
-
+**Locations:** Callisto orbit and surface-observation paths, HELIOS, ARK main hangar and mission archive, and independent impact and interior-model visualizations.
 ---
 
 ## SCENE 1 — A SURFACE THAT REMEMBERS
