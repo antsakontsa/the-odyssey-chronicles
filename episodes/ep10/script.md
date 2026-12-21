@@ -5,6 +5,8 @@
 **Target runtime:** 10–12 minutes; confirm after narration recording and edit.  
 **Narration:** Nora (V.O.) only, first person. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; electronic chirps only.  
+**Start state:** Nora and Pip are aboard HELIOS in Venus's cloud-top observation environment; ARK remains on the long-range expedition route.  
+**End state:** HELIOS completes the remote Venus survey and prepares to rendezvous with ARK before the next lunar investigation. ARK's planetary-analysis gallery archives the Venus results.  
 **Opening hook:** 6–10 second scientific curiosity hook before the recap.  
 **Previous-episode recap:** 15–25 seconds immediately after the hook.  
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
