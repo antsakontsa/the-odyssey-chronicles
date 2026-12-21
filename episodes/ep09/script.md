@@ -81,7 +81,7 @@ I compare the thermal map with the exosphere model. The surface temperature chan
 - Enter a deep polar crater where sunlight never directly reaches the floor. Use a model to show the cold trap.
 - Label water ice as a remote-sensing finding supported by evidence, not as a visible ice lake unless a real image supports it.
 
-- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
+- **UNIFIED VIEWER CTA — VISUAL ONLY (3–4 seconds):** During the ongoing shot, one compact, semi-transparent overlay briefly appears in an unobtrusive lower corner of the frame. Group a small thumbs-up icon with “LIKE”, a restrained “SUBSCRIBE” label, and a bell icon with “NOTIFICATIONS” into the same single visual. Use the series' muted cyan/brass palette, subtle contrast, and a soft fade in/out; keep the scientific imagery and scene action fully visible behind it. This is a viewer-facing graphic overlay, not a physical ARK/HELIOS screen or object in the story world. Nora does not mention or acknowledge it; Pip does not react. No voiceover, dialogue, sound cue, pointing, gestures, or additional CTA elsewhere.
 ### AUDIO
 The music becomes quieter and more mysterious. A delicate scanner tone indicates the polar measurement.
 
@@ -100,7 +100,6 @@ Pip highlights the crater rim. I follow the boundary between light and darkness 
 
 
 
-> “If you enjoy finding surprises in places that seem familiar, leave a like; it helps more curious viewers discover the expedition. Mercury still has another feature that seems impossible at first glance.”
 ## SCENE 5 — A SMALL PLANET WITH A MAGNETIC FIELD
 **Timestamp: 6:50–8:35**
 
@@ -131,7 +130,6 @@ Mercury is small, but the physics around it is not simple.”
 - Pan across the orbit to Venus, a larger bright world with a thick cloud deck.
 - End on a two-planet comparison: Mercury has extreme surface temperature contrasts; Venus is the hottest planet overall due to its dense atmosphere.
 
-- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 The score opens into the next destination's theme. End with a quiet HELIOS navigation tone.
 
@@ -147,9 +145,6 @@ I look toward the next planet. From a distance, Venus appears bright and peacefu
 Our next investigation will ask how Earth's near twin became the hottest planet in the Solar System.”
 
 
-### NORA (V.O.) — CLOSING INVITATION
-> “If you would like to follow the next stage of our expedition, subscribe and turn on notifications. Ahead is Venus — a planet close to Earth in size, but radically different in climate.”
-
 ## SCIENTIFIC SOURCES
 1. [NASA — Mercury Facts](https://science.nasa.gov/mercury/facts/) — temperature extremes, exosphere, polar water ice, magnetic field.
 2. [NASA — Mercury](https://science.nasa.gov/mercury/) — mission and planetary context.
@@ -162,7 +157,8 @@ Our next investigation will ask how Earth's near twin became the hottest planet 
 - The magnetic field is weak compared with Earth's; avoid making it look like a massive protective bubble.
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
-- The closing invitation to subscribe and turn on notifications is connected to the next mission.
-- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
-- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
+- Exactly one combined LIKE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode.
+- The graphic is visual-only, lasts approximately 3–4 seconds, and sits unobtrusively over the existing footage; the story continues unchanged behind it.
+- Nora and Pip never mention, present, point to, notice, or react to the CTA. No spoken CTA or CTA sound cue is used.
+- No separate opening or closing CTA is added. The ending remains devoted to the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, and subscribers gained per 1,000 views. Treat performance as a hypothesis to measure, not an assumed result.
