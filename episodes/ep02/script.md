@@ -90,6 +90,7 @@ For now, we have strong evidence for a hidden ocean — not a window into it.”
 - Animate gentle flexing of the moon and a transparent interior heat map.
 - Compare ocean tides on Earth with solid-body tidal flexing inside an icy moon. Make clear they are related gravitational effects, not identical processes.
 
+- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
 ### AUDIO
 A gentle rhythmic motif follows the orbital resonance. Soft low-frequency music accompanies the interior model.
 
@@ -106,6 +107,9 @@ If the ocean interacts with a rocky seafloor, chemical reactions could provide e
 
 That last point is a possibility, not a discovery of life. We have found no confirmed organism on Europa. We are asking whether some of the conditions that life needs could exist there.”
 
+
+
+> “If you are enjoying following the evidence with us, leave a like; it helps this expedition reach more curious minds. Now let us ask what a hidden ocean might mean for the possibility of habitability.”
 ## SCENE 5 — COULD A HIDDEN OCEAN BE HABITABLE?
 **Timestamp: 6:45–8:40**
 
@@ -140,6 +144,7 @@ The honest answer is that Europa is a compelling place to investigate habitabili
 - Wide exterior view of HELIOS moving away from Europa. Jupiter fills the background; the next route marker points toward the gas giant's cloud tops.
 - End card: “NEXT EPISODE: JUPITER — THE GIANT THAT SHAPES ITS MOONS”.
 
+- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. The native elements are added in YouTube Studio after upload.
 ### AUDIO
 The score moves from discovery to forward momentum. End with a subtle HELIOS navigation tone.
 
@@ -167,3 +172,13 @@ Our first destination was a hidden ocean. Our next is the giant that shapes the 
 - Do not claim that Europa Clipper has already confirmed a subsurface ocean.
 - Verify every numerical range against the NASA source before recording.
 - Nora is voiceover only; Pip always hovers and chirps only.
+
+
+> “If you would like to keep exploring with us, subscribe and turn on notifications so you do not miss the next mission. We are leaving Europa's hidden ocean behind and turning toward the giant planet that shapes its moons: Jupiter.”
+
+
+## CTA QA — REQUIRED FOR EVERY FINAL CUT
+- The mid-episode like request is integrated into the subject's investigation after meaningful value has been delivered; it is brief, contextual, and never appears in the opening hook.
+- The closing subscription and notification invitation is connected to the next mission and does not interrupt the ending.
+- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
+- Record the actual CTA timestamps and compare audience retention around the mid-episode request, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
