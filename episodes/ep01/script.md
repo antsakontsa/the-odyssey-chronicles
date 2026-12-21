@@ -184,10 +184,11 @@
 >
 > And our very first destination is already waiting in the outer Solar System: Jupiter's frozen moon, **Europa** — a world whose cracked icy shell may hide a global saltwater ocean holding more than twice as much water as all of Earth's oceans combined. Join Pip and me next time, as HELIOS dives toward the ice."
 
-
-> “If you would like to join us as this journey unfolds, subscribe and turn on notifications so you do not miss the next mission. Our first destination is already waiting: Europa, the ocean world hidden beneath the ice.”
-
 ---
+
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you would like to join us as this journey unfolds, subscribe and turn on notifications so you do not miss the next mission. Our first destination is already waiting: Europa, the ocean world hidden beneath the ice.”
 
 ## Verified Scientific Sources
 
