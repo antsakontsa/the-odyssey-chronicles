@@ -142,6 +142,10 @@ I save the magnetic observations and turn to the next target. Our next investiga
 
 Our destination is Callisto.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you would like to keep exploring the Solar System with us, subscribe and turn on notifications for the next mission. We are heading toward Callisto, where ancient impacts have left a remarkable record.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — Ganymede Facts](https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/) — largest moon, intrinsic magnetic field, auroras, inferred ocean, Juno observations of surface salts and organics.
 2. [NASA — Ganymede Overview](https://science.nasa.gov/jupiter/jupiter-moons/ganymede/) — overview of Ganymede's magnetic field and possible subsurface ocean.
@@ -152,10 +156,6 @@ Our destination is Callisto.”
 - Organic compounds must never be treated as proof of life.
 - Magnetic field lines are explanatory graphics, not visible structures.
 - Verify exact flyby date and instrument attribution before using a specific Juno visual.
-
-
-> “If you would like to keep exploring the Solar System with us, subscribe and turn on notifications for the next mission. We are heading toward Callisto, where ancient impacts have left a remarkable record.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
