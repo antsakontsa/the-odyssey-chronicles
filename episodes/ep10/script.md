@@ -85,6 +85,7 @@ I follow a radar map across a wide volcanic plain. The clouds that make Venus lo
 - Show its rotation axis and orbital motion in a clean educational model.
 - Overlay cloud-top circulation to show that atmospheric winds and the slow rotation of the solid planet are different motions.
 
+- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
 ### AUDIO
 A subtle rhythmic motif slows and reverses direction to help the viewer follow the diagram.
 
@@ -99,6 +100,9 @@ When I compare the surface rotation with the movement of the clouds, two differe
 
 Venus reminds me that a planet is not a single moving object. Its solid body, atmosphere, and magnetic environment can all behave in different ways.”
 
+
+
+> “If you enjoy comparing worlds and discovering why they turned out so differently, leave a like; it helps more curious minds find the series. Venus still has a deeper story to tell.”
 ## SCENE 5 — WHAT HAPPENED TO VENUS?
 **Timestamp: 6:50–8:40**
 
@@ -129,6 +133,7 @@ I place the known measurements beside the open questions. The difference between
 - Earth and the Moon appear in the same frame. Show the Moon orbiting Earth, then transition to an orbital map of the Earth-Moon system.
 - Pip highlights the Moon as the next close destination. End card: “NEXT EPISODE: THE MOON — OUR CLOSEST NEIGHBOUR”.
 
+- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 A warmer, more familiar theme returns as Earth and the Moon appear. End with a gentle HELIOS navigation tone.
 
@@ -155,3 +160,13 @@ Our next investigation brings us back to the world that has accompanied Earth th
 - Pressure and temperature values must be checked against the current NASA reference before recording.
 - Use radar maps for the surface; do not imply visible light sees through the cloud deck.
 - Venus's past water and climate history remain research questions; do not present one reconstruction as proven.
+
+
+> “If you want to keep travelling with us, subscribe and turn on notifications so you do not miss the next mission. We are turning toward our closest natural neighbour: the Moon.”
+
+
+## CTA QA — REQUIRED FOR EVERY FINAL CUT
+- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
+- The closing invitation to subscribe and turn on notifications is connected to the next mission.
+- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
+- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
