@@ -140,6 +140,10 @@ Pip has already moved the next target onto our screen. We are leaving the volcan
 
 Our next destination is Ganymede.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you want to continue this journey with us, subscribe and turn on notifications so the next discovery does not pass you by. Ahead is Ganymede, a moon with a magnetic field of its own.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — Io Facts](https://science.nasa.gov/jupiter/jupiter-moons/io/facts/) — volcanism, tidal deformation, orbital resonance, sulfur dioxide atmosphere, plasma torus.
 2. [NASA — Jupiter Facts](https://science.nasa.gov/jupiter/jupiter-facts/) — Jupiter's magnetic environment and atmospheric context.
@@ -150,10 +154,6 @@ Our next destination is Ganymede.”
 - Temperature, plume-height, and eruption details require claim-by-claim verification.
 - Never add sound effects as though sound travels through vacuum.
 - HELIOS observes Io remotely; no surface landing.
-
-
-> “If you want to continue this journey with us, subscribe and turn on notifications so the next discovery does not pass you by. Ahead is Ganymede, a moon with a magnetic field of its own.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated into the subject's investigation after meaningful value has been delivered; it is brief, contextual, and never appears in the opening hook.
