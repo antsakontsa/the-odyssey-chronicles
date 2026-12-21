@@ -5,6 +5,8 @@
 **Target runtime:** 10–12 minutes; narration and final edit timing must be measured after voice recording.  
 **Narration:** Nora (V.O.) only, first person. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; expressive electronic chirps only.  
+**Start state:** Nora and Pip begin aboard ARK in its observation gallery; HELIOS is docked in the mothership's hangar.  
+**End state:** Nora and Pip are aboard HELIOS on a safe-distance solar observation path. ARK continues on its long-range route and receives the solar observation data.  
 **Opening hook:** 6–10 second scientific curiosity hook before the recap.  
 **Previous-episode recap:** 15–25 seconds immediately after the hook.  
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
