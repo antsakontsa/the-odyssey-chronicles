@@ -108,10 +108,24 @@ Supporting rules that remain in force:
 2. **Link every major claim to its source.** Every major scientific claim is tied directly to the matching source in that episode's source list for later fact-checking.
 3. **Archive reusable assets.** Approved shots, sound profiles, animations, and environments are stored as reusable production resources under `assets/`.
 
+## Opening Curiosity Hook Standard (LOCKED)
+
+Every episode opens with one short, story-native curiosity hook before the main explanation. The purpose is to make the viewer wonder what is about to be discovered and give them a clear reason to stay for the answer.
+
+- Duration: approximately 6–10 seconds. Begin with a striking but truthful visual moment from the episode's central subject, then pose one precise question or reveal one intriguing contradiction.
+- The hook must emerge from the actual science or the current mission: a signal Pip notices, an unexpected measurement, a puzzling surface feature, an unusual planetary condition, or a question raised by a real phenomenon.
+- Do not use generic clickbait phrases, exaggerated danger, false urgency, fake anomalies, unsupported claims, or promises the episode does not fulfil.
+- The hook creates an open question; the episode must progressively answer it. A small visual or narrative payoff should arrive early enough that the viewer trusts the story.
+- For episodes 2 onward, the order is fixed: **6–10 second cold-open hook first, then the 15–25 second previous-episode recap, then the episode's main introduction.** The recap remains intact; it does not replace the hook or get pushed out.
+- Nora delivers the hook as a natural part of her first-person voiceover. No direct address to the viewer, no presenter-style “you won't believe”, and no change to the locked voice or no-lip-sync rule.
+- The hook should make viewers curious, not confused. It must be understandable without prior knowledge, while the recap rewards chronological viewers.
+- Visuals should preview a genuine moment from the episode without revealing every answer. Let the camera, soundscape, and Nora's one or two sentences do the work.
+- The ending pays off the episode's central question and naturally teases the next mission. Do not leave the main scientific question unresolved merely to force another view.
+
 ## Viewer experience during production
 
-- A strong opening: interest is created in the first 30 seconds; no long logo animations or unnecessary introductions.
-- A story hook: an interesting question, observation, or mystery at the start, which the episode answers.
+- A strong opening: a 6–10 second story-native cold-open hook, followed (from episode 2 onward) by the 15–25 second recap; no long logo animations or unnecessary introductions.
+- A story hook: a specific, scientifically grounded question or observation that the episode answers.
 - Natural progress: no artificial suspense or padding; every scene brings new information, atmosphere, or story.
 - Visual rhythm: alternate concrete Nora & Pip activity beats, living resident cutaways, wide space views, details, animations, and infographics.
 - Accessibility: clear English subtitles (exact canon spelling, e.g., `ARK`, never `A.R.K.`); understandable even to viewers who do not know space science.
