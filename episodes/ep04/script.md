@@ -10,8 +10,7 @@
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 003 explored Jupiter's atmosphere, rapid rotation, magnetic environment, and the moons shaped by the giant planet.  
 **Next episode:** Episode 005 — Ganymede: A Moon With Its Own Magnetic Field.  
-**Locations:** Jupiter system, remote flybys of Io, volcanic plains and plume regions.
-
+**Locations:** Io remote flyby environment, HELIOS sensor observations, ARK's distant long-range silhouette, and independent volcanic, tidal-heating, and plasma visualizations.
 ---
 
 ## SCENE 1 — A MOON THAT REWRITES ITS SURFACE
