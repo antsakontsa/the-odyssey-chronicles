@@ -1,0 +1,57 @@
+# GitHub stores source files and published-video metadata only. Never commit video files.
+# Published videos are hosted on YouTube. Temporary renders stay in workspace storage
+# until YouTube upload and processing are verified complete, then they are not kept in Git.
+
+# Video files
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.MP4
+*.MOV
+*.MKV
+*.WEBM
+*.AVI
+*.M4V
+
+# Temporary build and render caches
+*.tmp
+*.temp
+*.cache
+.cache/
+cache/
+tmp/
+temp/
+build/
+dist/
+out/
+output/
+render/
+renders/
+.render/
+.renders/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.npm/
+.yarn/
+*.log
+
+# Environment and secrets / credentials
+.env
+.env.*
+!.env.example
+client_secrets.json
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets/
+.secrets/
