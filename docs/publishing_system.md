@@ -2,6 +2,18 @@
 
 This document covers where files live, how videos are published, cadence, short-form distribution, the YouTube production standard, owner approval, analytics, and the rollout roadmap. Universe canon lives in [`universe_bible.md`](universe_bible.md). Production craft and QA live in [`production_system.md`](production_system.md).
 
+## Multi-Vertical Brand and Channel Architecture
+
+The publishing system is designed for the full **The Odyssey Chronicles** network, not only the first Space series. The portfolio-level strategy is maintained in [long_term_vision.md](long_term_vision.md).
+
+- **Master brand:** The Odyssey Chronicles represents the shared universe and the overall media network.
+- **Vertical channels:** Each active content vertical has its own dedicated YouTube channel and its own Facebook, Instagram, and TikTok presence. Current planned verticals are Space, Earth, Prehistory, Oceans, and Human History; these are working labels until final public names are approved.
+- **Umbrella profiles:** Official master-brand profiles represent the wider universe, introduce verticals, share cross-series events, and direct viewers to the relevant vertical channels. They should curate rather than duplicate every vertical post.
+- **First active vertical:** Space, led by Nora and Pip. The network architecture and reusable operating model are designed now for the full portfolio; Space is the first vertical to activate and publish.
+- **English-only:** All public-facing content, profile copy, captions, and community communication are in English for the international audience.
+- **Consistent identity:** Every vertical has a distinct subject identity and audience proposition while retaining clear Odyssey master-brand endorsement. Names, logos, and exact handles must be checked and approved before public use; no availability or account creation is assumed.
+- **Shared operating model:** Research, scripting, production QA, short-form repurposing, approval, publishing preparation, and analytics use one modular system, with subject-specific research, characters, visual environments, and continuity for each vertical.
+
 ## 3-pillar storage and media architecture
 
 Storage is split across three connected pillars. GitHub's 100 MB file limit means large video files do not belong in this repository.
@@ -77,7 +89,7 @@ This architecture is built only after Phases 1–2 pass. Until then, publishing 
 
 ## Short-form clarification
 
-Publish **4 distinct short-form pieces per week**. Each piece is exported or adapted into platform-specific versions for YouTube Shorts, TikTok, and Instagram Reels. This is not 12 separate concepts.
+Publish **4 distinct short-form pieces per week**. Each piece is exported or adapted into platform-specific versions for YouTube Shorts, TikTok, Instagram Reels, and Facebook Reels. This is not 16 separate concepts.
 
 Each short-form piece works on its own and gives its own interesting fact. Where possible, it includes a YouTube Related Video link to the corresponding long episode. Short-form drops stay separate from long-form drops so they can discover new viewers and funnel them into full episodes.
 
