@@ -79,6 +79,7 @@ These contrasts are useful. The moons formed in the same planetary system, but t
 - Keep the possible ocean labelled as uncertain. Add a split-screen: “evidence consistent with an ocean” versus “not directly observed”.
 - Show possible water-rock interaction as a hypothetical model with an explicit question-mark label.
 
+- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
 ### AUDIO
 Music becomes investigative, not suspenseful. Brief sensor chirps mark the magnetic-data sequence.
 
@@ -93,6 +94,9 @@ If liquid water exists and interacts with rock, that could create chemical condi
 
 I save the evidence and its uncertainty together. A scientific question is not weakened by admitting what we do not yet know.”
 
+
+
+> “If you like seeing how spacecraft data helps us read ancient worlds, leave a like; it helps more curious minds find this journey. But Callisto may still hide something beneath its old crust.”
 ## SCENE 5 — A QUIET WORLD IN A LOUD SYSTEM
 **Timestamp: 6:50–8:35**
 
@@ -121,6 +125,7 @@ The absence of obvious volcanoes does not mean the interior is fully understood.
 - Transition to a bright point of light: the Sun. Expand to a wide view showing the star as the central source of light and energy for every world studied so far.
 - Nora archives the Jovian-system map; Pip highlights the Sun as the next major subject.
 
+- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 The score changes from reflective to luminous and expansive. A soft HELIOS navigation tone closes the episode.
 
@@ -144,3 +149,13 @@ Our next destination in this journey is the Sun.”
 - Do not state that Callisto's ocean is confirmed; NASA notes that its existence and depth remain uncertain.
 - Distinguish relative crater chronology from absolute surface-age measurements.
 - Label the internal structure and possible water-rock interaction as models.
+
+
+> “If you want to follow our journey beyond the Jovian system, subscribe and turn on notifications so you do not miss the next investigation. Our next subject is the star at the centre of it all: the Sun.”
+
+
+## CTA QA — REQUIRED FOR EVERY FINAL CUT
+- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
+- The closing invitation to subscribe and turn on notifications is connected to the next mission.
+- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
+- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
