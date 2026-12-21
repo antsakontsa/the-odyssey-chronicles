@@ -85,9 +85,11 @@ Pip highlights a region near the boundary between a dark plain and older highlan
 - Label the sequence “leading scientific model — not directly observed”.
 - Show sample mineral comparisons and the Earth-Moon system settling into orbit.
 
-- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
+- **PIP'S MID-EPISODE CTA EASTER EGG — VISUAL ONLY (3–4 seconds):** While Nora continues her normal voiceover and the scientific visual remains in motion, Pip briefly glides into the edge of frame, turns his optical face toward the viewer, and gives a small, playful two-note electronic chirp. In sync with the chirp, one compact, semi-transparent viewer-facing graphic appears beside him: a thumbs-up with “LIKE”, a share icon with “SHARE”, “SUBSCRIBE”, and a small bell with “NOTIFICATIONS”. Use the established restrained cyan/brass palette and a soft, quick fade; keep the science imagery unobstructed. Pip holds the glance for one beat, then smoothly returns to his research task. This is a recurring fourth-wall Easter egg, not a physical ARK/HELIOS control panel. Nora continues the same narration without acknowledging, looking at, or reacting to Pip or the graphic. No spoken CTA or extra sound cue.
 ### AUDIO
 The music broadens into a grand but measured sequence, then quietens as the model fades.
+
+Pip's Easter-egg chirp: one quiet, playful two-note electronic cue, precisely timed to the visual Easter egg and mixed beneath Nora's uninterrupted voiceover.
 
 ### NORA (V.O.)
 “One of the biggest questions about the Moon is how it formed.
@@ -100,9 +102,6 @@ The details are still studied. Researchers investigate how much material came fr
 
 I look at the model and then return to the real samples and measurements. The reconstruction helps explain how the system might have formed, but it remains a scientific model supported by evidence — not a film of an event we observed.”
 
-
-
-> “If you enjoy exploring the evidence behind a world we thought we already knew, leave a like; it helps more curious explorers find our journey. There is one more place on the Moon where sunlight almost never reaches.”
 ## SCENE 5 — WATER IN PERMANENT SHADOW
 **Timestamp: 6:50–8:40**
 
@@ -133,7 +132,6 @@ The Moon still has surprises, even in places we have studied for decades.”
 - Transition to Mars, first as a reddish point, then as a world with polar caps, canyons, and volcanoes.
 - Pip selects Mars on the route display. End card: “NEXT EPISODE: MARS — THE WORLD THAT CHANGED”.
 
-- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 The theme becomes forward-looking and warm. End on a subtle navigation tone.
 
@@ -150,10 +148,6 @@ I save the lunar polar map and turn toward the next destination.
 
 Our next investigation is Mars — the world that changed.”
 
-
-### NORA (V.O.) — CLOSING INVITATION
-> “If you would like to continue this journey with us, subscribe and turn on notifications for the next investigation. Ahead is Mars, a world whose ancient landscapes preserve clues to a very different past.”
-
 ## SCIENTIFIC SOURCES
 1. [NASA — Moon Facts](https://science.nasa.gov/moon/facts/) — synchronous rotation, far-side terminology, formation model and orbital context.
 2. [NASA — Permanent Shadows on the Moon](https://science.nasa.gov/svs/permanent-shadows-on-the-moon/) — polar permanently shadowed regions and the possibility of water ice.
@@ -167,7 +161,8 @@ Our next investigation is Mars — the world that changed.”
 - Distinguish maria (basalt plains) from water seas.
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
-- The closing invitation to subscribe and turn on notifications is connected to the next mission.
-- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
-- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
+- Exactly one combined LIKE / SHARE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode as Pip's recurring Easter egg.
+- Pip briefly glides into the edge of frame, turns toward the viewer, and gives a quiet, playful two-note electronic chirp. The graphic appears beside him for approximately 3–4 seconds; Pip then returns to his task.
+- Nora's narration continues naturally without mentioning, acknowledging, looking at, pausing for, or reacting to Pip or the graphic. Pip never speaks words. The chirp does not mask the voiceover.
+- No separate spoken CTA, no opening or closing CTA, and no YouTube end-screen CTA staging. The ending stays focused on the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, shares per 1,000 views, and subscribers gained per 1,000 views.
