@@ -173,26 +173,25 @@ Notes:
 The first and only priority before expansion is getting the ARK's first production test technically and visually approved.
 
 
-## Story-Integrated Engagement CTA & Measurement
+## Pip's Mid-Episode Easter Egg CTA & Measurement
 
-Every long-form episode uses the CTA structure defined in `docs/production_system.md`:
+Every long-form episode uses one combined, silent visual CTA in the middle portion of the episode, following the standard in `docs/production_system.md`.
 
-- **Mid-episode:** one contextual like invitation after a meaningful science payoff, normally around 45–65% of runtime as an initial test. The timestamp is chosen from the story beat, then refined using audience retention data.
-- **Closing:** one natural invitation to subscribe and turn on notifications, tied to the next mission. The final 15–20 seconds are reserved for YouTube's native Subscribe and relevant next-video/playlist end-screen elements.
-- **No clutter:** no opening CTA, no repeated requests, no loud pop-up, and no fake clickable YouTube controls rendered into the animation.
+- One graphic groups LIKE, SHARE, SUBSCRIBE, and NOTIFICATIONS (small bell icon) together. Use a restrained 3–4 second appearance and the established cyan/brass visual identity.
+- Pip gives the recurring Easter egg: a brief glide into the edge of frame, a turn toward the viewer, and a quiet, playful two-note chirp. The graphic appears beside him in sync; he then returns to his task. His exact tiny movement can vary by episode.
+- Nora's narration continues naturally without acknowledging or reacting to Pip. Pip uses electronic chirps only and never speaks. The chirp must not compete with the narration.
+- No separate spoken CTA, no second CTA at the end, and no separate YouTube end-screen CTA staging. The episode ending remains a narrative conclusion and next-episode teaser.
 
 ### CTA analytics per long-form video
 
 Add these fields to the publication log:
-- Mid-episode like CTA timestamp:
-- Closing subscribe / notifications CTA timestamp:
-- Retention at 30 seconds before CTA:
-- Retention at CTA timestamp:
-- Retention at 30 seconds after CTA:
+- Combined Pip CTA timestamp:
+- Retention 30 seconds before CTA:
+- Retention during CTA:
+- Retention 30 seconds after CTA:
 - Likes per 1,000 views:
+- Shares per 1,000 views:
 - Subscribers gained per 1,000 views:
-- End-screen Subscribe element click rate:
-- End-screen next-video / playlist element click rate:
-- Notes on CTA wording and story context:
+- Notes on Pip's Easter egg variation and scene context:
 
 Do not treat correlation as causation. Compare similar episodes and review trends across multiple uploads before changing the standard.
