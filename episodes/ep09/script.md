@@ -146,6 +146,10 @@ I look toward the next planet. From a distance, Venus appears bright and peacefu
 
 Our next investigation will ask how Earth's near twin became the hottest planet in the Solar System.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you would like to follow the next stage of our expedition, subscribe and turn on notifications. Ahead is Venus — a planet close to Earth in size, but radically different in climate.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — Mercury Facts](https://science.nasa.gov/mercury/facts/) — temperature extremes, exosphere, polar water ice, magnetic field.
 2. [NASA — Mercury](https://science.nasa.gov/mercury/) — mission and planetary context.
@@ -156,10 +160,6 @@ Our next investigation will ask how Earth's near twin became the hottest planet 
 - Use “exosphere”, not “Earth-like atmosphere”.
 - Polar ice must be shown only in permanently shadowed cold traps; do not depict exposed lakes on sunlit terrain.
 - The magnetic field is weak compared with Earth's; avoid making it look like a massive protective bubble.
-
-
-> “If you would like to follow the next stage of our expedition, subscribe and turn on notifications. Ahead is Venus — a planet close to Earth in size, but radically different in climate.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
