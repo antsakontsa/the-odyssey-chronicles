@@ -85,7 +85,7 @@ I follow a radar map across a wide volcanic plain. The clouds that make Venus lo
 - Show its rotation axis and orbital motion in a clean educational model.
 - Overlay cloud-top circulation to show that atmospheric winds and the slow rotation of the solid planet are different motions.
 
-- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
+- **UNIFIED VIEWER CTA — VISUAL ONLY (3–4 seconds):** During the ongoing shot, one compact, semi-transparent overlay briefly appears in an unobtrusive lower corner of the frame. Group a small thumbs-up icon with “LIKE”, a restrained “SUBSCRIBE” label, and a bell icon with “NOTIFICATIONS” into the same single visual. Use the series' muted cyan/brass palette, subtle contrast, and a soft fade in/out; keep the scientific imagery and scene action fully visible behind it. This is a viewer-facing graphic overlay, not a physical ARK/HELIOS screen or object in the story world. Nora does not mention or acknowledge it; Pip does not react. No voiceover, dialogue, sound cue, pointing, gestures, or additional CTA elsewhere.
 ### AUDIO
 A subtle rhythmic motif slows and reverses direction to help the viewer follow the diagram.
 
@@ -102,7 +102,6 @@ Venus reminds me that a planet is not a single moving object. Its solid body, at
 
 
 
-> “If you enjoy comparing worlds and discovering why they turned out so differently, leave a like; it helps more curious minds find the series. Venus still has a deeper story to tell.”
 ## SCENE 5 — WHAT HAPPENED TO VENUS?
 **Timestamp: 6:50–8:40**
 
@@ -133,7 +132,6 @@ I place the known measurements beside the open questions. The difference between
 - Earth and the Moon appear in the same frame. Show the Moon orbiting Earth, then transition to an orbital map of the Earth-Moon system.
 - Pip highlights the Moon as the next close destination. End card: “NEXT EPISODE: THE MOON — OUR CLOSEST NEIGHBOUR”.
 
-- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 A warmer, more familiar theme returns as Earth and the Moon appear. End with a gentle HELIOS navigation tone.
 
@@ -151,9 +149,6 @@ The Moon is close enough to feel familiar. That makes it easy to underestimate h
 Our next investigation brings us back to the world that has accompanied Earth through its entire history.”
 
 
-### NORA (V.O.) — CLOSING INVITATION
-> “If you want to keep travelling with us, subscribe and turn on notifications so you do not miss the next mission. We are turning toward our closest natural neighbour: the Moon.”
-
 ## SCIENTIFIC SOURCES
 1. [NASA — Venus Facts](https://science.nasa.gov/venus/venus-facts/) — surface temperature, atmospheric pressure, composition, clouds, rotation, and induced magnetic field.
 2. [NASA — Venus](https://science.nasa.gov/venus/) — mission and planetary context.
@@ -166,7 +161,8 @@ Our next investigation brings us back to the world that has accompanied Earth th
 - Venus's past water and climate history remain research questions; do not present one reconstruction as proven.
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
-- The closing invitation to subscribe and turn on notifications is connected to the next mission.
-- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
-- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
+- Exactly one combined LIKE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode.
+- The graphic is visual-only, lasts approximately 3–4 seconds, and sits unobtrusively over the existing footage; the story continues unchanged behind it.
+- Nora and Pip never mention, present, point to, notice, or react to the CTA. No spoken CTA or CTA sound cue is used.
+- No separate opening or closing CTA is added. The ending remains devoted to the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, and subscribers gained per 1,000 views. Treat performance as a hypothesis to measure, not an assumed result.
