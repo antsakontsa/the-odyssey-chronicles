@@ -85,7 +85,7 @@
 - **[5:55–6:25]** Cut inside ARK's gleaming Life-Support Engineering Core. Scientists monitor a glowing electrolysis column where purified water splits into rising streams of micro-bubbles (oxygen and hydrogen), alongside a compact Sabatier catalytic module recycling exhaled carbon dioxide back into water.
 - **[6:25–6:50]** Cross-section cutaway of ARK's outer hull showing layered shielding — structural alloy backed by vast encircling water-storage tanks and hydrogen-rich composite panels — plus gleaming radiator fins venting excess heat into the vacuum. Soft diegetic lower-third graphic (**YouTube Navigation Cue #1**): *"Life Support & Deep-Space Shielding — Chapter 4"*.
 
-- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
+- **UNIFIED VIEWER CTA — VISUAL ONLY (3–4 seconds):** During the ongoing shot, one compact, semi-transparent overlay briefly appears in an unobtrusive lower corner of the frame. Group a small thumbs-up icon with “LIKE”, a restrained “SUBSCRIBE” label, and a bell icon with “NOTIFICATIONS” into the same single visual. Use the series' muted cyan/brass palette, subtle contrast, and a soft fade in/out; keep the scientific imagery and scene action fully visible behind it. This is a viewer-facing graphic overlay, not a physical ARK/HELIOS screen or object in the story world. Nora does not mention or acknowledge it; Pip does not react. No voiceover, dialogue, sound cue, pointing, gestures, or additional CTA elsewhere.
 ### AUDIO
 - Deep, contemplative documentary score with warm cello harmonies. Brief spot SFX: soft rhythmic bubble chime inside the electrolysis column; subtle electronic telemetry pulse on the hull cutaway. Zero continuous mechanical drone.
 
@@ -98,8 +98,6 @@
 >
 > And once ARK was truly alive, it was time to send out its eyes and ears."
 
-
-> “This is the kind of careful engineering that makes a journey like ours possible. If you are enjoying discovering how life in space could work, leave a like; it helps more curious people find the expedition. Now I want to introduce the two explorers who will carry these questions beyond ARK.”
 
 ---
 
@@ -165,9 +163,8 @@
   *The Journey Begins.*
   *(YouTube Navigation Cue #3: subtle end-of-chapter telemetry marker — "Episode 001 Complete • Mission Log Active")*
 - **[11:15–11:30]** **Final 15–20s Next Episode Teaser & YouTube End Screen:** A dramatic close flyby visualization of **Europa** — Jupiter's fractured, rust-streaked icy moon gleaming against the massive banded curve of Jupiter in the background, with a subtle cutaway glint hinting at a dark, colossal liquid ocean hidden miles beneath the ice.
-  On-screen diegetic teaser card: **NEXT EPISODE: EUROPA – THE HIDDEN OCEAN BENEATH THE ICE** (leaving clean lower-left and lower-right space for YouTube End Screen subscribe + next-video cards).
+  On-screen diegetic teaser card: **NEXT EPISODE: EUROPA – THE HIDDEN OCEAN BENEATH THE ICE** (keep the composition uncluttered; no engagement graphic appears here).
 
-- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. The native elements are added in YouTube Studio after upload.
 ### AUDIO
 - Iconic, unforgettable **HELIOS startup harmonic** (clean, crystalline ascending resonance), seamlessly lifting into the triumphant main *Odyssey Chronicles* theme. At `11:15`, a mysterious, shimmering icy synth chord accompanies Europa's reveal before resolving cleanly at `11:30`.
 
@@ -187,9 +184,6 @@
 ---
 
 
-### NORA (V.O.) — CLOSING INVITATION
-> “If you would like to join us as this journey unfolds, subscribe and turn on notifications so you do not miss the next mission. Our first destination is already waiting: Europa, the ocean world hidden beneath the ice.”
-
 ## Verified Scientific Sources
 
 Every scientific claim, measurement, and engineering principle in this episode is tied directly to an official primary source verified during script production. Future engineering concepts (such as ARK's full-scale rotating habitat and HELIOS) are explicitly distinguished from confirmed observations and existing spaceflight hardware.
@@ -207,7 +201,8 @@ Every scientific claim, measurement, and engineering principle in this episode i
 
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- The mid-episode like request is integrated into the subject's investigation after meaningful value has been delivered; it is brief, contextual, and never appears in the opening hook.
-- The closing subscription and notification invitation is connected to the next mission and does not interrupt the ending.
-- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
-- Record the actual CTA timestamps and compare audience retention around the mid-episode request, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
+- Exactly one combined LIKE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode.
+- The graphic is visual-only, lasts approximately 3–4 seconds, and sits unobtrusively over the existing footage; the story continues unchanged behind it.
+- Nora and Pip never mention, present, point to, notice, or react to the CTA. No spoken CTA or CTA sound cue is used.
+- No separate opening or closing CTA is added. The ending remains devoted to the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, and subscribers gained per 1,000 views. Treat performance as a hypothesis to measure, not an assumed result.
