@@ -140,6 +140,10 @@ We have been studying the worlds that orbit it. Now it is time to study the star
 
 Our next destination in this journey is the Sun.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you want to follow our journey beyond the Jovian system, subscribe and turn on notifications so you do not miss the next investigation. Our next subject is the star at the centre of it all: the Sun.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — Callisto Facts](https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/) — size, old heavily cratered surface, Galileo magnetic evidence, possible ocean and uncertainty.
 2. [NASA — Galileo Mission](https://science.nasa.gov/mission/galileo/) — mission context for observations of Jupiter and its moons.
@@ -149,10 +153,6 @@ Our next destination in this journey is the Sun.”
 - Do not state that Callisto's ocean is confirmed; NASA notes that its existence and depth remain uncertain.
 - Distinguish relative crater chronology from absolute surface-age measurements.
 - Label the internal structure and possible water-rock interaction as models.
-
-
-> “If you want to follow our journey beyond the Jovian system, subscribe and turn on notifications so you do not miss the next investigation. Our next subject is the star at the centre of it all: the Sun.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
