@@ -27,7 +27,7 @@
 - Quiet, awe-filled cinematic strings and warm piano pulse. Brief, tasteful spot SFX: distant ocean surf, soft telescope focus click, gentle laboratory chime. No background hiss or drone.
 
 ### NORA (V.O.)
-> "Out here, a home cannot rely on the world beneath it. So what would it take to build one that can carry life into deep space?"
+> "What would it take to build a living home beyond the protection of Earth?"
 >
 > "Everything begins somewhere. For humanity, that place was Earth — a single blue world suspended in an ocean of darkness, carrying every forest, every ocean, and every story we had ever known.
 >
