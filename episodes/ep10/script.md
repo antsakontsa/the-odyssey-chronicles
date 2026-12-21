@@ -5,6 +5,9 @@
 **Target runtime:** 10–12 minutes; confirm after narration recording and edit.  
 **Narration:** Nora (V.O.) only, first person. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; electronic chirps only.  
+**Opening hook:** 6–10 second scientific curiosity hook before the recap.  
+**Previous-episode recap:** 15–25 seconds immediately after the hook.  
+**Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 009 explored Mercury's extreme temperature contrasts, exosphere, polar ice traps, and magnetic field.  
 **Next episode:** Episode 011 — The Moon: Our Closest Neighbour.  
 **Locations:** Venus orbit, cloud-top observations, radar-mapped surface, atmospheric cutaways.
@@ -12,29 +15,28 @@
 ---
 
 ## SCENE 1 — THE BRIGHTEST TRAP
-**Timestamp: 0:00–1:25**
+**Timestamp:** `0:00–1:33` *(8-second curiosity hook, then 15–25 second recap and mission setup)*
 
 ### VISUAL
-- Recap Mercury's hot sunlit terrain and cold polar shadows. Venus appears as a brilliant, cloud-covered globe.
+- **[0:00–0:08] — COLD-OPEN HOOK:** Place Earth and Venus side by side at the same scale. The image moves from their similar size to Venus's thick cloud deck and a dramatic surface-temperature indicator. Ask how two similar-sized planets became so different.
+- **[0:08–0:28] — PREVIOUS-EPISODE RECAP:** Revisit Mercury's sunlit terrain, polar shadows, and thin exosphere, then transition to Venus emerging from its bright cloud cover.
 - Show Earth and Venus side-by-side at similar scale, then pull back to reveal the thick cloud deck.
 - HELIOS stays above the cloud tops and begins remote atmospheric and radar observations.
 
 ### AUDIO
 A calm, elegant motif that becomes more tense as the real conditions of Venus are revealed.
 
-### NORA (V.O.)
-“After Mercury, Venus looks almost familiar. It is close to Earth in size, and from a distance its bright clouds can make it seem like a peaceful neighbour.
+### NORA (V.O.) — COLD-OPEN HOOK
+> “Venus is close to Earth in size, yet it became the hottest planet. How did these neighbouring worlds diverge so dramatically?”
 
-But appearances are misleading.
+### NORA (V.O.) — PREVIOUS-EPISODE RECAP
+> “Last time, we studied Mercury's long rotation cycle, its extremely thin exosphere, and the evidence for water ice in permanently shadowed polar craters. Mercury showed us that distance from the Sun alone does not determine a world's environment. Now I turn toward Venus.”
 
-Venus is the hottest planet in the Solar System. Its surface is hot enough to melt lead, and the pressure at the ground is roughly ninety times the pressure at sea level on Earth.
-
-The planet is wrapped in a thick atmosphere, mostly carbon dioxide, with clouds containing sulfuric acid. Sunlight reaches the atmosphere, but the dense blanket of gas traps heat with extraordinary efficiency.
-
-I compare Venus with Earth. Their sizes are similar, but their climates followed radically different paths. Our question is how a world so similar in size to Earth became such an extreme environment.”
+### NORA (V.O.) — MISSION SETUP
+> “Venus is similar to Earth in size, but its dense carbon-dioxide atmosphere traps heat with extraordinary efficiency. HELIOS remains above the cloud tops and uses remote atmospheric and radar observations. I want to understand both the world we can see from above and the rocky surface hidden beneath its clouds.”
 
 ## SCENE 2 — THE RUNAWAY GREENHOUSE
-**Timestamp: 1:25–3:20**
+**Timestamp: 1:33–3:28**
 
 ### VISUAL
 - Show sunlight reaching Venus, some energy reflected by clouds, and infrared energy absorbed and re-emitted by the thick atmosphere.
@@ -56,7 +58,7 @@ I bring up the atmospheric profile. The conditions change with altitude. Higher 
 The lesson is clear: a planet's climate depends on the whole system — sunlight, atmosphere, chemistry, clouds, and long-term planetary evolution.”
 
 ## SCENE 3 — A SURFACE HIDDEN BY CLOUDS
-**Timestamp: 3:20–5:10**
+**Timestamp: 3:28–5:18**
 
 ### VISUAL
 - Show the thick cloud tops in visible and ultraviolet wavelengths. Explain that some colours in processed images are assigned to reveal patterns.
@@ -78,7 +80,7 @@ Venus has thousands of volcanic features and large regions shaped by tectonic an
 I follow a radar map across a wide volcanic plain. The clouds that make Venus look smooth from space conceal a landscape with mountains, valleys, and structures on a planetary scale.”
 
 ## SCENE 4 — A WORLD THAT SPINS BACKWARDS
-**Timestamp: 5:10–6:50**
+**Timestamp: 5:18–6:58**
 
 ### VISUAL
 - Show Venus rotating slowly in a labelled animation. Include a direction arrow and compare with the rotation direction of most planets.
@@ -105,7 +107,7 @@ Venus reminds me that a planet is not a single moving object. Its solid body, at
 
 
 ## SCENE 5 — WHAT HAPPENED TO VENUS?
-**Timestamp: 6:50–8:40**
+**Timestamp: 6:58–8:48**
 
 ### VISUAL
 - Show a conceptual comparison of early Earth-like and present-day Venus environments, clearly labelled as a hypothesis/model.
@@ -127,13 +129,14 @@ The present atmosphere is rich in carbon dioxide and contains sulfuric-acid clou
 I place the known measurements beside the open questions. The difference between the two is important. We can describe the present environment with confidence. Reconstructing the planet's distant past requires models and evidence that scientists continue to test.”
 
 ## SCENE 6 — BACK TOWARD HOME
-**Timestamp: 8:40–10:20**
+**Timestamp: 8:48–10:28**
 
 ### VISUAL
 - Pull back from Venus' radar-mapped surface into a full planetary view.
 - Earth and the Moon appear in the same frame. Show the Moon orbiting Earth, then transition to an orbital map of the Earth-Moon system.
 - Pip highlights the Moon as the next close destination. End card: “NEXT EPISODE: THE MOON — OUR CLOSEST NEIGHBOUR”.
 
+- After the remote Venus survey, cut to ARK's planetary-analysis gallery. The completed radar map appears beside Mercury's earlier observations on a large holographic table. The mission display shows HELIOS preparing for its next transfer; this is a cutaway to the mothership, not a simultaneous close pass by both vessels.
 ### AUDIO
 A warmer, more familiar theme returns as Earth and the Moon appear. End with a gentle HELIOS navigation tone.
 
