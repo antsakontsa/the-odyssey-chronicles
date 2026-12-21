@@ -150,6 +150,10 @@ I save the lunar polar map and turn toward the next destination.
 
 Our next investigation is Mars — the world that changed.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you would like to continue this journey with us, subscribe and turn on notifications for the next investigation. Ahead is Mars, a world whose ancient landscapes preserve clues to a very different past.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — Moon Facts](https://science.nasa.gov/moon/facts/) — synchronous rotation, far-side terminology, formation model and orbital context.
 2. [NASA — Permanent Shadows on the Moon](https://science.nasa.gov/svs/permanent-shadows-on-the-moon/) — polar permanently shadowed regions and the possibility of water ice.
@@ -161,10 +165,6 @@ Our next investigation is Mars — the world that changed.”
 - Clearly label the giant-impact hypothesis as the leading model, not an observed event.
 - Do not depict lunar polar ice as exposed lakes unless a specific observation supports that depiction.
 - Distinguish maria (basalt plains) from water seas.
-
-
-> “If you would like to continue this journey with us, subscribe and turn on notifications for the next investigation. Ahead is Mars, a world whose ancient landscapes preserve clues to a very different past.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
