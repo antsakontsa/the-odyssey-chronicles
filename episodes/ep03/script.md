@@ -148,6 +148,10 @@ We have spent this mission looking at the giant. Now we turn to a moon that refu
 
 Our next destination is Io.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you want to follow where this investigation leads, subscribe and turn on notifications for the next mission. We are turning toward Io, a moon whose surface is being reshaped by volcanoes.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — Jupiter Facts](https://science.nasa.gov/jupiter/jupiter-facts/) — gas-giant nature, no true solid surface, cloud layers, rapid rotation and atmospheric bands.
 2. [NASA — What Is Jupiter?](https://www.nasa.gov/solar-system/what-is-jupiter/) — composition and Great Red Spot context.
@@ -160,10 +164,6 @@ Our next destination is Io.”
 - Do not imply that the Great Red Spot is fixed or unchanging.
 - HELIOS studies Jupiter remotely and never descends into its deep atmosphere.
 - Magnetic field lines are explanatory graphics, not visible structures.
-
-
-> “If you want to follow where this investigation leads, subscribe and turn on notifications for the next mission. We are turning toward Io, a moon whose surface is being reshaped by volcanoes.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated into the subject's investigation after meaningful value has been delivered; it is brief, contextual, and never appears in the opening hook.
