@@ -85,7 +85,7 @@ The Sun has layers, but they are all connected by motion, magnetic fields, and e
 - Illustrate the corona's high temperature and the scientific question of coronal heating without suggesting the mechanism is fully solved.
 - Show sunspots as darker, cooler photospheric regions associated with strong magnetic fields.
 
-- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
+- **UNIFIED VIEWER CTA — VISUAL ONLY (3–4 seconds):** During the ongoing shot, one compact, semi-transparent overlay briefly appears in an unobtrusive lower corner of the frame. Group a small thumbs-up icon with “LIKE”, a restrained “SUBSCRIBE” label, and a bell icon with “NOTIFICATIONS” into the same single visual. Use the series' muted cyan/brass palette, subtle contrast, and a soft fade in/out; keep the scientific imagery and scene action fully visible behind it. This is a viewer-facing graphic overlay, not a physical ARK/HELIOS screen or object in the story world. Nora does not mention or acknowledge it; Pip does not react. No voiceover, dialogue, sound cue, pointing, gestures, or additional CTA elsewhere.
 ### AUDIO
 A restrained investigative pulse. The score grows slightly more mysterious as the corona appears.
 
@@ -102,7 +102,6 @@ That activity does not stop at the edge of the visible disk. It can spread into 
 
 
 
-> “If you are enjoying learning how our star really works, leave a like; it helps more curious people discover the series. The Sun's influence reaches far beyond the light we see.”
 ## SCENE 5 — THE SUN TOUCHES EVERY WORLD
 **Timestamp: 6:50–8:40**
 
@@ -136,7 +135,6 @@ I look back across the route we have travelled. Jupiter, Europa, Io, Ganymede, a
 - Pip highlights a sequence of solar images and a particle-monitoring panel.
 - End on the Sun with the next title: “NEXT EPISODE: SPACE WEATHER — WHEN THE SUN GETS ACTIVE”.
 
-- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 The score builds to a clear but restrained transition. A quick instrument alert tone comes from inside HELIOS.
 
@@ -152,9 +150,6 @@ The star at the centre of our system is not simply a light source. It is an acti
 Our next investigation begins with the weather that happens beyond the atmosphere: space weather.”
 
 
-### NORA (V.O.) — CLOSING INVITATION
-> “If you would like to keep learning about the universe with us, subscribe and turn on notifications for the next mission. Next, we follow the Sun's activity as it travels through space.”
-
 ## SCIENTIFIC SOURCES
 1. [NASA — Sun Facts](https://science.nasa.gov/sun/facts/) — Sun's age, composition, core fusion, internal structure, photosphere and solar activity.
 2. [NASA — The Heliopedia](https://science.nasa.gov/reference/the-heliopedia/) — solar layers, solar wind, and heliophysics terminology.
@@ -168,7 +163,8 @@ Our next investigation begins with the weather that happens beyond the atmospher
 - Any magnetic field lines or interior cutaway are explanatory models.
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
-- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
-- The closing invitation to subscribe and turn on notifications is connected to the next mission.
-- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
-- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
+- Exactly one combined LIKE / SUBSCRIBE / NOTIFICATIONS graphic appears in the middle portion of the episode.
+- The graphic is visual-only, lasts approximately 3–4 seconds, and sits unobtrusively over the existing footage; the story continues unchanged behind it.
+- Nora and Pip never mention, present, point to, notice, or react to the CTA. No spoken CTA or CTA sound cue is used.
+- No separate opening or closing CTA is added. The ending remains devoted to the story conclusion and next-episode teaser.
+- Record the actual combined-CTA timestamp and compare retention 30 seconds before, during, and after it, likes per 1,000 views, and subscribers gained per 1,000 views. Treat performance as a hypothesis to measure, not an assumed result.
