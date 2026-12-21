@@ -10,8 +10,7 @@
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 009 explored Mercury's extreme temperature contrasts, exosphere, polar ice traps, and magnetic field.  
 **Next episode:** Episode 011 — The Moon: Our Closest Neighbour.  
-**Locations:** Venus orbit, cloud-top observations, radar-mapped surface, atmospheric cutaways.
-
+**Locations:** Venus orbit and cloud-top observation path, HELIOS remote atmospheric and radar survey, ARK planetary-analysis gallery, and independent atmospheric and surface visualizations.
 ---
 
 ## SCENE 1 — THE BRIGHTEST TRAP
