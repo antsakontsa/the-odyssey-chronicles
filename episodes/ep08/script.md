@@ -146,6 +146,10 @@ It is easy to assume that the closest planet must be the hottest. But the Solar 
 
 Pip has marked the next destination. We are turning toward Mercury — a small rocky world with some very unexpected extremes.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you want to continue exploring with us, subscribe and turn on notifications so you do not miss our next destination. We are approaching Mercury, a small world of extraordinary contrasts.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — The Heliopedia](https://science.nasa.gov/reference/the-heliopedia/) — solar layers, solar wind, flares, and coronal mass ejections.
 2. [NASA — Sun Facts](https://science.nasa.gov/sun/facts/) — solar flares, CMEs, prominences and solar activity.
@@ -158,10 +162,6 @@ Pip has marked the next destination. We are turning toward Mercury — a small r
 - Do not state that every CME hits Earth or causes auroras.
 - Distinguish radiation arriving at light speed from slower plasma and particle events.
 - Use planet-specific interactions; avoid claiming Earth's magnetic field protects against all space radiation.
-
-
-> “If you want to continue exploring with us, subscribe and turn on notifications so you do not miss our next destination. We are approaching Mercury, a small world of extraordinary contrasts.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
