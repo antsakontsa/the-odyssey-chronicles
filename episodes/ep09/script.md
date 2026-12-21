@@ -5,6 +5,9 @@
 **Target runtime:** 10–12 minutes; confirm after narration recording and edit.  
 **Narration:** Nora (V.O.) only, first person. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; electronic chirps only.  
+**Opening hook:** 6–10 second scientific curiosity hook before the recap.  
+**Previous-episode recap:** 15–25 seconds immediately after the hook.  
+**Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 008 examined solar wind, flares, CMEs, and how planets respond to space weather.  
 **Next episode:** Episode 010 — Venus: Earth's Unforgiving Twin.  
 **Locations:** Mercury orbit, illuminated equatorial terrain, permanently shadowed polar craters, magnetic-field visualizations.
@@ -12,27 +15,28 @@
 ---
 
 ## SCENE 1 — THE CLOSEST PLANET IS NOT THE HOTTEST
-**Timestamp: 0:00–1:25**
+**Timestamp:** `0:00–1:33` *(8-second curiosity hook, then 15–25 second recap and mission setup)*
 
 ### VISUAL
-- Recap solar activity and the Sun's influence. Mercury appears as a small dark sphere against the bright solar disk, observed from a safe distance.
+- **[0:00–0:08] — COLD-OPEN HOOK:** Track the sunlit limb of Mercury, then cut sharply into a permanently shadowed polar crater. A small label reads “water-ice evidence from remote sensing”. Ask how ice can persist so close to the Sun.
+- **[0:08–0:28] — PREVIOUS-EPISODE RECAP:** Briefly replay the Sun's solar wind, a flare, a coronal mass ejection, and a planetary magnetic-field interaction before moving inward to Mercury.
 - Show Mercury's orbit and position as the innermost planet.
 - Reveal the cratered surface in a high-resolution orbital pass.
 
 ### AUDIO
 A clean, curious continuation of the Sun episode. Avoid excessive heat or fire sound effects.
 
-### NORA (V.O.)
-“After studying the Sun, I want to visit the planet that travels closest to it. Mercury is small, rocky, and exposed to an intense environment.
+### NORA (V.O.) — COLD-OPEN HOOK
+> “Mercury is closest to the Sun, yet it is not the hottest planet. And its shadowed polar craters may hold water ice.”
 
-It is tempting to assume that the nearest planet must also be the hottest. But distance from the Sun is only one part of a planet's climate. The atmosphere, the surface, and the way the planet rotates all matter.
+### NORA (V.O.) — PREVIOUS-EPISODE RECAP
+> “Last time, we followed the solar wind, flares, and coronal mass ejections, then compared how planetary environments respond to solar activity. Now I turn toward Mercury, the closest planet to the Sun, where sunlight and shadow create extraordinary contrasts.”
 
-Mercury has almost no atmosphere to hold heat. Its surface can become extremely hot under direct sunlight, while the night side can become extraordinarily cold.
-
-That contrast is our first clue. Mercury is not simply a scorched version of Earth. It is a world where sunlight and shadow create some of the most dramatic surface conditions in the Solar System.”
+### NORA (V.O.) — MISSION SETUP
+> “HELIOS studies Mercury from orbit. The planet has almost no substantial atmosphere to move heat around, so its sunlit terrain and long nights can be dramatically different. I begin with its rotation and then examine one of its most surprising features: evidence for water ice in permanently shadowed polar craters.”
 
 ## SCENE 2 — A DAY THAT LASTS
-**Timestamp: 1:25–3:15**
+**Timestamp: 1:33–3:23**
 
 ### VISUAL
 - Show Mercury's orbit around the Sun and its slow rotation in a labelled orbital animation.
@@ -52,7 +56,7 @@ Because Mercury has no thick atmosphere to move heat around, the difference betw
 I compare the illuminated and dark regions in a thermal model. The same planet can present two very different environments only a short distance apart.”
 
 ## SCENE 3 — A WORLD WITH ALMOST NO AIR
-**Timestamp: 3:15–5:00**
+**Timestamp: 3:23–5:08**
 
 ### VISUAL
 - Show a close pass over Mercury's cratered surface, then a scientific illustration of its exosphere.
@@ -74,7 +78,7 @@ That has important consequences. Mercury cannot hold heat in the same way Earth 
 I compare the thermal map with the exosphere model. The surface temperature changes dramatically, while the faint atmosphere provides very little buffering. Mercury is a reminder that a planet's atmosphere can be as important as its distance from the Sun.”
 
 ## SCENE 4 — ICE IN THE LAND OF SUNLIGHT
-**Timestamp: 5:00–6:50**
+**Timestamp: 5:08–6:58**
 
 ### VISUAL
 - Approach Mercury's polar regions. Show the Sun skimming low above the horizon and crater walls casting permanent shadows.
@@ -103,7 +107,7 @@ Pip highlights the crater rim. I follow the boundary between light and darkness 
 
 
 ## SCENE 5 — A SMALL PLANET WITH A MAGNETIC FIELD
-**Timestamp: 6:50–8:35**
+**Timestamp: 6:58–8:43**
 
 ### VISUAL
 - Show Mercury's global magnetic field as a model, offset relative to its equator.
@@ -125,7 +129,7 @@ The magnetic field is not a solid shield. It is part of a changing space environ
 Mercury is small, but the physics around it is not simple.”
 
 ## SCENE 6 — THE PLANET THAT SHOULD HAVE BEEN HOTTER
-**Timestamp: 8:35–10:20**
+**Timestamp: 8:43–10:28**
 
 ### VISUAL
 - Pull back to show Mercury's sunlit surface and dark polar craters.
