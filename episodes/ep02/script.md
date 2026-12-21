@@ -161,6 +161,10 @@ Pip has already plotted our next observation.
 
 Our first destination was a hidden ocean. Our next is the giant that shapes the moons around it.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you would like to keep exploring with us, subscribe and turn on notifications so you do not miss the next mission. We are leaving Europa's hidden ocean behind and turning toward the giant planet that shapes its moons: Jupiter.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — Europa Facts](https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/) — surface geology, magnetic-induction evidence, orbital resonance, tidal heating, estimated ocean and ice-shell structure. The ocean remains unconfirmed by direct sampling.
 2. [NASA — Europa Clipper](https://science.nasa.gov/mission/europa-clipper/) — mission context and science goals. Verify current mission status at final production.
@@ -172,10 +176,6 @@ Our first destination was a hidden ocean. Our next is the giant that shapes the 
 - Do not claim that Europa Clipper has already confirmed a subsurface ocean.
 - Verify every numerical range against the NASA source before recording.
 - Nora is voiceover only; Pip always hovers and chirps only.
-
-
-> “If you would like to keep exploring with us, subscribe and turn on notifications so you do not miss the next mission. We are leaving Europa's hidden ocean behind and turning toward the giant planet that shapes its moons: Jupiter.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated into the subject's investigation after meaningful value has been delivered; it is brief, contextual, and never appears in the opening hook.
