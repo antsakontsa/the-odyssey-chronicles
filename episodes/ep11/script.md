@@ -85,6 +85,7 @@ Pip highlights a region near the boundary between a dark plain and older highlan
 - Label the sequence “leading scientific model — not directly observed”.
 - Show sample mineral comparisons and the Earth-Moon system settling into orbit.
 
+- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
 ### AUDIO
 The music broadens into a grand but measured sequence, then quietens as the model fades.
 
@@ -99,6 +100,9 @@ The details are still studied. Researchers investigate how much material came fr
 
 I look at the model and then return to the real samples and measurements. The reconstruction helps explain how the system might have formed, but it remains a scientific model supported by evidence — not a film of an event we observed.”
 
+
+
+> “If you enjoy exploring the evidence behind a world we thought we already knew, leave a like; it helps more curious explorers find our journey. There is one more place on the Moon where sunlight almost never reaches.”
 ## SCENE 5 — WATER IN PERMANENT SHADOW
 **Timestamp: 6:50–8:40**
 
@@ -129,6 +133,7 @@ The Moon still has surprises, even in places we have studied for decades.”
 - Transition to Mars, first as a reddish point, then as a world with polar caps, canyons, and volcanoes.
 - Pip selects Mars on the route display. End card: “NEXT EPISODE: MARS — THE WORLD THAT CHANGED”.
 
+- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 The theme becomes forward-looking and warm. End on a subtle navigation tone.
 
@@ -156,3 +161,13 @@ Our next investigation is Mars — the world that changed.”
 - Clearly label the giant-impact hypothesis as the leading model, not an observed event.
 - Do not depict lunar polar ice as exposed lakes unless a specific observation supports that depiction.
 - Distinguish maria (basalt plains) from water seas.
+
+
+> “If you would like to continue this journey with us, subscribe and turn on notifications for the next investigation. Ahead is Mars, a world whose ancient landscapes preserve clues to a very different past.”
+
+
+## CTA QA — REQUIRED FOR EVERY FINAL CUT
+- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
+- The closing invitation to subscribe and turn on notifications is connected to the next mission.
+- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
+- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
