@@ -1,0 +1,146 @@
+# THE ODYSSEY CHRONICLES
+## Episode 006 — Callisto: The Ancient Face of the Jovian System
+
+**Status:** Full script draft; scientific and editorial approval required before production.  
+**Estimated runtime:** 10–12 minutes with calm narration, cinematic holds, instrument visualizations, and purposeful silent observation.  
+**Narration:** Nora (V.O.), first-person only. No on-camera dialogue or lip-sync.  
+**Pip:** Always hovering; expressive electronic chirps only.  
+**Continuity:** Episode 005 explored Ganymede's magnetic field, auroras, possible subsurface ocean, and surface chemistry.  
+**Next episode:** Episode 007 — The Sun: Our Star.  
+**Locations:** Jupiter system, Callisto orbit, cratered terrain and interior-model visualizations.
+
+---
+
+## SCENE 1 — A SURFACE THAT REMEMBERS
+**Timestamp: 0:00–1:25**
+
+### VISUAL
+- Recap Ganymede's auroras and hidden interior. Transition to Callisto, revealing an ancient-looking surface covered in overlapping craters.
+- Use a high-altitude pass to show the dark and bright cratered terrain, then a slow close view of a multi-ring impact basin.
+- HELIOS remains in orbit; no landing is required for this investigation.
+
+### AUDIO
+A slower, reflective score with a subtle sense of scale. The transition from Ganymede's auroras should feel quiet and thoughtful.
+
+### NORA (V.O.)
+“Our last investigation focused on a moon with a magnetic field of its own and strong evidence for a hidden ocean. Now I turn toward another of Jupiter's large moons, but the landscape tells a very different story.
+
+Callisto is covered with impact craters. Large craters overlap smaller ones, and some enormous basins show rings of ridges spread across the surface. It looks like a world that has kept the scars of its past for billions of years.
+
+Callisto is similar in size to Mercury, yet it is a moon made largely of rock and ice. Its surface is among the most heavily cratered in the Solar System. The record is so dense that it becomes difficult to find large areas untouched by ancient impacts.
+
+Our question is not simply how many craters we can count. It is what those craters can tell us about the history of the Solar System — and what they cannot tell us on their own.”
+
+## SCENE 2 — HOW TO READ AN IMPACTED WORLD
+**Timestamp: 1:25–3:10**
+
+### VISUAL
+- Show a sequence of impact events in a simplified simulation: incoming body, impact flash, crater excavation, ejecta, and later smaller impacts. Label it as a model.
+- Compare overlapping craters to explain relative age: a crater that cuts across another feature must be younger than the feature it overlaps.
+- Show the Valhalla multi-ring basin as a real example, with topographic interpretation clearly labelled.
+
+### AUDIO
+Measured percussive accents accompany the impact-model sequence, then fall away for the crater map.
+
+### NORA (V.O.)
+“When a rocky or icy body collides with a moon at high speed, it can excavate a crater and throw material outward. Over long periods, more impacts arrive. Some craters overlap others. Some are softened or partly buried by later events.
+
+This gives planetary scientists a way to reconstruct relative ages. If one crater cuts across another, the feature doing the cutting is younger. If an ancient basin is covered by later impacts, the basin must have formed first.
+
+But crater counting is not a perfect calendar. The number of craters depends on the population of impactors, the surface's ability to preserve them, and later geological changes. A reliable age estimate needs models and comparisons with other evidence.
+
+Callisto is valuable because its surface appears to have experienced relatively little widespread resurfacing. Many old craters remain visible. In a sense, the moon is an archive — not a complete record of every event, but a place where very old scars have survived.”
+
+## SCENE 3 — THE GIANT BASINS
+**Timestamp: 3:10–5:00**
+
+### VISUAL
+- Fly over Valhalla and other multi-ring structures. Use a measured topographic flyover and a scale marker.
+- Show a simplified impact-generated wave and crustal-response model, explicitly identified as an explanatory reconstruction.
+- Contrast Callisto's crater preservation with Io's volcanically renewed surface and Europa's fractured, younger-looking terrain.
+
+### AUDIO
+Broader orchestral strings emphasise scale. Avoid destructive sound effects; impacts are visual scientific models.
+
+### NORA (V.O.)
+“Some of Callisto's most striking features are enormous impact structures. Instead of one simple circular crater, some basins have multiple concentric rings. These patterns are clues to how a large impact can deform a moon's icy and rocky crust.
+
+The exact mechanics of each basin are complicated. The impact releases enormous energy, excavates material, and sends waves of deformation through the surface. Later processes can modify the structure. A model helps us test how different materials and impact conditions could produce the observed patterns.
+
+I compare Callisto with the other large Jovian moons. Io renews much of its surface through volcanism. Europa's ice is fractured and has been reshaped. Ganymede combines ancient dark terrain with younger grooved regions. Callisto preserves a dense record of impacts.
+
+These contrasts are useful. The moons formed in the same planetary system, but their different distances, compositions, and internal histories have produced very different worlds.”
+
+## SCENE 4 — COULD THERE BE AN OCEAN BELOW?
+**Timestamp: 5:00–6:50**
+
+### VISUAL
+- Present Galileo spacecraft magnetic-field measurements as a clean data visualization, then show an interior model with a possible salty layer beneath the surface.
+- Keep the possible ocean labelled as uncertain. Add a split-screen: “evidence consistent with an ocean” versus “not directly observed”.
+- Show possible water-rock interaction as a hypothetical model with an explicit question-mark label.
+
+### AUDIO
+Music becomes investigative, not suspenseful. Brief sensor chirps mark the magnetic-data sequence.
+
+### NORA (V.O.)
+“Callisto looks ancient and quiet, but its interior may hold a surprise. Data from NASA's Galileo spacecraft suggested that a salty ocean could exist beneath its icy surface.
+
+The evidence comes from measurements of the magnetic environment around Callisto. A conductive layer inside the moon could respond to Jupiter's changing magnetic field in a way that helps explain the observations. A salty ocean is one possible explanation.
+
+However, the details remain uncertain. Models have proposed different depths and structures, and some research has questioned whether an ocean exists at all. The correct way to present Callisto is not as a confirmed ocean world, but as a moon where a subsurface ocean remains a scientific possibility.
+
+If liquid water exists and interacts with rock, that could create chemical conditions worth studying. But we do not know the ocean's composition, whether it exists in the proposed form, or whether it could support life.
+
+I save the evidence and its uncertainty together. A scientific question is not weakened by admitting what we do not yet know.”
+
+## SCENE 5 — A QUIET WORLD IN A LOUD SYSTEM
+**Timestamp: 6:50–8:35**
+
+### VISUAL
+- Show Jupiter's radiation environment in a simplified comparison, with no exact dose figures unless independently checked.
+- Visualize Callisto's more distant orbit compared with Io, Europa, and Ganymede.
+- Show the moon's tenuous exosphere and surface ice in a scientific montage.
+
+### AUDIO
+The score remains calm, allowing the vastness of the orbital view to carry the scene.
+
+### NORA (V.O.)
+“Callisto travels farther from Jupiter than the other large Galilean moons. That position matters. The environment around Jupiter changes with distance, and the moons experience different combinations of radiation, magnetic interaction, and tidal heating.
+
+Callisto's surface is also extremely old by planetary standards. It has a thin exosphere rather than a thick atmosphere, and its icy crust preserves bright crater features against darker terrain.
+
+A quiet-looking world can still be scientifically rich. Callisto helps us investigate the early impact history of the Solar System, the formation of large icy moons, and the possibility that liquid water may exist beneath a surface that appears frozen and inactive.
+
+The absence of obvious volcanoes does not mean the interior is fully understood. We have to combine surface geology, gravity, magnetic measurements, and physical models to build a picture of what lies below.”
+
+## SCENE 6 — TURNING TOWARD OUR STAR
+**Timestamp: 8:35–10:20**
+
+### VISUAL
+- Pull back from Callisto to reveal Jupiter and its moons. A route map shows HELIOS beginning a new leg away from the Jovian system.
+- Transition to a bright point of light: the Sun. Expand to a wide view showing the star as the central source of light and energy for every world studied so far.
+- Nora archives the Jovian-system map; Pip highlights the Sun as the next major subject.
+
+### AUDIO
+The score changes from reflective to luminous and expansive. A soft HELIOS navigation tone closes the episode.
+
+### NORA (V.O.)
+“Callisto completes our first broad survey of Jupiter's four large moons. We have seen how the same giant planet can host a volcanic world, a moon with a possible ocean, a moon with its own magnetic field, and an ancient cratered landscape.
+
+Together, they show that a planetary system is more than a collection of objects. It is a network of gravitational, magnetic, geological, and chemical relationships.
+
+Now we widen our view again. Every planet and moon we have studied receives energy from one central star. That star is not simply a bright disk in the sky. It is a vast sphere of plasma, powered by nuclear fusion, and its changing activity shapes the environment throughout the Solar System.
+
+We have been studying the worlds that orbit it. Now it is time to study the star itself.
+
+Our next destination in this journey is the Sun.”
+
+## SCIENTIFIC SOURCES
+1. [NASA — Callisto Facts](https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/) — size, old heavily cratered surface, Galileo magnetic evidence, possible ocean and uncertainty.
+2. [NASA — Galileo Mission](https://science.nasa.gov/mission/galileo/) — mission context for observations of Jupiter and its moons.
+3. [NASA — Jupiter Facts](https://science.nasa.gov/jupiter/jupiter-facts/) — Jupiter system context.
+
+## QA NOTES
+- Do not state that Callisto's ocean is confirmed; NASA notes that its existence and depth remain uncertain.
+- Distinguish relative crater chronology from absolute surface-age measurements.
+- Label the internal structure and possible water-rock interaction as models.
