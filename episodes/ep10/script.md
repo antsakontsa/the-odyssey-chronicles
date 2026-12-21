@@ -150,6 +150,10 @@ The Moon is close enough to feel familiar. That makes it easy to underestimate h
 
 Our next investigation brings us back to the world that has accompanied Earth through its entire history.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you want to keep travelling with us, subscribe and turn on notifications so you do not miss the next mission. We are turning toward our closest natural neighbour: the Moon.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — Venus Facts](https://science.nasa.gov/venus/venus-facts/) — surface temperature, atmospheric pressure, composition, clouds, rotation, and induced magnetic field.
 2. [NASA — Venus](https://science.nasa.gov/venus/) — mission and planetary context.
@@ -160,10 +164,6 @@ Our next investigation brings us back to the world that has accompanied Earth th
 - Pressure and temperature values must be checked against the current NASA reference before recording.
 - Use radar maps for the surface; do not imply visible light sees through the cloud deck.
 - Venus's past water and climate history remain research questions; do not present one reconstruction as proven.
-
-
-> “If you want to keep travelling with us, subscribe and turn on notifications so you do not miss the next mission. We are turning toward our closest natural neighbour: the Moon.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
