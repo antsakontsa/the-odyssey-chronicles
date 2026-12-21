@@ -10,8 +10,7 @@
 **Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 007 introduced the Sun, its internal structure, magnetic activity, and the heliosphere.  
 **Next episode:** Episode 009 — Mercury: A World of Extreme Contrasts.  
-**Locations:** Solar observation environment, heliosphere visualizations, Earth and Mars magnetic environments, Mercury approach corridor.
-
+**Locations:** ARK solar-analysis gallery, HELIOS remote solar observation environment, planetary magnetic environments, and independent solar-wind and CME visualizations.
 ---
 
 ## SCENE 1 — WEATHER WITHOUT AIR
