@@ -151,6 +151,10 @@ The star at the centre of our system is not simply a light source. It is an acti
 
 Our next investigation begins with the weather that happens beyond the atmosphere: space weather.”
 
+
+### NORA (V.O.) — CLOSING INVITATION
+> “If you would like to keep learning about the universe with us, subscribe and turn on notifications for the next mission. Next, we follow the Sun's activity as it travels through space.”
+
 ## SCIENTIFIC SOURCES
 1. [NASA — Sun Facts](https://science.nasa.gov/sun/facts/) — Sun's age, composition, core fusion, internal structure, photosphere and solar activity.
 2. [NASA — The Heliopedia](https://science.nasa.gov/reference/the-heliopedia/) — solar layers, solar wind, and heliophysics terminology.
@@ -162,10 +166,6 @@ Our next investigation begins with the weather that happens beyond the atmospher
 - The corona-heating problem remains an active research area; do not present one mechanism as the complete settled explanation.
 - Distinguish visible-light images from ultraviolet and other wavelength data.
 - Any magnetic field lines or interior cutaway are explanatory models.
-
-
-> “If you would like to keep learning about the universe with us, subscribe and turn on notifications for the next mission. Next, we follow the Sun's activity as it travels through space.”
-
 
 ## CTA QA — REQUIRED FOR EVERY FINAL CUT
 - The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
