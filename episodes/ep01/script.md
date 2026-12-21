@@ -85,6 +85,7 @@
 - **[5:55–6:25]** Cut inside ARK's gleaming Life-Support Engineering Core. Scientists monitor a glowing electrolysis column where purified water splits into rising streams of micro-bubbles (oxygen and hydrogen), alongside a compact Sabatier catalytic module recycling exhaled carbon dioxide back into water.
 - **[6:25–6:50]** Cross-section cutaway of ARK's outer hull showing layered shielding — structural alloy backed by vast encircling water-storage tanks and hydrogen-rich composite panels — plus gleaming radiator fins venting excess heat into the vacuum. Soft diegetic lower-third graphic (**YouTube Navigation Cue #1**): *"Life Support & Deep-Space Shielding — Chapter 4"*.
 
+- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
 ### AUDIO
 - Deep, contemplative documentary score with warm cello harmonies. Brief spot SFX: soft rhythmic bubble chime inside the electrolysis column; subtle electronic telemetry pulse on the hull cutaway. Zero continuous mechanical drone.
 
@@ -96,6 +97,9 @@
 > Meanwhile, every breath we take is carefully regenerated. Using solid-polymer electrolysis — the same core chemistry proven by NASA's Oxygen Generation Assembly on the space station — we split recycled water into breathable oxygen and hydrogen. Then a Sabatier reactor combines that spare hydrogen with carbon dioxide scrubbed from cabin air to forge fresh water all over again. Add balanced thermal radiators to shed waste heat into the vacuum, and you have something extraordinary: a self-sustaining vessel built for the long haul.
 >
 > And once ARK was truly alive, it was time to send out its eyes and ears."
+
+
+> “This is the kind of careful engineering that makes a journey like ours possible. If you are enjoying discovering how life in space could work, leave a like; it helps more curious people find the expedition. Now I want to introduce the two explorers who will carry these questions beyond ARK.”
 
 ---
 
@@ -163,6 +167,7 @@
 - **[11:15–11:30]** **Final 15–20s Next Episode Teaser & YouTube End Screen:** A dramatic close flyby visualization of **Europa** — Jupiter's fractured, rust-streaked icy moon gleaming against the massive banded curve of Jupiter in the background, with a subtle cutaway glint hinting at a dark, colossal liquid ocean hidden miles beneath the ice.
   On-screen diegetic teaser card: **NEXT EPISODE: EUROPA – THE HIDDEN OCEAN BENEATH THE ICE** (leaving clean lower-left and lower-right space for YouTube End Screen subscribe + next-video cards).
 
+- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. The native elements are added in YouTube Studio after upload.
 ### AUDIO
 - Iconic, unforgettable **HELIOS startup harmonic** (clean, crystalline ascending resonance), seamlessly lifting into the triumphant main *Odyssey Chronicles* theme. At `11:15`, a mysterious, shimmering icy synth chord accompanies Europa's reveal before resolving cleanly at `11:30`.
 
@@ -178,6 +183,9 @@
 > Now, let us see what is out there. Humanity's story began on Earth, but it does not have to end there. This is not the close of one chapter. It is the beginning of countless others.
 >
 > And our very first destination is already waiting in the outer Solar System: Jupiter's frozen moon, **Europa** — a world whose cracked icy shell may hide a global saltwater ocean holding more than twice as much water as all of Earth's oceans combined. Join Pip and me next time, as HELIOS dives toward the ice."
+
+
+> “If you would like to join us as this journey unfolds, subscribe and turn on notifications so you do not miss the next mission. Our first destination is already waiting: Europa, the ocean world hidden beneath the ice.”
 
 ---
 
@@ -195,3 +203,10 @@ Every scientific claim, measurement, and engineering principle in this episode i
 | 6 | **Scene 4:** Ionizing space radiation and layered hydrogen-rich shielding (water, polyethylene) against high-energy particles | **NASA JSC SRAG — *What Is Space Radiation?*** — https://srag.jsc.nasa.gov/spaceradiation/what/what.cfm & **NASA NTRS — *Radiation Engineering Analysis of Shielding Materials*** — https://ntrs.nasa.gov/search.jsp?R=20140003150 | High-energy galactic cosmic rays and solar particle events cause ionizing radiation; hydrogen-rich materials such as water and polyethylene reduce secondary particle showers compared to heavy metals alone. |
 | 7 | **Scene 4:** Oxygen regeneration via solid-polymer water electrolysis and Sabatier CO₂-to-water recycling | **NASA — *Advanced Oxygen Generation* (JSC)** — https://www.nasa.gov/podcasts/houston-we-have-a-podcast/advanced-oxygen-generation/ & **NASA NTRS — *Status of the Advanced Oxygen Generation Assembly (2026)*** — https://ntrs.nasa.gov/citations/20260003842 | The ISS Oxygen Generation Assembly uses solid polymer electrolysis to split water into breathable oxygen and hydrogen, while a Sabatier reactor combines byproduct hydrogen with scrubbed CO₂ to recover additional water. |
 | 8 | **Scene 7 (Episode 2 Teaser):** Europa's icy crust and global subsurface saltwater ocean holding more than twice the water of all Earth's oceans combined | **NASA Science — *NASA's Europa Clipper Mission: Investigating an 'Ocean World'*** — https://science.nasa.gov/blogs/europa-clipper/2024/10/14/nasas-europa-clipper-mission-investigating-an-ocean-world-2/ & **NASA Science — *Europa: Facts*** — https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/ | Galileo magnetometer measurements provide strong evidence for a global subsurface saltwater ocean (~60–150 km deep) beneath Europa's icy shell, estimated to hold more than twice as much water as all Earth's oceans combined. |
+
+
+## CTA QA — REQUIRED FOR EVERY FINAL CUT
+- The mid-episode like request is integrated into the subject's investigation after meaningful value has been delivered; it is brief, contextual, and never appears in the opening hook.
+- The closing subscription and notification invitation is connected to the next mission and does not interrupt the ending.
+- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
+- Record the actual CTA timestamps and compare audience retention around the mid-episode request, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
