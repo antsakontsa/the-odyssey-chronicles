@@ -65,6 +65,7 @@ I rotate the model and follow the layers outward. Each one tells us something di
 - Show the photosphere in visible light, with granulation cells appearing and changing.
 - Pull back to show the chromosphere and the wispy outer corona in appropriately labelled wavelength visualizations.
 - Compare visible-light images with ultraviolet and other instrument bands. State that colour is assigned to otherwise invisible wavelengths in some images.
+- Intercut a wide exterior view of HELIOS on a controlled observation path at a safe distance from the Sun. Inside the panoramic cockpit, Nora monitors filtered, instrument-derived solar data while Pip hovers beside the sensor display. Do not depict an unsafe close approach or unfiltered direct viewing.
 
 ### AUDIO
 The music opens into a delicate, airy texture. Quiet instrument beeps identify wavelength changes.
