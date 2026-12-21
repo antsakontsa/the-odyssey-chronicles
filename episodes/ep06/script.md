@@ -5,6 +5,9 @@
 **Estimated runtime:** 10–12 minutes with calm narration, cinematic holds, instrument visualizations, and purposeful silent observation.  
 **Narration:** Nora (V.O.), first-person only. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; expressive electronic chirps only.  
+**Opening hook:** 6–10 second scientific curiosity hook before the recap.  
+**Previous-episode recap:** 15–25 seconds immediately after the hook.  
+**Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 005 explored Ganymede's magnetic field, auroras, possible subsurface ocean, and surface chemistry.  
 **Next episode:** Episode 007 — The Sun: Our Star.  
 **Locations:** Jupiter system, Callisto orbit, cratered terrain and interior-model visualizations.
@@ -12,27 +15,28 @@
 ---
 
 ## SCENE 1 — A SURFACE THAT REMEMBERS
-**Timestamp: 0:00–1:25**
+**Timestamp:** `0:00–1:33` *(8-second curiosity hook, then 15–25 second recap and mission setup)*
 
 ### VISUAL
-- Recap Ganymede's auroras and hidden interior. Transition to Callisto, revealing an ancient-looking surface covered in overlapping craters.
+- **[0:00–0:08] — COLD-OPEN HOOK:** Drift low over Callisto's overlapping craters, then descend into a labelled interior model that briefly hints at a possible salty layer beneath the ice. The ocean remains explicitly uncertain. Ask what an ancient surface can preserve — and what may still be hidden.
+- **[0:08–0:28] — PREVIOUS-EPISODE RECAP:** Revisit Ganymede's auroras, its modelled magnetic field, and the possible ocean beneath its ice before moving to Callisto.
 - Use a high-altitude pass to show the dark and bright cratered terrain, then a slow close view of a multi-ring impact basin.
 - HELIOS remains in orbit; no landing is required for this investigation.
 
 ### AUDIO
 A slower, reflective score with a subtle sense of scale. The transition from Ganymede's auroras should feel quiet and thoughtful.
 
-### NORA (V.O.)
-“Our last investigation focused on a moon with a magnetic field of its own and strong evidence for a hidden ocean. Now I turn toward another of Jupiter's large moons, but the landscape tells a very different story.
+### NORA (V.O.) — COLD-OPEN HOOK
+> “Callisto looks ancient and quiet. But could its heavily cratered surface hide a secret beneath it?”
 
-Callisto is covered with impact craters. Large craters overlap smaller ones, and some enormous basins show rings of ridges spread across the surface. It looks like a world that has kept the scars of its past for billions of years.
+### NORA (V.O.) — PREVIOUS-EPISODE RECAP
+> “Last time, we explored Ganymede, the largest moon in the Solar System, and examined evidence for its own magnetic field and a possible hidden ocean. Now I turn to Callisto, whose densely cratered surface preserves a very different record of the Jovian system's past.”
 
-Callisto is similar in size to Mercury, yet it is a moon made largely of rock and ice. Its surface is among the most heavily cratered in the Solar System. The record is so dense that it becomes difficult to find large areas untouched by ancient impacts.
-
-Our question is not simply how many craters we can count. It is what those craters can tell us about the history of the Solar System — and what they cannot tell us on their own.”
+### NORA (V.O.) — MISSION SETUP
+> “HELIOS remains in orbit as I follow the overlapping craters and enormous impact basins across Callisto. This landscape looks older and less renewed than the surfaces of Io or Europa. The question is not only how the impacts happened, but what their pattern can tell us about the early Solar System.”
 
 ## SCENE 2 — HOW TO READ AN IMPACTED WORLD
-**Timestamp: 1:25–3:10**
+**Timestamp: 1:33–3:18**
 
 ### VISUAL
 - Show a sequence of impact events in a simplified simulation: incoming body, impact flash, crater excavation, ejecta, and later smaller impacts. Label it as a model.
@@ -52,7 +56,7 @@ But crater counting is not a perfect calendar. The number of craters depends on 
 Callisto is valuable because its surface appears to have experienced relatively little widespread resurfacing. Many old craters remain visible. In a sense, the moon is an archive — not a complete record of every event, but a place where very old scars have survived.”
 
 ## SCENE 3 — THE GIANT BASINS
-**Timestamp: 3:10–5:00**
+**Timestamp: 3:18–5:08**
 
 ### VISUAL
 - Fly over Valhalla and other multi-ring structures. Use a measured topographic flyover and a scale marker.
@@ -72,7 +76,7 @@ I compare Callisto with the other large Jovian moons. Io renews much of its surf
 These contrasts are useful. The moons formed in the same planetary system, but their different distances, compositions, and internal histories have produced very different worlds.”
 
 ## SCENE 4 — COULD THERE BE AN OCEAN BELOW?
-**Timestamp: 5:00–6:50**
+**Timestamp: 5:08–6:58**
 
 ### VISUAL
 - Present Galileo spacecraft magnetic-field measurements as a clean data visualization, then show an interior model with a possible salty layer beneath the surface.
@@ -99,7 +103,7 @@ I save the evidence and its uncertainty together. A scientific question is not w
 
 
 ## SCENE 5 — A QUIET WORLD IN A LOUD SYSTEM
-**Timestamp: 6:50–8:35**
+**Timestamp: 6:58–8:43**
 
 ### VISUAL
 - Show Jupiter's radiation environment in a simplified comparison, with no exact dose figures unless independently checked.
@@ -119,13 +123,14 @@ A quiet-looking world can still be scientifically rich. Callisto helps us invest
 The absence of obvious volcanoes does not mean the interior is fully understood. We have to combine surface geology, gravity, magnetic measurements, and physical models to build a picture of what lies below.”
 
 ## SCENE 6 — TURNING TOWARD OUR STAR
-**Timestamp: 8:35–10:20**
+**Timestamp: 8:43–10:28**
 
 ### VISUAL
 - Pull back from Callisto to reveal Jupiter and its moons. A route map shows HELIOS beginning a new leg away from the Jovian system.
 - Transition to a bright point of light: the Sun. Expand to a wide view showing the star as the central source of light and energy for every world studied so far.
 - Nora archives the Jovian-system map; Pip highlights the Sun as the next major subject.
 
+- Cut to ARK's mission archive, where the full Jovian survey is assembled into one wall-sized map. The four large moons appear with their distinct surface and interior evidence, while HELIOS begins the next leg of its journey.
 ### AUDIO
 The score changes from reflective to luminous and expansive. A soft HELIOS navigation tone closes the episode.
 
