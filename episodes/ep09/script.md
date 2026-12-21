@@ -81,6 +81,7 @@ I compare the thermal map with the exosphere model. The surface temperature chan
 - Enter a deep polar crater where sunlight never directly reaches the floor. Use a model to show the cold trap.
 - Label water ice as a remote-sensing finding supported by evidence, not as a visible ice lake unless a real image supports it.
 
+- **MID-EPISODE LIKE CTA — INTEGRATED (about 3–4 seconds):** During the ongoing research activity, let a small in-world mission-log panel appear naturally on a HELIOS/ARK display. It uses the series' restrained cyan/brass interface language and a simple outlined thumbs-up glyph with the short text “Enjoying the expedition? Leave a like.” It must feel like part of the interface, not a large pop-up, fake YouTube button, or interruption. Keep the scene moving.
 ### AUDIO
 The music becomes quieter and more mysterious. A delicate scanner tone indicates the polar measurement.
 
@@ -97,6 +98,9 @@ Spacecraft measurements have provided evidence for water ice in Mercury's polar 
 
 Pip highlights the crater rim. I follow the boundary between light and darkness — a small landscape feature that creates an extraordinary thermal environment.”
 
+
+
+> “If you enjoy finding surprises in places that seem familiar, leave a like; it helps more curious viewers discover the expedition. Mercury still has another feature that seems impossible at first glance.”
 ## SCENE 5 — A SMALL PLANET WITH A MAGNETIC FIELD
 **Timestamp: 6:50–8:35**
 
@@ -127,6 +131,7 @@ Mercury is small, but the physics around it is not simple.”
 - Pan across the orbit to Venus, a larger bright world with a thick cloud deck.
 - End on a two-planet comparison: Mercury has extreme surface temperature contrasts; Venus is the hottest planet overall due to its dense atmosphere.
 
+- **YOUTUBE END-SCREEN STAGING — FINAL 15–20 SECONDS:** Preserve clean, uncluttered safe areas for YouTube's native Subscribe and next-video/playlist end-screen elements. Keep the story's final image cinematic; do not draw fake clickable YouTube controls into the animation. Native elements are added in YouTube Studio after upload.
 ### AUDIO
 The score opens into the next destination's theme. End with a quiet HELIOS navigation tone.
 
@@ -151,3 +156,13 @@ Our next investigation will ask how Earth's near twin became the hottest planet 
 - Use “exosphere”, not “Earth-like atmosphere”.
 - Polar ice must be shown only in permanently shadowed cold traps; do not depict exposed lakes on sunlit terrain.
 - The magnetic field is weak compared with Earth's; avoid making it look like a massive protective bubble.
+
+
+> “If you would like to follow the next stage of our expedition, subscribe and turn on notifications. Ahead is Venus — a planet close to Earth in size, but radically different in climate.”
+
+
+## CTA QA — REQUIRED FOR EVERY FINAL CUT
+- The mid-episode like request is integrated after a meaningful science payoff, not in the opening hook; record its actual timestamp.
+- The closing invitation to subscribe and turn on notifications is connected to the next mission.
+- The final 15–20 seconds reserve space for YouTube's native Subscribe and next-video/playlist end-screen elements.
+- Compare audience retention around the CTA, likes per view, subscribers gained per 1,000 views, and end-screen element click rate. Do not assume a CTA succeeded without checking analytics.
