@@ -42,10 +42,10 @@ The story must be clear about how a subject is being studied.
 |---|---|---|---|
 | 001 | A New Beginning | Why did humanity choose to explore beyond Earth, how was ARK built, and who are Nora and Pip? | Existing script |
 | 002 | Europa: The Hidden Ocean Beneath the Ice | What evidence suggests a global ocean may exist beneath Europa's ice, and what would make it habitable? | Existing Episode 001 teaser and current canon |
-| 003 | Jupiter: The Giant That Shapes Its Moons | How does a gas giant work, and how do its gravity and magnetic environment shape its system? | Outline drafted |
-| 004 | Io: The Moon That Will Not Stay Still | How can tidal forces keep a rocky moon volcanically active? | Outline drafted |
-| 005 | Ganymede: A Moon With Its Own Magnetic Field | Why does this moon generate its own magnetic field, and what do its auroras tell us? | Outline drafted |
-| 006 | Callisto: The Ancient Face of the Jovian System | What can a heavily cratered surface preserve about the early Solar System? | Outline drafted |
+| 003 | [Jupiter: The Giant That Shapes Its Moons](../episodes/ep03/script.md) | How does a gas giant work, and how do its gravity and magnetic environment shape its system? | Script draft |
+| 004 | [Io: The Moon That Will Not Stay Still](../episodes/ep04/script.md) | How can tidal forces keep a rocky moon volcanically active? | Script draft |
+| 005 | [Ganymede: A Moon With Its Own Magnetic Field](../episodes/ep05/script.md) | Why does this moon generate its own magnetic field, and what do its auroras tell us? | Script draft |
+| 006 | [Callisto: The Ancient Face of the Jovian System](../episodes/ep06/script.md) | What can a heavily cratered surface preserve about the early Solar System? | Script draft |
 
 ### Phase B — Turning inward: our star and the inner Solar System
 
@@ -53,12 +53,12 @@ After the first Jupiter-system investigation, HELIOS follows a planned inward le
 
 | Episode | Working title | Core question / story seed | Status |
 |---|---|---|---|
-| 007 | The Sun: Our Star | What is the Sun made of, how does fusion power it, and how is it structured? | Outline drafted |
-| 008 | Space Weather: When the Sun Gets Active | How do solar flares, coronal mass ejections, and the solar wind affect the space around planets? | Outline drafted |
-| 009 | Mercury: A World of Extreme Contrasts | Why can the nearest planet to the Sun have both scorching days and deeply cold nights? | Outline drafted |
-| 010 | Venus: Earth's Unforgiving Twin | How did a planet similar in size to Earth become the hottest planet in the Solar System? | Outline drafted |
-| 011 | The Moon: Our Closest Neighbour | Why do we always see nearly the same lunar face, and what can the Moon reveal about Earth's history? | Outline drafted |
-| 012 | Mars: The World That Changed | What does Mars' landscape tell us about its warmer, wetter past and its climate today? | Outline drafted |
+| 007 | [The Sun: Our Star](../episodes/ep07/script.md) | What is the Sun made of, how does fusion power it, and how is it structured? | Script draft |
+| 008 | [Space Weather: When the Sun Gets Active](../episodes/ep08/script.md) | How do solar flares, coronal mass ejections, and the solar wind affect the space around planets? | Script draft |
+| 009 | [Mercury: A World of Extreme Contrasts](../episodes/ep09/script.md) | Why can the nearest planet to the Sun have both scorching days and deeply cold nights? | Script draft |
+| 010 | [Venus: Earth's Unforgiving Twin](../episodes/ep10/script.md) | How did a planet similar in size to Earth become the hottest planet in the Solar System? | Script draft |
+| 011 | [The Moon: Our Closest Neighbour](../episodes/ep11/script.md) | Why do we always see nearly the same lunar face, and what can the Moon reveal about Earth's history? | Script draft |
+| 012 | [Mars: The World That Changed](../episodes/ep12/script.md) | What does Mars' landscape tell us about its warmer, wetter past and its climate today? | Script draft |
 | 013 | Mars: Rivers, Lakes, and a Lost Atmosphere | What evidence records ancient water, and what happened to the planet's atmosphere? | Future seed |
 | 014 | Olympus Mons and Valles Marineris | How did Mars form a giant volcano and a canyon system on such a scale? | Future seed |
 | 015 | The Martian Weather Machine | How do dust devils, regional dust storms, seasons, and the thin atmosphere interact? | Future seed |
