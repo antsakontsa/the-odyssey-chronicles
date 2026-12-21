@@ -5,6 +5,9 @@
 **Estimated runtime:** 10–12 minutes with calm narration, cinematic holds, instrument visualizations, and purposeful silent observation.  
 **Narration:** Nora (V.O.), first-person only. No on-camera dialogue or lip-sync.  
 **Pip:** Always hovering; expressive electronic chirps only.  
+**Opening hook:** 6–10 second scientific curiosity hook before the recap.  
+**Previous-episode recap:** 15–25 seconds immediately after the hook.  
+**Environment rhythm:** HELIOS close observation, independent cinematic scientific visualizations, and ARK cutaways where specified in scene direction.  
 **Continuity:** Episode 003 explored Jupiter's atmosphere, rapid rotation, magnetic environment, and the moons shaped by the giant planet.  
 **Next episode:** Episode 005 — Ganymede: A Moon With Its Own Magnetic Field.  
 **Locations:** Jupiter system, remote flybys of Io, volcanic plains and plume regions.
@@ -12,27 +15,28 @@
 ---
 
 ## SCENE 1 — A MOON THAT REWRITES ITS SURFACE
-**Timestamp: 0:00–1:25**
+**Timestamp:** `0:00–1:33` *(8-second curiosity hook, then 15–25 second recap and mission setup)*
 
 ### VISUAL
-- Recap Jupiter's system and follow the highlighted Io data. Io grows into view, its surface mottled with yellow, orange, red, black, and white deposits.
+- **[0:00–0:08] — COLD-OPEN HOOK:** Reveal Io against Jupiter's enormous limb. A representative volcanic plume rises above the horizon, labelled as a reconstruction based on observed plume phenomena. Cut to the shifting thermal map and pose the question: what keeps Io active?
+- **[0:08–0:28] — PREVIOUS-EPISODE RECAP:** Revisit Jupiter's cloud bands, the Great Red Spot, and a simple view of the giant planet's magnetic environment before following the highlighted Io signal.
 - Reveal a volcanic plume rising above the limb in a scientific reconstruction based on observed plume phenomena, labelled as a representative visualization.
 - HELIOS remains on a safe remote observation path; no surface landing.
 
 ### AUDIO
 Curious score builds into a tense but not frightening rhythm. A single scanner confirmation tone opens the investigation.
 
-### NORA (V.O.)
-“Jupiter's clouds told us that giant planets can be restless. But one of its moons takes that idea much further.
+### NORA (V.O.) — COLD-OPEN HOOK
+> “Io is a world that keeps remaking its own surface. What could power so many volcanoes on a small moon?”
 
-Io is covered with volcanoes. Its surface is marked by volcanic plains, mountains, calderas, and deposits that can be changed by eruptions. It is the most volcanically active world known in our Solar System.
+### NORA (V.O.) — PREVIOUS-EPISODE RECAP
+> “Last time, I studied Jupiter itself: its cloud bands, immense storms, and magnetic environment. But the giant planet's influence does not stop at its atmosphere. Its moons are shaped by gravity and orbital motion — and Io shows just how dramatic that influence can become.”
 
-At first glance, the colours can look almost painted: yellows, reds, whites, and dark patches across a landscape unlike Earth's. But those colours are clues to chemistry and geological activity. Io is not simply an old cratered moon. It is a world whose surface is being renewed.
-
-I ask Pip to compare the thermal observations with the visible surface map. The two views reveal a moon where heat is escaping from the interior in many places. To understand why, we need to look not just at Io, but at the gravitational dance of the moons around Jupiter.”
+### NORA (V.O.) — MISSION SETUP
+> “Io's surface is marked by volcanic plains, mountains, calderas, and deposits in striking colours. It is the most volcanically active world known in our Solar System. HELIOS observes from a safe remote path, comparing thermal measurements with surface maps. To understand the heat, I need to look at the gravitational dance between Jupiter and its moons.”
 
 ## SCENE 2 — THE TIDAL ENGINE
-**Timestamp: 1:25–3:15**
+**Timestamp: 1:33–3:23**
 
 ### VISUAL
 - Show Io, Europa, and Ganymede in the 4:2:1 orbital resonance. Use a simple clock-like visual showing their orbital periods in a labelled educational diagram.
@@ -54,7 +58,7 @@ This is not the same as the ocean tides we experience on Earth. On Earth, the mo
 The important point is that Io's volcanoes are not explained by being close to the Sun. They are powered largely by the gravitational relationship between the moon and Jupiter's system.”
 
 ## SCENE 3 — VOLCANOES WITHOUT A QUIET INTERVAL
-**Timestamp: 3:15–5:05**
+**Timestamp: 3:23–5:13**
 
 ### VISUAL
 - Show a mosaic of real Io imagery from Galileo and Juno, then a clearly labelled animation of lava fountains and volcanic deposits.
@@ -74,7 +78,7 @@ Some eruptions produce enormous plumes that rise above the surface. Material is 
 Pip overlays the thermal map with the visible terrain. The brightest signals do not all have the same shape or duration. I mark them as separate observations rather than assuming every bright region is the same kind of volcano.”
 
 ## SCENE 4 — A THIN ATMOSPHERE AND A PLASMA TORUS
-**Timestamp: 5:05–6:55**
+**Timestamp: 5:13–7:03**
 
 ### VISUAL
 - Show a faint atmospheric halo around Io, with sulfur dioxide identified as the primary component of its very thin atmosphere.
@@ -99,7 +103,7 @@ I zoom out. The volcanic moon and the giant planet are not separate stories. Io 
 
 
 ## SCENE 5 — A PLACE TO OBSERVE, NOT TO LAND
-**Timestamp: 6:55–8:35**
+**Timestamp: 7:03–8:43**
 
 ### VISUAL
 - HELIOS maintains a remote track while its sensors compare surface composition, thermal patterns, and plume-height estimates from observation.
@@ -119,13 +123,14 @@ The challenge is to connect measurements taken at different times and wavelength
 I save the results as a time series rather than one dramatic picture. The moon's story is written in change.”
 
 ## SCENE 6 — THE CONTRAST NEXT DOOR
-**Timestamp: 8:35–10:15**
+**Timestamp: 8:43–10:23**
 
 ### VISUAL
 - Pull back from Io and reveal Europa and Ganymede nearby in an accurate relative-orbit schematic, not to scale.
 - Show a side-by-side visual contrast: Io's active volcanic terrain, Europa's fractured ice, Ganymede's grooved icy surface.
 - Pip selects Ganymede in the mission display. Nora saves the thermal map and looks toward the next moon.
 
+- Pull back far beyond Io to show the distant silhouette of ARK holding its long-range course while HELIOS completes the close survey. Keep ARK clearly outside the immediate volcanic observation scene; do not imply it enters a hazardous low orbit.
 ### AUDIO
 The theme shifts from heat and motion to a spacious, curious motif. End on a clean navigation chime.
 
