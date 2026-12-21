@@ -118,14 +118,16 @@ Target US viewers primarily while welcoming global English-speaking audiences (C
 
 ## 6-point YouTube production standard
 
-Golden principle: every episode works on its own, but rewards chronological viewers; it teaches something new, advances the story, and leaves one reason to watch the next episode.
+Golden principle: every episode works on its own, rewards chronological viewers, teaches something new, advances the expedition, and gives the viewer a reason to stay for the answer and return for the next mission.
 
-1. A 15–25 second story recap at the start (from episode 2 onward), as part of the dialogue, plus a small visual reference.
-2. A hook for the next episode + `NEXT EPISODE:` on-screen text + end screen in the last 5–20 seconds.
-3. Three navigation points: start (reference to the previous episode), midpoint (story reference + card), end (teaser + end screen); chronological playlists.
-4. Natural length of about 9–12 minutes, at least 8 minutes when the content supports it; no filler; ad slots only at natural points.
-5. The channel name appears diegetically in the universe (ARK insignia, HELIOS startup logo, mention in dialogue, end titles).
-6. Standard episode structure (indicative): 0:00–0:25 recap · 0:25–1:00 hook · 1:00–2:00 transition · 2:00–7:30 science content · 7:30–9:00 deeper observation · 9:00–10:00 story progress · last 20 seconds teaser + end screen.
+1. **Cold-open curiosity hook:** Begin with a 6–10 second visual and narrative hook drawn from the episode's real subject — a puzzle, strange observation, signal, surprising contrast, or compelling question. It must be scientifically honest and paid off within the episode.
+2. **Previous-episode recap:** From episode 2 onward, follow the hook with a natural 15–25 second recap, delivered by Nora with a small visual reference. The hook comes first; it never replaces the recap.
+3. **One continuous expedition:** Alternate naturally between ARK (home, labs, hangars, preparation and analysis), HELIOS (close observation, orbit, flybys and possible landings where plausible), and independent cinematic science visualizations. The viewer should feel the crew is travelling and living, not sitting in one cockpit for every episode.
+4. **Pip's single mid-episode Easter egg:** One combined LIKE / SHARE / SUBSCRIBE / NOTIFICATIONS graphic, led by Pip's small fourth-wall glance and quiet two-note chirp. Nora continues her voiceover without acknowledging it. No separate spoken CTA at the opening or ending.
+5. **Narrative ending:** Resolve the episode's central question and naturally tease the next destination or discovery. Do not add a separate spoken subscription request or a forced cliffhanger. No separate CTA end-screen staging.
+6. **Natural length:** Aim for about 9–12 minutes when the story supports it; at least 8 minutes without filler. Use scene pacing, meaningful pauses and visual explanations rather than padding.
+
+Indicative structure: 0:00–0:10 cold-open hook · 0:10–0:30 recap (episode 2 onward) · 0:30–1:15 mission/context setup · main investigation and cinematic science visualizations · meaningful discovery/payoff · natural next-episode teaser.
 
 ## Semi-automated owner-approved publishing
 
@@ -185,6 +187,9 @@ Every long-form episode uses one combined, silent visual CTA in the middle porti
 ### CTA analytics per long-form video
 
 Add these fields to the publication log:
+- Opening hook timestamp:
+- Retention at 30 seconds:
+- Retention at 60 seconds:
 - Combined Pip CTA timestamp:
 - Retention 30 seconds before CTA:
 - Retention during CTA:
