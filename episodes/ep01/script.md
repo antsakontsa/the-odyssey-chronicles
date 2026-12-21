@@ -26,9 +26,10 @@
 ### AUDIO
 - Quiet, awe-filled cinematic strings and warm piano pulse. Brief, tasteful spot SFX: distant ocean surf, soft telescope focus click, gentle laboratory chime. No background hiss or drone.
 
-### NORA (V.O.)
+### NORA (V.O.) — COLD-OPEN HOOK
 > "What would it take to build a living home beyond the protection of Earth?"
->
+
+### NORA (V.O.) — EARTH INTRODUCTION
 > "Everything begins somewhere. For humanity, that place was Earth — a single blue world suspended in an ocean of darkness, carrying every forest, every ocean, and every story we had ever known.
 >
 > For thousands of years, we stood beneath that thin blue sky and asked the same question: what lies beyond it? We walked on the Moon. We sent robotic eyes past Mars, through the rings of Saturn, and out into interstellar space. Every answer we brought home only made the universe feel larger.
